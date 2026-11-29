@@ -218,8 +218,8 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z9": {
-        "source_hash": "f9ac4b96999c890b07b8c4b7195f89ff732078dd891e564610d86a1bf6e8801c",
-        "legal_hash": "ed474f669de2c1c9427a3ce3e4759aed6bb544735639ce31e621372eb4951bbb",
+        "source_hash": "03fd331ecbd9a48a41a55fea873094c8c8207bc3b0d31e51600262a763b4398d",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
                 "norm": "§ 28 Abs. 3 SGB II / Bildungs- und Teilhabepaket",
@@ -253,7 +253,7 @@
         "last_updated": "2026-10-18T02:57:20.212797+00:00"
     },
     "praxis_slot_Z10": {
-        "source_hash": "d96c70dc53306f8d05e56e4e1d3ae0636763a1a3f09b254eb65b900b533dc90d",
+        "source_hash": "56ab682559aeb220f29217de29c7e6e3319f806f2a476e73efbad718e8bf41e7",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -278,7 +278,7 @@
         "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741"
     },
     "praxis_slot_Z12": {
-        "source_hash": "a72a75b1cfcda86699e3a372f57c6c7c450a3ef0e874855d1d7440b443cd69a9",
+        "source_hash": "0ac79206ca9b0af53d682aa58971dbd0ec36705b6851261948d164e6a45c91b6",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -586,74 +586,25 @@
         "last_updated": "2026-10-18T03:01:03.880840+00:00"
     },
     "praxis_slot_Z25": {
-        "source_hash": "59350399d90ef52bc42df3dd96bd322f96e2757344626c9532e2b71979c00c6d",
-        "legal_hash": "bf9d1fee6b338abf4855262002559c237beb2e3c5c04628e3d6234535d117078",
+        "source_hash": "fa48f4518e93c9806c8f4c169ce04bebd9f38ad96d2ffb5ebf952bcb85218d6a",
+        "legal_hash": "4a0c9b15c92aa283b839df5fbbb50cda11d45a4dba86950711e8b92114032065",
         "claims": [
             {
-                "norm": "Abfallwirtschaftssatzung Pforzheim § 12 Abs. 7",
-                "extracted_value": "7,5 Liter",
-                "value_type": "TEXT",
-                "context": "Vorgeschriebenes Restmüllvolumen pro Person und Woche",
-                "evidence_location": "Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten."
-            },
-            {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
+                "norm": "Abfallwirtschaftssatzung Stadt Pforzheim - Behälterschlossgebühr",
                 "extracted_value": "30,00 €",
                 "value_type": "EURO",
-                "context": "Behälterschlossgebühr pro Behälter",
+                "context": "Gebühr für ein Behälterschloss pro Abfallbehälter",
                 "evidence_location": "Die Behälterschlossgebühr beträgt pro Behälter 30,00 €."
             },
             {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
-                "extracted_value": "3,54 €",
-                "value_type": "EURO",
-                "context": "Gebühr für Restmüllsack oder Restmüllbehälter 35 l",
-                "evidence_location": "Restmüllsack 35 l, 3,54 €"
-            },
-            {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
-                "extracted_value": "4,79 €",
-                "value_type": "EURO",
-                "context": "Gebühr für Restmüllbehälter 60 l",
-                "evidence_location": "Restmüllbehälter 60 l, 4,79 €"
-            },
-            {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
-                "extracted_value": "7,67 €",
-                "value_type": "EURO",
-                "context": "Gebühr für Restmüllbehälter 120 l",
-                "evidence_location": "Restmüllbehälter 120 l, 7,67 €"
-            },
-            {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
-                "extracted_value": "13,95 €",
-                "value_type": "EURO",
-                "context": "Gebühr für Restmüllbehälter 240 l",
-                "evidence_location": "Restmüllbehälter 240 l, 13,95 €"
-            },
-            {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
-                "extracted_value": "1,50 €",
-                "value_type": "EURO",
-                "context": "Gebühr für Biobehälter 60 l",
-                "evidence_location": "Biobehälter 60 l, 1,50 €"
-            },
-            {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
-                "extracted_value": "2,42 €",
-                "value_type": "EURO",
-                "context": "Gebühr für Biobehälter 120 l",
-                "evidence_location": "Biobehälter 120 l, 2,42 €"
-            },
-            {
-                "norm": "Abfallwirtschaft Pforzheim Müllgebühren",
-                "extracted_value": "4,29 €",
-                "value_type": "EURO",
-                "context": "Gebühr für Biobehälter 240 l",
-                "evidence_location": "Biobehälter 240 l, 4,29 €"
+                "norm": "§ 12 Abs. 7 Abfallwirtschaftssatzung",
+                "extracted_value": "7,5 Liter pro Person und Woche",
+                "value_type": "TEXT",
+                "context": "Mindestens vorzuhaltendes Restmüllvolumen pro Person und Woche",
+                "evidence_location": "Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten."
             }
         ],
-        "last_updated": "2026-10-18T03:01:13.300977+00:00"
+        "last_updated": "2026-11-29T03:26:49.314056+00:00"
     },
     "praxis_slot_Z26": {
         "source_hash": "7be68da86bf0279847236ba6d6cf421a0cbee17ae9c10eea835c3a0772006b25",
@@ -873,7 +824,7 @@
         "last_updated": "2026-10-18T03:10:31.480827+00:00"
     },
     "praxis_slot_ENZ_ST_01": {
-        "source_hash": "e2deab80f857ccd6876c0b600a1c6df2069dc7d5ddfc8e6ab0a434b828f0ab85",
+        "source_hash": "485514a7ec95e3a45af5ef150815dbf2e9f8beaf91dfe5e764ccca3fe033db48",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -891,7 +842,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "60ccaf6957074bfed6fd853315c31b1c87279dc65144ece9932601763b50f3e0",
+        "source_hash": "3c6e03f439665cf975b23c5b8d4a87e935c02899c1dafa3da35df6501299c1dc",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -919,7 +870,7 @@
         "last_updated": "2026-10-18T03:11:06.335858+00:00"
     },
     "praxis_slot_ENZ_ST_05": {
-        "source_hash": "5ac7fdf88fb759e23aa0111d617ccbc38793ac5d542543e9b08df9b1f19616a2",
+        "source_hash": "2cc166cb9d822845917126531921ce237b3883df87cfd3245ffb7efa2477240b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
@@ -941,7 +892,7 @@
         "last_updated": "2026-10-18T03:11:32.952177+00:00"
     },
     "praxis_slot_ENZ_GM_03": {
-        "source_hash": "11314ad9cc2c6c4e2dbc455e95d2e231db59def3d0a9c7e180219aeb50dce79f",
+        "source_hash": "8e99601694d2c58f32213c7cf664a4f635d1604d1f32f4fe6e27a8997c30df77",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
@@ -973,11 +924,11 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "8e9ecc8809244500c424a18e5e008b975e43e4a67cb6d84b0fea57f8fea291a6",
+        "source_hash": "7d91eedc7fa80a35992805e8492afc697f3d84f212f11d73b124a3b574cf95c4",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "b429e1cc9138a3c2f36734b1df8bc91f26a2838393086330e04844a1fab6b468",
+        "source_hash": "b28add9a71c885b18a7f4e813828ae8a086de40a014f1698a5638529554e3b72",
         "legal_hash": "0ccdd0af92d54ed505e34c3d48c63e72c01f41839e7de9da98f4585f4d87f1d4",
         "claims": [
             {
@@ -1034,7 +985,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "8dc62d4b6d69b5894af33648f1e33732749d788af84ba9261dced01e7d1d091b",
+        "source_hash": "129218b7498c44236eba13dec8758aa73423c3a1ea3a582ef0867ef23b74f615",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -1048,7 +999,7 @@
         "last_updated": "2026-11-17T00:09:19.747347+00:00"
     },
     "praxis_slot_ENZ_GM_12": {
-        "source_hash": "47e2a91bf8f088af9baf663850242b0c76624ff9d5801be683c90a2b20a6eb5d",
+        "source_hash": "ced761c66456f4be86d340af0fd37e620e331c46f835d7099d71ac3281da521a",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1076,7 +1027,7 @@
         "last_updated": "2026-10-18T03:13:06.163032+00:00"
     },
     "praxis_slot_ENZ_GM_14": {
-        "source_hash": "47669416748d050558ae8f6379575f08c8759e5c8dc387ad70e4addb41b0807f",
+        "source_hash": "713bc5aea7809da0ba66ef8114e2447685c1bc2f654a83e73ebbb9b28be58f5e",
         "legal_hash": "e7c72b3774300d46f544b175052ea5cdf74035f0a55feb6d708921713eb75e47",
         "claims": [
             {
@@ -1111,7 +1062,7 @@
         "last_updated": "2026-10-18T03:13:23.162252+00:00"
     },
     "praxis_slot_ENZ_GM_16": {
-        "source_hash": "baf4800725b6e2ade8ad52dbf5a09c3e83a628b060ccdbcf3f9e0bd6666af56e",
+        "source_hash": "39a80813182f23ded0fb4d47876d0b958c2c0ab34d1fd2287353a3d5cfd16605",
         "legal_hash": "2dbe1a2f9d343b69d4e5bbb0050e09301c3c6af2a24e5dddd95ce502b09869a1",
         "claims": [
             {
@@ -1139,7 +1090,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "428ab056ee53a0b0b8e94723f95c31fbb9ec626ecaa5fa55c1a3738a4cfd383a",
+        "source_hash": "b1645a0390a87732dacb151c0c34dbebcf912f7ffad7f24bd097907d267e7fa8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1167,7 +1118,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "95b642f2a139701ebc5c5cf7b95f8d29622ff4453850bff8d8734b28946d746d",
+        "source_hash": "cee4258fe517a52124244b198efa1a18bca53543602c42e2113392aa303bcdbc",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1181,7 +1132,7 @@
         "last_updated": "2026-10-18T03:13:57.539802+00:00"
     },
     "praxis_slot_ENZ_GM_20": {
-        "source_hash": "3fb120bf669151c0f0423dbd09d42a0b4350d2e40fc1a4a6ecfda876ec627f74",
+        "source_hash": "f335e0583643cd055ea18d59ae5d8bf9cb19593ad2155de72515c0190bbc6404",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -1195,7 +1146,7 @@
         "last_updated": "2026-10-18T03:14:08.134738+00:00"
     },
     "praxis_slot_ENZ_GM_21": {
-        "source_hash": "ce8487c94df9cc7226d784c903ad50b8cf4cd63bc5ee53f48abfcefce61c4681",
+        "source_hash": "6ef18419679b280e99b23c07fa9a29969077f7a12aa4a7ca84e10ba0cfb4f403",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1223,7 +1174,7 @@
         "last_updated": "2026-11-09T03:19:50.359834+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "7d31815ea06b8023a8c2097157c1e1ee1b3d0e8c72c05a9edd9ef993fb675a65",
+        "source_hash": "49566a3d71a410d3afefd28a2f0bfbd4c7c80ce39c2f29d12ec9bdc2b7cbe5ab",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1237,7 +1188,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "6b9ccd39cac712abffa9299f8cd9590f329d63ade97a40ac95e121e265fb0d8f",
+        "source_hash": "80af833bcfcc0cd44d88157b58ce99b490f1611e1b8815b4a70e73c5874d4574",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1281,7 +1232,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "171c313aecfbcf502b3a8b4e52f53f1ace41203ed59a6337cc1734423eae3320",
+        "source_hash": "7b02bfd9da63715d0dab67e629ccccd04efed050c918e28b6c557ab2279e76a5",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {

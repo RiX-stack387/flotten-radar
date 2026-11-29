@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-11-28 04:43:28 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-11-29 04:44:13 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,9 +206,10 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Ersetzung des Bürgergeldes durch das Grundsicherungsgeld zum 1. Juli 2026 mit strengeren Mitwirkungspflichten sowie neuen Regelungen zum Vermögen und zu den Wohnkosten | Reform der Grundsicherung für Arbeitsuchende und Ablösung des Bürgergeldes durch das Grundsicherungsgeld |
-| **§ 20 SGB II** | 563 Euro | Monatlicher Regelsatz für alleinstehende Erwachsene im Grundsicherungsgeld 2026 |
-| **§ 12 SGB II** | Abschaffung der einjährigen Karenzzeit (bisher bis zu 40.000 Euro); Festlegung eines altersabhängigen Schonvermögens zwischen 5.000 und 20.000 Euro pro Person mit Prüfung von Anfang an | Neuregelung des Schonvermögens und Streichung der Vermögenskarenzzeit ab dem 1. Juli 2026 |
+| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt. | Ablösung des Bürgergeldes durch das Grundsicherungsgeld ab dem 01.07.2026 nach dem 13. Änderungsgesetz zum SGB II. |
+| **SGB II § 20** | 563 Euro | Höhe des Bürgergeld-Regelsatzes / Grundsicherungsgeldes im Jahr 2026 für alleinstehende Erwachsene. |
+| **SGB II § 12** | 5.000 und 20.000 Euro | Altersabhängiger Freibetrag für unschädliches Schonvermögen seit der Reform zum 1. Juli 2026. |
+| **SGB II § 12 (Karenzzeit)** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Wegfall der einjährigen Vermögenskarenzzeit beim Grundsicherungsgeld. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -388,15 +389,8 @@
 ## [Z25] Sektor Z25
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Abfallwirtschaftssatzung Pforzheim § 12 Abs. 7** | 7,5 Liter | Vorgeschriebenes Restmüllvolumen pro Person und Woche |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 30,00 € | Behälterschlossgebühr pro Behälter |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 3,54 € | Gebühr für Restmüllsack oder Restmüllbehälter 35 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 4,79 € | Gebühr für Restmüllbehälter 60 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 7,67 € | Gebühr für Restmüllbehälter 120 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 13,95 € | Gebühr für Restmüllbehälter 240 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 1,50 € | Gebühr für Biobehälter 60 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 2,42 € | Gebühr für Biobehälter 120 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 4,29 € | Gebühr für Biobehälter 240 l |
+| **Abfallwirtschaftssatzung Stadt Pforzheim - Behälterschlossgebühr** | 30,00 € | Gebühr für ein Behälterschloss pro Abfallbehälter |
+| **§ 12 Abs. 7 Abfallwirtschaftssatzung** | 7,5 Liter pro Person und Woche | Mindestens vorzuhaltendes Restmüllvolumen pro Person und Woche |
 
 ## [Z26] Sektor Z26
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -609,10 +603,9 @@
 ## [CW_GM_08] Sektor CW_GM_08
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Rechtsverordnung Wasserentnahmeverbot des Landratsamts Calw** | 31. Oktober 2026 | Verlängerung der Beschränkung der Wasserentnahme aus Flüssen und Bächen des Landkreises Calw (Einschränkung des Gemeingebrauchs). |
-| **Stellenausschreibung Integrationskraft m/w/d** | 25 % | Wöchentlicher Stellenumfang für die ausgeschriebene Stelle als Integrationskraft in den Kindergärten der Gemeinde Neuweiler. |
-| **Verkehrsrechtliche Anordnung zur Vollsperrung im Aichhalder Weg** | 09.09.2026 bis voraussichtlich 18.12.2026 | Vollsperrung des Aichhalder Wegs in Neuweiler auf rund 450 Metern wegen Erschließungsarbeiten für das Baugebiet Steigäcker. |
-| **Verkehrsrechtliche Anordnung zur Vollsperrung der Gemeindeverbindungsstraße Dachshof - Glasmühle** | 26.08.2026 bis voraussichtlich 18.10.2026 | Vollsperrung der Gemeindeverbindungsstraße zwischen Dachshof und Glasmühle aufgrund von Fahrbahnsanierungsarbeiten. |
+| **Weihnachtsangebot Heimatbücher** | 28 Euro | Verkauf von zwei Heimatbüchern im Paket mit Neuweiler-Block und Kugelschreiber in einer Stofftasche. |
+| **Zählerablesung 2026** | 30. Dezember 2026 | Meldefrist für Wasserkunden zur Übermittlung der Zählerstände für das Jahr 2026. |
+| **Schließung Rentenservice** | 01.12. und 02.12.2026 | Vorübergehende Schließung des Rentenservices wegen einer Fortbildung. |
 
 ## [CW_GM_14] Sektor CW_GM_14
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
