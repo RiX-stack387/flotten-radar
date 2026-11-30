@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-11-29 04:44:31 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-11-30 04:41:36 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,10 +206,9 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt. | Ablösung des Bürgergeldes durch das Grundsicherungsgeld ab dem 01.07.2026 nach dem 13. Änderungsgesetz zum SGB II. |
-| **SGB II § 20** | 563 Euro | Höhe des Bürgergeld-Regelsatzes / Grundsicherungsgeldes im Jahr 2026 für alleinstehende Erwachsene. |
-| **SGB II § 12** | 5.000 und 20.000 Euro | Altersabhängiger Freibetrag für unschädliches Schonvermögen seit der Reform zum 1. Juli 2026. |
-| **SGB II § 12 (Karenzzeit)** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Wegfall der einjährigen Vermögenskarenzzeit beim Grundsicherungsgeld. |
+| **13. Änderungsgesetz zum SGB II** | Ersetzung des Bürgergeldes durch das Grundsicherungsgeld zum 1. Juli 2026 mit strengeren Mitwirkungspflichten sowie neuen Regelungen zum Vermögen und den Wohnkosten. | Gesetzliche Umstellung der Grundsicherung für Arbeitsuchende nach SGB II ab dem 01.07.2026. |
+| **SGB II § 20** | 563 Euro | Höhe des monatlichen Bürgergeld-Regelsatzes 2026 für Alleinstehende. |
+| **SGB II § 12 / 13. Änderungsgesetz zum SGB II** | Wegfall der einjährigen Karenzzeit (bis zu 40.000 Euro); Neuregelung des unschädlichen Schonvermögens auf 5.000 bis 20.000 Euro pro Person. | Änderung der Schonvermögensgrenzen und sofortige Prüfung des Vermögens ab dem 01.07.2026. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -357,6 +356,11 @@
 | :--- | :--- | :--- |
 | **Wohngeldgesetz (WoGG) - Zweck und Zielgruppe** | Wohn-Geld ist Geld vom Staat. Es hilft Familien und einzelnen Leuten mit wenig Geld. | Definition und Zweck von Wohngeld für Personen mit geringem Einkommen |
 | **Wohngeldbehörde Enzkreis - Kontaktdaten und Antragstellung** | Landratsamt Enzkreis Sozial- und Versorgungsamt Wohngeldbehörde Zähringerallee 3 75110 Pforzheim Telefon: 07 23 13 08 68 30 E-Mail: wohngeld@enzkreis.de | Adresse und Kontaktdaten der zuständigen Wohngeldbehörde des Landratsamtes Enzkreis |
+
+## [Z11] Sektor Z11
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Abfallberatung Enzkreis Kontakt** | Telefon 07231 354838 oder abfallberatung@abfallwirtschaft-enzkreis.de | Kontaktdaten der Abfallberatung im Enzkreis für Rückfragen und Fehlermeldungen |
 
 ## [Z19] Sektor Z19
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

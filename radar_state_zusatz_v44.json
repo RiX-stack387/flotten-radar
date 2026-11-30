@@ -274,11 +274,21 @@
         "last_updated": "2026-10-18T02:57:32.883730+00:00"
     },
     "praxis_slot_Z11": {
-        "source_hash": "92418ed1706e16e53e1e08b40197da82f350973a8cea29f812232ae19f577a52",
-        "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741"
+        "source_hash": "05d34d209eff1edea6e3053e21478991447d06d8125d0f6bc4d57a2273ddb462",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "claims": [
+            {
+                "norm": "Abfallberatung Enzkreis Kontakt",
+                "extracted_value": "Telefon 07231 354838 oder abfallberatung@abfallwirtschaft-enzkreis.de",
+                "value_type": "TEXT",
+                "context": "Kontaktdaten der Abfallberatung im Enzkreis für Rückfragen und Fehlermeldungen",
+                "evidence_location": "Liegt tatsächlich ein Fehler auf der Homepage vor oder Sie möchten uns Verbesserungen mitteilen, wenden Sie sich bitte unter Telefon 07231 354838 oder unter abfallberatung@abfallwirtschaft-enzkreis.de an die Abfallberatung im Enzkreis."
+            }
+        ],
+        "last_updated": "2026-11-30T03:23:08.742264+00:00"
     },
     "praxis_slot_Z12": {
-        "source_hash": "0ac79206ca9b0af53d682aa58971dbd0ec36705b6851261948d164e6a45c91b6",
+        "source_hash": "a72a75b1cfcda86699e3a372f57c6c7c450a3ef0e874855d1d7440b443cd69a9",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -842,7 +852,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "3c6e03f439665cf975b23c5b8d4a87e935c02899c1dafa3da35df6501299c1dc",
+        "source_hash": "f3b6f3f25768d13c5f92926c493f4446a592a058d6e2ac9ead58437eb2a625e5",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -870,7 +880,7 @@
         "last_updated": "2026-10-18T03:11:06.335858+00:00"
     },
     "praxis_slot_ENZ_ST_05": {
-        "source_hash": "2cc166cb9d822845917126531921ce237b3883df87cfd3245ffb7efa2477240b",
+        "source_hash": "dd13b78125089dd0ae37131c774921c240fe426c0133676e691f9762dd6e1d7c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
@@ -878,7 +888,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_02": {
-        "source_hash": "ae20f03241fb1b705d90f15c27fe3f7a994291771315079daf7adbecbe726f40",
+        "source_hash": "b58bd3c753b74eeefa12ea08cedcab39dbaf4403e8cc98f0d743218f731342f1",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -892,11 +902,11 @@
         "last_updated": "2026-10-18T03:11:32.952177+00:00"
     },
     "praxis_slot_ENZ_GM_03": {
-        "source_hash": "8e99601694d2c58f32213c7cf664a4f635d1604d1f32f4fe6e27a8997c30df77",
+        "source_hash": "ccf8269d5def5d4f42ba74c4a27f4231c9049fd7b114cdc717401a3e42321213",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
-        "source_hash": "19b0b1ed9f9afa14e0bf01ecaea64c7b0e3b18e4f4685372bc3fd2faf5e2914d",
+        "source_hash": "7bd4805cff997550324db88bd301925147697e0286c7979e60c587ef4222a4d9",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -924,11 +934,11 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "7d91eedc7fa80a35992805e8492afc697f3d84f212f11d73b124a3b574cf95c4",
+        "source_hash": "7e517b946695b48bec69fa78206d1183f3e971936a3a25e9d66ca985474f368f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "b28add9a71c885b18a7f4e813828ae8a086de40a014f1698a5638529554e3b72",
+        "source_hash": "f37f10ebe628ec2217ef321ebbabbf377ca27bcdfb9e246a9e6d452984af76a8",
         "legal_hash": "0ccdd0af92d54ed505e34c3d48c63e72c01f41839e7de9da98f4585f4d87f1d4",
         "claims": [
             {
@@ -964,7 +974,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_10": {
-        "source_hash": "627ffb74e474eb6729a93b902f94735d7c1ce848e5578ff0ca2b2d9b9c7059ef",
+        "source_hash": "7b9a33e6c36864153ae8febc70cf6ca0cf387356ac41e360dce1b5ec71004e47",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -985,7 +995,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "129218b7498c44236eba13dec8758aa73423c3a1ea3a582ef0867ef23b74f615",
+        "source_hash": "258eaaed2df0b25abc127064a8dfe1df0bdcc583b2f7e9abaf5c0e26a181bd3b",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -999,7 +1009,7 @@
         "last_updated": "2026-11-17T00:09:19.747347+00:00"
     },
     "praxis_slot_ENZ_GM_12": {
-        "source_hash": "ced761c66456f4be86d340af0fd37e620e331c46f835d7099d71ac3281da521a",
+        "source_hash": "8a61aaef8e2caa43c2e5fa8f34378526b06b4d3fe460e7b1ffa88080f8141aa6",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1013,7 +1023,7 @@
         "last_updated": "2026-10-18T03:12:57.658715+00:00"
     },
     "praxis_slot_ENZ_GM_13": {
-        "source_hash": "e30c142d57a26dd2be7961da67fe3ffefcd2c8337bccbc35a3560d14d7527f83",
+        "source_hash": "c83e7aa0f2e5da9b4ec9ffb1445d9dadd5208fd5cc9f344b2b0991b1be75c30c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1027,7 +1037,7 @@
         "last_updated": "2026-10-18T03:13:06.163032+00:00"
     },
     "praxis_slot_ENZ_GM_14": {
-        "source_hash": "713bc5aea7809da0ba66ef8114e2447685c1bc2f654a83e73ebbb9b28be58f5e",
+        "source_hash": "d23eacde4d6cece249a445a75d1089591b23d3ba0c44b46c93f22ffb637d5fbb",
         "legal_hash": "e7c72b3774300d46f544b175052ea5cdf74035f0a55feb6d708921713eb75e47",
         "claims": [
             {
@@ -1090,7 +1100,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "b1645a0390a87732dacb151c0c34dbebcf912f7ffad7f24bd097907d267e7fa8",
+        "source_hash": "88b926aa48a3aa43211fae6dbce9ad5eb1e285efe51a5e643e495957bb52ea8b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1104,7 +1114,7 @@
         "last_updated": "2026-11-10T13:43:44.463961+00:00"
     },
     "praxis_slot_ENZ_GM_18": {
-        "source_hash": "98cd12c62e511e15661b8ba770084b7cb6013b6720aec4a8119921cc70ad128f",
+        "source_hash": "ac57443986701b16be1e4f25fa5ad1daf080dda4032086efead97e4b91b9654d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1118,7 +1128,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "cee4258fe517a52124244b198efa1a18bca53543602c42e2113392aa303bcdbc",
+        "source_hash": "69d3507368abd14c0a0f4a53ccf97880b7b2d8ff1e81d8184d403b868f7ebf81",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1132,7 +1142,7 @@
         "last_updated": "2026-10-18T03:13:57.539802+00:00"
     },
     "praxis_slot_ENZ_GM_20": {
-        "source_hash": "f335e0583643cd055ea18d59ae5d8bf9cb19593ad2155de72515c0190bbc6404",
+        "source_hash": "5325292c6950f0827baceefef77d9fec856095115125c0972025f616c917c713",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -1146,7 +1156,7 @@
         "last_updated": "2026-10-18T03:14:08.134738+00:00"
     },
     "praxis_slot_ENZ_GM_21": {
-        "source_hash": "6ef18419679b280e99b23c07fa9a29969077f7a12aa4a7ca84e10ba0cfb4f403",
+        "source_hash": "31346377fe80426f35abefc110bdaf581bcd669e5199c7406a9cd333557d8efc",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1174,7 +1184,7 @@
         "last_updated": "2026-11-09T03:19:50.359834+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "49566a3d71a410d3afefd28a2f0bfbd4c7c80ce39c2f29d12ec9bdc2b7cbe5ab",
+        "source_hash": "7c3ad8826c039823740eaf3487ea74212eacdf980a6e620291cf71c640f34934",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1188,7 +1198,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "80af833bcfcc0cd44d88157b58ce99b490f1611e1b8815b4a70e73c5874d4574",
+        "source_hash": "b4565dc59a1e55cfc0960196edaf3408a2b1eb5a4b2ecc40f329974e57a4a9ca",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1232,7 +1242,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "7b02bfd9da63715d0dab67e629ccccd04efed050c918e28b6c557ab2279e76a5",
+        "source_hash": "c56229162b0875d3e62b7c952335cd90e0147f54e86366a058c50927784dd9c7",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {
