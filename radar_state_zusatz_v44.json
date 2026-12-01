@@ -218,42 +218,42 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z9": {
-        "source_hash": "03fd331ecbd9a48a41a55fea873094c8c8207bc3b0d31e51600262a763b4398d",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "f9ac4b96999c890b07b8c4b7195f89ff732078dd891e564610d86a1bf6e8801c",
+        "legal_hash": "ed474f669de2c1c9427a3ce3e4759aed6bb544735639ce31e621372eb4951bbb",
         "claims": [
             {
-                "norm": "§ 28 Abs. 3 SGB II / Bildungs- und Teilhabepaket",
-                "extracted_value": "195,00 Euro Schulbedarf (130,00 Euro am 1. August und 65,00 Euro am 1. Februar)",
+                "norm": "Bildungs- und Teilhabepaket - Schulbedarf",
+                "extracted_value": "195,00 Euro pro Jahr (130,00 Euro am 1. August und 65,00 Euro am 1. Februar)",
                 "value_type": "EURO",
-                "context": "Persönlicher Schulbedarf für bedürftige Schülerinnen und Schüler",
+                "context": "Bewilligung für den persönlichen Schulbedarf wie Stifte, Hefte oder Schulranzen.",
                 "evidence_location": "Der Betrag von 195,00 Euro wird bewilligt, um den persönlichen Schulbedarf wie Stifte, Hefte, Wasserfarben oder den Schulranzen zu beschaffen. 130,00 Euro werden am 1. August und 65,00 Euro am 1. Februar jeden Jahres ausgezahlt."
             },
             {
-                "norm": "§ 28 Abs. 7 SGB II / Bildungs- und Teilhabepaket",
-                "extracted_value": "15 EUR monatlich, maximal bis zu 180 EUR im Jahr",
+                "norm": "Bildungs- und Teilhabepaket - Teilhabe am sozialen und kulturellen Leben",
+                "extracted_value": "15 EUR monatlich (maximal bis zu 180 EUR im Jahr)",
                 "value_type": "EURO",
-                "context": "Leistungen für die Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft",
+                "context": "Leistungen für Vereinsbeiträge, Musikunterricht oder Freizeiten.",
                 "evidence_location": "Hierfür werden monatlich 15 EUR zur Verfügung gestellt, also maximal bis zu 180 EUR im Jahr."
             },
             {
-                "norm": "§ 28 SGB II / Bildungs- und Teilhabepaket",
-                "extracted_value": "Vollendung des 25. Lebensjahres",
+                "norm": "Bildungs- und Teilhabepaket - Altersgrenze Teilhabeleistungen",
+                "extracted_value": "Unter 18 Jahre (noch nicht volljährig)",
                 "value_type": "TEXT",
-                "context": "Altersgrenze für allgemeine Bildungsleistungen bei Schul- oder Kitabesuch",
-                "evidence_location": "Die übrigen Leistungen können bis zur Vollendung 25. Lebensjahres beantragt werden, wenn eine Kindertageseinrichtung bzw. allgemein- oder berufsbildende Schule besucht wird."
+                "context": "Altersgrenze für den Empfang von Leistungen zur Teilhabe am sozialen und kulturellen Leben.",
+                "evidence_location": "Die Leistungen zur Teilhabe am sozialen und kulturellen Leben können für Kinder und Jugendliche beantragt werden, die noch nicht volljährig (unter 18 Jahre) sind."
             },
             {
-                "norm": "§ 28 Abs. 7 SGB II / Bildungs- und Teilhabepaket",
-                "extracted_value": "unter 18 Jahre",
+                "norm": "Bildungs- und Teilhabepaket - Altersgrenze übrige Bildungsleistungen",
+                "extracted_value": "Bis zur Vollendung des 25. Lebensjahres",
                 "value_type": "TEXT",
-                "context": "Altersgrenze für Leistungen zur Teilhabe am sozialen und kulturellen Leben",
-                "evidence_location": "Die Leistungen zur Teilhabe am sozialen und kulturellen Leben können für Kinder und Jugendliche beantragt werden, die noch nicht volljährig (unter 18 Jahre) sind."
+                "context": "Altersgrenze für sonstige Bildungsleistungen bei Besuch einer Kita oder Schule.",
+                "evidence_location": "Die übrigen Leistungen können bis zur Vollendung 25. Lebensjahres beantragt werden, wenn eine Kindertageseinrichtung bzw. allgemein- oder berufsbildende Schule besucht wird."
             }
         ],
-        "last_updated": "2026-10-18T02:57:20.212797+00:00"
+        "last_updated": "2026-12-01T03:23:21.013601+00:00"
     },
     "praxis_slot_Z10": {
-        "source_hash": "56ab682559aeb220f29217de29c7e6e3319f806f2a476e73efbad718e8bf41e7",
+        "source_hash": "d96c70dc53306f8d05e56e4e1d3ae0636763a1a3f09b254eb65b900b533dc90d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -274,8 +274,8 @@
         "last_updated": "2026-10-18T02:57:32.883730+00:00"
     },
     "praxis_slot_Z11": {
-        "source_hash": "05d34d209eff1edea6e3053e21478991447d06d8125d0f6bc4d57a2273ddb462",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "92418ed1706e16e53e1e08b40197da82f350973a8cea29f812232ae19f577a52",
+        "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741",
         "claims": [
             {
                 "norm": "Abfallberatung Enzkreis Kontakt",
@@ -596,25 +596,18 @@
         "last_updated": "2026-10-18T03:01:03.880840+00:00"
     },
     "praxis_slot_Z25": {
-        "source_hash": "fa48f4518e93c9806c8f4c169ce04bebd9f38ad96d2ffb5ebf952bcb85218d6a",
-        "legal_hash": "4a0c9b15c92aa283b839df5fbbb50cda11d45a4dba86950711e8b92114032065",
+        "source_hash": "bf770ec9727cdc92ba57113f7afd23f61547ab3b234d14e138183e53fc954f01",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
-                "norm": "Abfallwirtschaftssatzung Stadt Pforzheim - Behälterschlossgebühr",
-                "extracted_value": "30,00 €",
-                "value_type": "EURO",
-                "context": "Gebühr für ein Behälterschloss pro Abfallbehälter",
-                "evidence_location": "Die Behälterschlossgebühr beträgt pro Behälter 30,00 €."
-            },
-            {
-                "norm": "§ 12 Abs. 7 Abfallwirtschaftssatzung",
-                "extracted_value": "7,5 Liter pro Person und Woche",
+                "norm": "Abfallgebührensatzung Stadtkreis Pforzheim / Gebührentabelle",
+                "extracted_value": "Gebührentabelle der Abfallwirtschaft Pforzheim zur Verwertung und Beseitigung von Abfällen",
                 "value_type": "TEXT",
-                "context": "Mindestens vorzuhaltendes Restmüllvolumen pro Person und Woche",
-                "evidence_location": "Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten."
+                "context": "Kommunale Gebührenregelung für die Abfallentsorgung im Stadtkreis Pforzheim",
+                "evidence_location": "https://www.abfallwirtschaft-pforzheim.de/fileadmin/user_upload/abfallwirtschaft/Gebuehrentabelle_PF.pdf"
             }
         ],
-        "last_updated": "2026-11-29T03:26:49.314056+00:00"
+        "last_updated": "2026-12-01T03:25:58.200646+00:00"
     },
     "praxis_slot_Z26": {
         "source_hash": "7be68da86bf0279847236ba6d6cf421a0cbee17ae9c10eea835c3a0772006b25",
@@ -834,7 +827,7 @@
         "last_updated": "2026-10-18T03:10:31.480827+00:00"
     },
     "praxis_slot_ENZ_ST_01": {
-        "source_hash": "485514a7ec95e3a45af5ef150815dbf2e9f8beaf91dfe5e764ccca3fe033db48",
+        "source_hash": "a8014d3a0214450555b368a6f94789639a5ef997f8d9b186a255d1ec94af57d9",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -852,7 +845,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "f3b6f3f25768d13c5f92926c493f4446a592a058d6e2ac9ead58437eb2a625e5",
+        "source_hash": "8307d1aa53d0f8e92833dba0cf9655f01a39dbc13f3e43cc6f9aa2c449023b86",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -866,7 +859,7 @@
         "last_updated": "2026-10-18T03:10:58.293260+00:00"
     },
     "praxis_slot_ENZ_ST_04": {
-        "source_hash": "29d394cb5edd651df12297e69b213e5c26412e437f56a7b63e9dbc4dbf6d2df7",
+        "source_hash": "7634294734ccf5c459347ce57459f4c0fa20065afe2126052d1164d027ffd225",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -880,15 +873,15 @@
         "last_updated": "2026-10-18T03:11:06.335858+00:00"
     },
     "praxis_slot_ENZ_ST_05": {
-        "source_hash": "dd13b78125089dd0ae37131c774921c240fe426c0133676e691f9762dd6e1d7c",
+        "source_hash": "6cdd08c6ea255156f0c2b503fdf2d0eb0a333ac2f0f1a485a73a8198d42e2961",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
-        "source_hash": "001707edf496f5d4a868bb2ccf702cb36c6f586c618f32185f68c45f66ca8b89",
+        "source_hash": "85ac5caccaf01b78cd48c64dce8ddd7929a11d29676477da3ed77913dd067506",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_02": {
-        "source_hash": "b58bd3c753b74eeefa12ea08cedcab39dbaf4403e8cc98f0d743218f731342f1",
+        "source_hash": "9f61981bdb4dd33265f671aeae13cbab9099015c7ca661227b06425860eb2551",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -906,7 +899,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
-        "source_hash": "7bd4805cff997550324db88bd301925147697e0286c7979e60c587ef4222a4d9",
+        "source_hash": "810b00b0f0975787210cc2489c2e4de93c324b92a59244e6847394c50c88ea62",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -934,11 +927,11 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "7e517b946695b48bec69fa78206d1183f3e971936a3a25e9d66ca985474f368f",
+        "source_hash": "e89db9cc435e767af8a7490a2b62d852302a44d6ec16a02bf2917507b2418fe7",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "f37f10ebe628ec2217ef321ebbabbf377ca27bcdfb9e246a9e6d452984af76a8",
+        "source_hash": "61bcf20eb0ff1c2783825ee1e23c90f493d6c96ee669d586c8fe6d676edae25f",
         "legal_hash": "0ccdd0af92d54ed505e34c3d48c63e72c01f41839e7de9da98f4585f4d87f1d4",
         "claims": [
             {
@@ -966,7 +959,7 @@
         "last_updated": "2026-11-25T03:29:52.427362+00:00"
     },
     "praxis_slot_ENZ_GM_08": {
-        "source_hash": "28db6c3955eb809be70c1584f2a9e39fb5b7029fdebe6e891cfe2d517d950b9b",
+        "source_hash": "747f4a05683b099b428674066dd10d39dd4576c9a6e3c9313f50bb8c8867ae90",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_09": {
@@ -995,7 +988,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "258eaaed2df0b25abc127064a8dfe1df0bdcc583b2f7e9abaf5c0e26a181bd3b",
+        "source_hash": "0514d933f7aff198cb0fa2370c3f9a1315667f1dd27e8e9c09a6a5461797359e",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -1023,42 +1016,49 @@
         "last_updated": "2026-10-18T03:12:57.658715+00:00"
     },
     "praxis_slot_ENZ_GM_13": {
-        "source_hash": "c83e7aa0f2e5da9b4ec9ffb1445d9dadd5208fd5cc9f344b2b0991b1be75c30c",
+        "source_hash": "b10d7d7f1f24269a5d4b46a5edbf19ab9e5235585aa6ebc2a8b0d1851a712ca6",
+        "legal_hash": "2dbe1a2f9d343b69d4e5bbb0050e09301c3c6af2a24e5dddd95ce502b09869a1",
+        "claims": [
+            {
+                "norm": "Feuerwehr-Entschädigungssatzung - FwES",
+                "extracted_value": "Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen",
+                "value_type": "TEXT",
+                "context": "Öffentliche Bekanntmachung der Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen.",
+                "evidence_location": "Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen (Feuerwehr-Entschädigungssatzung - FwES)"
+            },
+            {
+                "norm": "§ 7 KiTaG",
+                "extracted_value": "Stellenausschreibung für Erzieher (m/w/d), Sozialassistent (m/w/d) oder pädagogische Fachkraft (m/w/d) nach § 7 KiTaG in Vollzeit und unbefristet",
+                "value_type": "TEXT",
+                "context": "Stellenausschreibung der Gemeinde Neulingen zur Verstärkung des Kita-Teams im täglichen Zeitfenster von 7.00 Uhr – 16.00 Uhr.",
+                "evidence_location": "Zur Verstärkung unseres Kita-Teams suchen wir zum nächstmöglichen Zeitpunkt eine/n Erzieher (m/w/d), Sozialassistent (m/w/d) oder pädagogische Fachkraft (m/w/d) nach § 7 KiTaG."
+            }
+        ],
+        "last_updated": "2026-12-01T03:32:56.632837+00:00"
+    },
+    "praxis_slot_ENZ_GM_14": {
+        "source_hash": "1ea8490cb74d8fe8b34386ec7e0cb78e93478dc73ae89a7402e215de2b937bb5",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
-                "norm": "Gemeinde Neulingen Stellenangebot Kämmerer",
-                "extracted_value": "Vergütung im Beschäftigungsverhältnis in EG 12 bzw. Besoldung A10 – A13 (je nach Qualifikation)",
-                "value_type": "TEXT",
-                "context": "Stellenausschreibung für die Position Kämmerer (m/w/d) in Neulingen ab 01.07.2027",
-                "evidence_location": "Zur Verstärkung unseres Führungsteams ist zum 01.07.2027 die Stelle Kämmerer (m/w/d) Unbefristet | Vollzeit | Vergütung im Beschäftigungsverhältnis in EG 12 bzw. Besoldung A10 – A13 (je nach Qualifikation) neu zu besetzen."
-            }
-        ],
-        "last_updated": "2026-10-18T03:13:06.163032+00:00"
-    },
-    "praxis_slot_ENZ_GM_14": {
-        "source_hash": "d23eacde4d6cece249a445a75d1089591b23d3ba0c44b46c93f22ffb637d5fbb",
-        "legal_hash": "e7c72b3774300d46f544b175052ea5cdf74035f0a55feb6d708921713eb75e47",
-        "claims": [
-            {
-                "norm": "§ 11a Abs. 2 Hundesteuersatzung",
-                "extracted_value": "Nach § 11a Abs. 2 Hundesteuersatzung kann die Gemeinde Niefern-Öschelbronn ungültige Hundesteuermarken durch öffentliche Bekanntmachung veröffentlichen.",
-                "value_type": "TEXT",
-                "context": "Öffentliche Bekanntmachung ungültiger Hundesteuermarken durch die Gemeinde Niefern-Öschelbronn",
-                "evidence_location": "Nach § 11a Abs. 2 Hundesteuersatzung kann die Gemeinde Niefern-Öschelbronn durch öffentliche ..."
+                "norm": "Bekanntmachung Abfuhrplan 2027",
+                "extracted_value": "30. November bis 5. Dezember 2026",
+                "value_type": "DATE",
+                "context": "Verteilungszeitraum des Abfuhrplans 2027 an alle Haushalte in Niefern-Öschelbronn.",
+                "evidence_location": "Der neue Abfuhrplan 2027 für Niefern-Öschelbronn wird vom 30. November bis 5. Dezember 2026 an alle ..."
             },
             {
-                "norm": "L 1134",
-                "extracted_value": "Vollsperrung der Landesstraße L 1134 zwischen Dürrmenz und Pinache im Zeitraum vom 4. bis 11. Dezember 2026.",
-                "value_type": "DATE",
-                "context": "Straßensperrung und Verkehrsregelungen auf der L 1134",
-                "evidence_location": "Im Zeitraum vom 4. bis 11. Dezember 2026 wird die Landesstraße L 1134 zwischen Dürrmenz und Pinache ..."
+                "norm": "ReadSpeaker Cookie-Richtlinie",
+                "extracted_value": "360 000 000 Millisekunden (~ 4 Tage)",
+                "value_type": "TEXT",
+                "context": "Standardmäßige Speicherdauer des Vorlese-Service-Cookies ReadSpeakerSettings.",
+                "evidence_location": "Standardmäßig ist die Cookie-Lebensdauer auf 360 000 000 Millisekunden (~ 4 Tage) festgelegt."
             }
         ],
-        "last_updated": "2026-11-24T03:30:58.812351+00:00"
+        "last_updated": "2026-12-01T03:33:25.322242+00:00"
     },
     "praxis_slot_ENZ_GM_15": {
-        "source_hash": "4ad3e15fa784684b3817c5ad21313fe1c52021c3ad73842e8d3141e884a7b71f",
+        "source_hash": "3c0b76130407f562788cdfce4047faff8e2863ebf14650e76f2342538edf851d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1100,7 +1100,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "88b926aa48a3aa43211fae6dbce9ad5eb1e285efe51a5e643e495957bb52ea8b",
+        "source_hash": "b3f3b961e4d24db488ab067fcdc1d4bdc59e926d155372634474a0ac4a2a0921",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1114,7 +1114,7 @@
         "last_updated": "2026-11-10T13:43:44.463961+00:00"
     },
     "praxis_slot_ENZ_GM_18": {
-        "source_hash": "ac57443986701b16be1e4f25fa5ad1daf080dda4032086efead97e4b91b9654d",
+        "source_hash": "5444998849e960c2a0409736f65780f76c05513328894485742006fcffb2616e",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1128,7 +1128,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "69d3507368abd14c0a0f4a53ccf97880b7b2d8ff1e81d8184d403b868f7ebf81",
+        "source_hash": "dfd58d5c187d138cbcc5a9f708206f25a17a3243565086a4a307010274567bae",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1142,7 +1142,7 @@
         "last_updated": "2026-10-18T03:13:57.539802+00:00"
     },
     "praxis_slot_ENZ_GM_20": {
-        "source_hash": "5325292c6950f0827baceefef77d9fec856095115125c0972025f616c917c713",
+        "source_hash": "5c0f46d76ca39b5c6a1cf4fae6baedae2b8eabee02255b2437dd620abc0bb701",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -1184,7 +1184,7 @@
         "last_updated": "2026-11-09T03:19:50.359834+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "7c3ad8826c039823740eaf3487ea74212eacdf980a6e620291cf71c640f34934",
+        "source_hash": "e0e5dcfc2f37911d769ffb57ab35c89f10191e38f619d41f42bc5a9bcfb68cb0",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1198,7 +1198,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "b4565dc59a1e55cfc0960196edaf3408a2b1eb5a4b2ecc40f329974e57a4a9ca",
+        "source_hash": "2fa477f436697f83cdd7a94cdfdbd8791f85eb1ed47cdfccc3c23aaf73403fe9",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1242,7 +1242,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "c56229162b0875d3e62b7c952335cd90e0147f54e86366a058c50927784dd9c7",
+        "source_hash": "5c1f918be5cf032de3e330251cfd13bb330635ea22048a8bf0c5f1083c760180",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {

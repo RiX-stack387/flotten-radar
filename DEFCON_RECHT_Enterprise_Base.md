@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-11-30 04:41:53 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-01 04:44:58 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,9 +206,10 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Ersetzung des Bürgergeldes durch das Grundsicherungsgeld zum 1. Juli 2026 mit strengeren Mitwirkungspflichten sowie neuen Regelungen zum Vermögen und den Wohnkosten. | Gesetzliche Umstellung der Grundsicherung für Arbeitsuchende nach SGB II ab dem 01.07.2026. |
-| **SGB II § 20** | 563 Euro | Höhe des monatlichen Bürgergeld-Regelsatzes 2026 für Alleinstehende. |
-| **SGB II § 12 / 13. Änderungsgesetz zum SGB II** | Wegfall der einjährigen Karenzzeit (bis zu 40.000 Euro); Neuregelung des unschädlichen Schonvermögens auf 5.000 bis 20.000 Euro pro Person. | Änderung der Schonvermögensgrenzen und sofortige Prüfung des Vermögens ab dem 01.07.2026. |
+| **13. Änderungsgesetz zum SGB II** | Das Grundsicherungsgeld löst zum 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab. | Einführung des Grundsicherungsgeldes mit strengeren Mitwirkungspflichten und geänderten Vorschriften bezüglich Vermögenseinsatz und Wohnkosten. |
+| **§ 20 SGB II** | 563 Euro | Monatliche Höhe des Bürgergeld-Regelsatzes für alleinstehende Erwachsene im Jahr 2026. |
+| **§ 12 SGB II / Reform zum 01.07.2026** | Wegfall der einjährigen Karenzzeit für Vermögen (bisher bis zu 40.000 Euro) und Ersetzung durch einen altersabhängigen Freibetrag zwischen 5.000 Euro und 20.000 Euro pro Person ab Leistungsbeginn. | Neuregelung des Schonvermögens beim Grundsicherungsgeld mit sofortiger Vermögensprüfung ab Antragstellung. |
+| **Rentenrückforderung / Erbenhaftung** | 32.517 Euro | Rückzahlungsforderung bezüglich zu viel gezahlter Rente durch die Erben eines verschollenen Vaters. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -320,12 +321,9 @@
 ## [12B] Sektor 12B
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **SGB II** | Das Grundsicherungsgeld besteht aus folgenden Komponenten: Regelbedarf Mehrbedarfe Leistungen für Unterkunft und Heizung Die Leistungshöhe richtet sich nach der individuellen Bedürftigkeit der Antragstellerin/des Antragsstellers. | Komponenten und Bemessungsgrundlage der Leistungen zur Sicherung des Lebensunterhalts (Grundsicherungsgeld) durch das Jobcenter Enzkreis |
-| **SGB II / SGB XII** | Das Bildungspaket unterstützt Kinder und Jugendliche, die bei der Bewilligung von Leistungen nach dem SGB II bzw. SGB XII, Wohngeld oder Kinderzuschlag als Haushaltsmitglieder berücksichtigt werden, und eröffnet ihnen so bessere Lebens- und Entwicklungschancen. | Voraussetzungen für die Gewährung von Leistungen aus dem Bildungs- und Teilhabepaket |
-| **SGB II** | Im Rahmen der Hilfegewährung nach SGB II überprüfen wir die Unterhaltsansprüche der Leistungsempfänger/-innen gegenüber Dritten und setzen diese gegebenenfalls durch. | Prüfung und Durchsetzung von gesetzlichen Unterhaltsansprüchen im Rahmen von SGB II |
-| **§ 6a SGB II** | 01.01.2012 | Beginn der Aufgabenwahrnehmung durch das Jobcenter Enzkreis in Eigenregie (Optionskommune) |
-| **ESF Plus Förderperiode 2021 - 2027** | 165.000 Euro | Jährliches Fördervolumen für regionale ESF-Projekte im Enzkreis für die Förderjahre 2026 und 2027 |
-| **Aufruf vom 03.04.2025 des regionalen ESF-Arbeitskreises Enzkreis** | 31.05.2025 | Ausschluss- bzw. Antragsfrist zur Einreichung von regionalen Projektanträgen bei der L-Bank |
+| **SGB II / Jobcenter Enzkreis** | Das Grundsicherungsgeld besteht aus folgenden Komponenten: Regelbedarf Mehrbedarfe Leistungen für Unterkunft und Heizung | Zusammensetzung der Leistungen zur Sicherung des Lebensunterhalts (Grundsicherungsgeld) im Jobcenter Enzkreis |
+| **ESF Plus Förderperiode 2021 - 2027** | 165.000 Euro | Jährliche Fördermittel des Enzkreises für regionale ESF Plus-Projekte für die Förderjahre 2026 und 2027 |
+| **ESF Plus Projektaufruf Enzkreis** | 31.05.2025 | Antragsfrist zur Einreichung von regionalen Projektanträgen beim regionalen ESF-Arbeitskreis Enzkreis bzw. der L-Bank |
 
 ## [17] Sektor 17
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -346,10 +344,10 @@
 ## [Z9] Sektor Z9
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 28 Abs. 3 SGB II / Bildungs- und Teilhabepaket** | 195,00 Euro Schulbedarf (130,00 Euro am 1. August und 65,00 Euro am 1. Februar) | Persönlicher Schulbedarf für bedürftige Schülerinnen und Schüler |
-| **§ 28 Abs. 7 SGB II / Bildungs- und Teilhabepaket** | 15 EUR monatlich, maximal bis zu 180 EUR im Jahr | Leistungen für die Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft |
-| **§ 28 SGB II / Bildungs- und Teilhabepaket** | Vollendung des 25. Lebensjahres | Altersgrenze für allgemeine Bildungsleistungen bei Schul- oder Kitabesuch |
-| **§ 28 Abs. 7 SGB II / Bildungs- und Teilhabepaket** | unter 18 Jahre | Altersgrenze für Leistungen zur Teilhabe am sozialen und kulturellen Leben |
+| **Bildungs- und Teilhabepaket - Schulbedarf** | 195,00 Euro pro Jahr (130,00 Euro am 1. August und 65,00 Euro am 1. Februar) | Bewilligung für den persönlichen Schulbedarf wie Stifte, Hefte oder Schulranzen. |
+| **Bildungs- und Teilhabepaket - Teilhabe am sozialen und kulturellen Leben** | 15 EUR monatlich (maximal bis zu 180 EUR im Jahr) | Leistungen für Vereinsbeiträge, Musikunterricht oder Freizeiten. |
+| **Bildungs- und Teilhabepaket - Altersgrenze Teilhabeleistungen** | Unter 18 Jahre (noch nicht volljährig) | Altersgrenze für den Empfang von Leistungen zur Teilhabe am sozialen und kulturellen Leben. |
+| **Bildungs- und Teilhabepaket - Altersgrenze übrige Bildungsleistungen** | Bis zur Vollendung des 25. Lebensjahres | Altersgrenze für sonstige Bildungsleistungen bei Besuch einer Kita oder Schule. |
 
 ## [Z10] Sektor Z10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -393,8 +391,7 @@
 ## [Z25] Sektor Z25
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Abfallwirtschaftssatzung Stadt Pforzheim - Behälterschlossgebühr** | 30,00 € | Gebühr für ein Behälterschloss pro Abfallbehälter |
-| **§ 12 Abs. 7 Abfallwirtschaftssatzung** | 7,5 Liter pro Person und Woche | Mindestens vorzuhaltendes Restmüllvolumen pro Person und Woche |
+| **Abfallgebührensatzung Stadtkreis Pforzheim / Gebührentabelle** | Gebührentabelle der Abfallwirtschaft Pforzheim zur Verwertung und Beseitigung von Abfällen | Kommunale Gebührenregelung für die Abfallentsorgung im Stadtkreis Pforzheim |
 
 ## [Z26] Sektor Z26
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -465,13 +462,14 @@
 ## [ENZ_GM_13] Sektor ENZ_GM_13
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Gemeinde Neulingen Stellenangebot Kämmerer** | Vergütung im Beschäftigungsverhältnis in EG 12 bzw. Besoldung A10 – A13 (je nach Qualifikation) | Stellenausschreibung für die Position Kämmerer (m/w/d) in Neulingen ab 01.07.2027 |
+| **Feuerwehr-Entschädigungssatzung - FwES** | Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen | Öffentliche Bekanntmachung der Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen. |
+| **§ 7 KiTaG** | Stellenausschreibung für Erzieher (m/w/d), Sozialassistent (m/w/d) oder pädagogische Fachkraft (m/w/d) nach § 7 KiTaG in Vollzeit und unbefristet | Stellenausschreibung der Gemeinde Neulingen zur Verstärkung des Kita-Teams im täglichen Zeitfenster von 7.00 Uhr – 16.00 Uhr. |
 
 ## [ENZ_GM_14] Sektor ENZ_GM_14
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 11a Abs. 2 Hundesteuersatzung** | Nach § 11a Abs. 2 Hundesteuersatzung kann die Gemeinde Niefern-Öschelbronn ungültige Hundesteuermarken durch öffentliche Bekanntmachung veröffentlichen. | Öffentliche Bekanntmachung ungültiger Hundesteuermarken durch die Gemeinde Niefern-Öschelbronn |
-| **L 1134** | Vollsperrung der Landesstraße L 1134 zwischen Dürrmenz und Pinache im Zeitraum vom 4. bis 11. Dezember 2026. | Straßensperrung und Verkehrsregelungen auf der L 1134 |
+| **Bekanntmachung Abfuhrplan 2027** | 30. November bis 5. Dezember 2026 | Verteilungszeitraum des Abfuhrplans 2027 an alle Haushalte in Niefern-Öschelbronn. |
+| **ReadSpeaker Cookie-Richtlinie** | 360 000 000 Millisekunden (~ 4 Tage) | Standardmäßige Speicherdauer des Vorlese-Service-Cookies ReadSpeakerSettings. |
 
 ## [ENZ_GM_15] Sektor ENZ_GM_15
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

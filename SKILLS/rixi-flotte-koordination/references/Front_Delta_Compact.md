@@ -1,4 +1,16 @@
-RADAR-DELTA COMPACT (2026-11-30 04:41:53)
-- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Ersetzung des Bürgergeldes durch das Grundsicherungsgeld zum 1. Juli 2026 mit strengeren Mitwirkungspflichten sowie neuen Regelungen zum Vermögen und den Wohnkosten.
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II § 12 / 13. Änderungsgesetz zum SGB II: Wegfall der einjährigen Karenzzeit
-- [Z11: Müllgebühren Enzkreis] Abfallberatung Enzkreis Kontakt: Telefon 07231 354838 oder abfallberatung@abfallwirtschaft-enzkreis.de
+RADAR-DELTA COMPACT (2026-12-01)
+- [12B: KdU-Enzkreis Info] SGB II / Jobcenter Enzkreis: Das Grundsicherungsgeld besteht aus folgenden Komponenten: Regelbedarf Mehrbedarfe Leistungen für Unterkunft und Heizung
+- [12B: KdU-Enzkreis Info] ESF Plus Projektaufruf Enzkreis: 31.05.2025
+- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Das Grundsicherungsgeld löst zum 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab.
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 20 SGB II: 563 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 12 SGB II / Reform zum 01.07.2026: Wegfall der einjährigen Karenzzeit für Vermögen
+- [31: Bürgergeld.org - Richtwerte & Rechner] Rentenrückforderung / Erbenhaftung: 32.517 Euro
+- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Schulbedarf: 195,00 Euro pro Jahr
+- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Teilhabe am sozialen und kulturellen Leben: 15 EUR monatlich
+- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Altersgrenze Teilhabeleistungen: Unter 18 Jahre
+- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Altersgrenze übrige Bildungsleistungen: Bis zur Vollendung des 25. Lebensjahres
+- [Z25: Abfallgebühren Pforzheim] Abfallgebührensatzung Stadtkreis Pforzheim / Gebührentabelle: Gebührentabelle der Abfallwirtschaft Pforzheim zur Verwertung und Beseitigung von Abfällen
+- [ENZ_GM_13: Gemeinde Neulingen] Feuerwehr-Entschädigungssatzung - FwES: Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen
+- [ENZ_GM_13: Gemeinde Neulingen] § 7 KiTaG: Stellenausschreibung für Erzieher
+- [ENZ_GM_14: Gemeinde Niefern-Öschelbronn] Bekanntmachung Abfuhrplan 2027: 30. November bis 5. Dezember 2026
+- [ENZ_GM_14: Gemeinde Niefern-Öschelbronn] ReadSpeaker Cookie-Richtlinie: 360 000 000 Millisekunden
