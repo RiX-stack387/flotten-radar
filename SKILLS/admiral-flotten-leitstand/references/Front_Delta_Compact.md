@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-01)
+RADAR-DELTA COMPACT (2026-12-01 04:45:15)
 - [12B: KdU-Enzkreis Info] SGB II / Jobcenter Enzkreis: Das Grundsicherungsgeld besteht aus folgenden Komponenten: Regelbedarf Mehrbedarfe Leistungen für Unterkunft und Heizung
 - [12B: KdU-Enzkreis Info] ESF Plus Projektaufruf Enzkreis: 31.05.2025
 - [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Das Grundsicherungsgeld löst zum 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab.
