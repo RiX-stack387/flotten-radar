@@ -596,18 +596,25 @@
         "last_updated": "2026-10-18T03:01:03.880840+00:00"
     },
     "praxis_slot_Z25": {
-        "source_hash": "bf770ec9727cdc92ba57113f7afd23f61547ab3b234d14e138183e53fc954f01",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "fa48f4518e93c9806c8f4c169ce04bebd9f38ad96d2ffb5ebf952bcb85218d6a",
+        "legal_hash": "4a0c9b15c92aa283b839df5fbbb50cda11d45a4dba86950711e8b92114032065",
         "claims": [
             {
-                "norm": "Abfallgebührensatzung Stadtkreis Pforzheim / Gebührentabelle",
-                "extracted_value": "Gebührentabelle der Abfallwirtschaft Pforzheim zur Verwertung und Beseitigung von Abfällen",
+                "norm": "Behälterschlossgebühr",
+                "extracted_value": "30,00 €",
+                "value_type": "EURO",
+                "context": "Gebühr für das Anbringen eines Behälterschlosses pro Müllbehälter.",
+                "evidence_location": "Die Behälterschlossgebühr beträgt pro Behälter 30,00 €."
+            },
+            {
+                "norm": "§ 12 Abs. 7 Abfallwirtschaftssatzung",
+                "extracted_value": "7,5 Liter pro Person und Woche",
                 "value_type": "TEXT",
-                "context": "Kommunale Gebührenregelung für die Abfallentsorgung im Stadtkreis Pforzheim",
-                "evidence_location": "https://www.abfallwirtschaft-pforzheim.de/fileadmin/user_upload/abfallwirtschaft/Gebuehrentabelle_PF.pdf"
+                "context": "Vorgeschriebenes Mindestvolumen für Restmüll je Person und Woche.",
+                "evidence_location": "Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten."
             }
         ],
-        "last_updated": "2026-12-01T03:25:58.200646+00:00"
+        "last_updated": "2026-12-02T03:23:52.041195+00:00"
     },
     "praxis_slot_Z26": {
         "source_hash": "7be68da86bf0279847236ba6d6cf421a0cbee17ae9c10eea835c3a0772006b25",
@@ -827,7 +834,7 @@
         "last_updated": "2026-10-18T03:10:31.480827+00:00"
     },
     "praxis_slot_ENZ_ST_01": {
-        "source_hash": "a8014d3a0214450555b368a6f94789639a5ef997f8d9b186a255d1ec94af57d9",
+        "source_hash": "d8fa1f1471c99d5ca1d159822d3a9d3239c82a9f47d184f19336f8beb5288218",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -845,7 +852,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "8307d1aa53d0f8e92833dba0cf9655f01a39dbc13f3e43cc6f9aa2c449023b86",
+        "source_hash": "bce1c7a41106844de37f369205f72e955a23263fd75d68a024cae73be26b5df5",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -873,11 +880,11 @@
         "last_updated": "2026-10-18T03:11:06.335858+00:00"
     },
     "praxis_slot_ENZ_ST_05": {
-        "source_hash": "6cdd08c6ea255156f0c2b503fdf2d0eb0a333ac2f0f1a485a73a8198d42e2961",
+        "source_hash": "b04d6de0d8a8f3a5a54dc870965ffbabf323d4bc62784f673dc806ffb4a4321e",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
-        "source_hash": "85ac5caccaf01b78cd48c64dce8ddd7929a11d29676477da3ed77913dd067506",
+        "source_hash": "7acecfe7913cbbe0bf40ed01bff3d76550e5c569573660b6116ef3a207042daf",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_02": {
@@ -895,11 +902,11 @@
         "last_updated": "2026-10-18T03:11:32.952177+00:00"
     },
     "praxis_slot_ENZ_GM_03": {
-        "source_hash": "ccf8269d5def5d4f42ba74c4a27f4231c9049fd7b114cdc717401a3e42321213",
+        "source_hash": "8cc95cdd6d62819ff78f61b3a400c4b72051dd504c5b22a11f02b065b352e1b7",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
-        "source_hash": "810b00b0f0975787210cc2489c2e4de93c324b92a59244e6847394c50c88ea62",
+        "source_hash": "437a36eed75fab4c040124f0d4cf21e95596f17d647f54639f41cd52e59c5734",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -927,11 +934,11 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "e89db9cc435e767af8a7490a2b62d852302a44d6ec16a02bf2917507b2418fe7",
+        "source_hash": "3d440623e72fbe9956153b6cf3fab185a519f39d8575827f8a4e0e773313a9c6",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "61bcf20eb0ff1c2783825ee1e23c90f493d6c96ee669d586c8fe6d676edae25f",
+        "source_hash": "8c92b7a11251b45942f81e6cc532e1485cb8e4577a598bd59fc277d047e4f15c",
         "legal_hash": "0ccdd0af92d54ed505e34c3d48c63e72c01f41839e7de9da98f4585f4d87f1d4",
         "claims": [
             {
@@ -959,15 +966,15 @@
         "last_updated": "2026-11-25T03:29:52.427362+00:00"
     },
     "praxis_slot_ENZ_GM_08": {
-        "source_hash": "747f4a05683b099b428674066dd10d39dd4576c9a6e3c9313f50bb8c8867ae90",
+        "source_hash": "7c63f62d621acd337cb9ada5cd19f6b6a05c55780447136a639681b2372caf71",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_09": {
-        "source_hash": "a70b46658f526012c9451f238dd8a8995e71fc6a4131f8e803c33034a814d81f",
+        "source_hash": "e00ecbfa96d124dfd34e7f8d6d31dd036b635ab1c9e385fa371bf2231e17b683",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_10": {
-        "source_hash": "7b9a33e6c36864153ae8febc70cf6ca0cf387356ac41e360dce1b5ec71004e47",
+        "source_hash": "6bcafb01cea07f4fb664a2f73e974dc575203bfe2ace8201285a3b0ccb3ccbfe",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -988,7 +995,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "0514d933f7aff198cb0fa2370c3f9a1315667f1dd27e8e9c09a6a5461797359e",
+        "source_hash": "f1a22a76fb1f05ba25721609259d51ccb3cf6a6057aea0822daca2b3c94549b1",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -1002,7 +1009,7 @@
         "last_updated": "2026-11-17T00:09:19.747347+00:00"
     },
     "praxis_slot_ENZ_GM_12": {
-        "source_hash": "8a61aaef8e2caa43c2e5fa8f34378526b06b4d3fe460e7b1ffa88080f8141aa6",
+        "source_hash": "51d049fb60b1f5933e453ee1567ae34be2b42dfd38159643ac19c0522ecef821",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1016,7 +1023,7 @@
         "last_updated": "2026-10-18T03:12:57.658715+00:00"
     },
     "praxis_slot_ENZ_GM_13": {
-        "source_hash": "b10d7d7f1f24269a5d4b46a5edbf19ab9e5235585aa6ebc2a8b0d1851a712ca6",
+        "source_hash": "1ba34f099434f66d6c45da7c0ef61b28c5ff1afabf0f5379939068804602840a",
         "legal_hash": "2dbe1a2f9d343b69d4e5bbb0050e09301c3c6af2a24e5dddd95ce502b09869a1",
         "claims": [
             {
@@ -1037,7 +1044,7 @@
         "last_updated": "2026-12-01T03:32:56.632837+00:00"
     },
     "praxis_slot_ENZ_GM_14": {
-        "source_hash": "1ea8490cb74d8fe8b34386ec7e0cb78e93478dc73ae89a7402e215de2b937bb5",
+        "source_hash": "4f158f52c0fd8992a9a10844cf44b2c312f8e3938dbff2f934844c99eb5a70b2",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1058,7 +1065,7 @@
         "last_updated": "2026-12-01T03:33:25.322242+00:00"
     },
     "praxis_slot_ENZ_GM_15": {
-        "source_hash": "3c0b76130407f562788cdfce4047faff8e2863ebf14650e76f2342538edf851d",
+        "source_hash": "eaea16c2601d887ad6d9d7f53bd2c630262e5e155f77f010374a14a9e08c5337",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1072,7 +1079,7 @@
         "last_updated": "2026-10-18T03:13:23.162252+00:00"
     },
     "praxis_slot_ENZ_GM_16": {
-        "source_hash": "39a80813182f23ded0fb4d47876d0b958c2c0ab34d1fd2287353a3d5cfd16605",
+        "source_hash": "66b16741792cde439e751d4670308f242335da4dd98c267af3ff7d91ae170d89",
         "legal_hash": "2dbe1a2f9d343b69d4e5bbb0050e09301c3c6af2a24e5dddd95ce502b09869a1",
         "claims": [
             {
@@ -1100,7 +1107,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "b3f3b961e4d24db488ab067fcdc1d4bdc59e926d155372634474a0ac4a2a0921",
+        "source_hash": "801739e58553dc086be55236afba19b299a44d5eac8fbb3d670dc439b3547fc3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1114,7 +1121,7 @@
         "last_updated": "2026-11-10T13:43:44.463961+00:00"
     },
     "praxis_slot_ENZ_GM_18": {
-        "source_hash": "5444998849e960c2a0409736f65780f76c05513328894485742006fcffb2616e",
+        "source_hash": "e4d9ed435683becb88be87dbd67aa7f2b6cd2350e7a94a9daa571f051b655761",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1128,7 +1135,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "dfd58d5c187d138cbcc5a9f708206f25a17a3243565086a4a307010274567bae",
+        "source_hash": "1cdf2bf9b938394b15c40b577a4e9522cd0ffbf07fb257ca67b3d09c9865bdc0",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1156,35 +1163,28 @@
         "last_updated": "2026-10-18T03:14:08.134738+00:00"
     },
     "praxis_slot_ENZ_GM_21": {
-        "source_hash": "31346377fe80426f35abefc110bdaf581bcd669e5199c7406a9cd333557d8efc",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "b784c5f30f7a3a24d12dda4ecc40bb95fa09abc7679da55ee52714d9724d4518",
+        "legal_hash": "d9a847a1a79ab44825bbf8e5720bca771d53d1344d871bf9be1567382a022718",
         "claims": [
             {
                 "norm": "Art. 6 Abs. 1 f) DSGVO",
                 "extracted_value": "Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen.",
                 "value_type": "TEXT",
-                "context": "Speicherung und Löschung von IP-Adressen bei der Einbindung des NETZMonitors der Netze BW GmbH",
+                "context": "Speicherfrist und Anonymisierung von IP-Adressen im Rahmen der Datenverarbeitung des NETZMonitors der Netze BW auf der kommunalen Website.",
                 "evidence_location": "Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen."
             },
             {
-                "norm": "Art. 6 Abs. 1 s. 1 lit. a DSGVO",
-                "extracted_value": "Rechtsgrundlage für die Verarbeitung personenbezogener Daten beim Dienst YouTube",
+                "norm": "Cookie-Richtlinie Gemeinde Wiernsheim",
+                "extracted_value": "Alle hwdatenschutz_cookie_ haben eine Bestandsdauer von einem Monat und laufen nach diesem Zeitraum ab.",
                 "value_type": "TEXT",
-                "context": "Einwilligung zur Verarbeitung personenbezogener Daten für die Einbettung von YouTube-Videos",
-                "evidence_location": "Art. 6 Abs. 1 s. 1 lit. a DSGVO"
-            },
-            {
-                "norm": "Art. 6 Abs. 1 s. 1 lit. e DSGVO",
-                "extracted_value": "Rechtsgrundlage für die Verarbeitung personenbezogener Daten bei Online-Formularen der Gemeinde Wiernsheim",
-                "value_type": "TEXT",
-                "context": "Verarbeitung von Nutzerdaten bei der Anwendung von Online-Formularen auf der Webseite",
-                "evidence_location": "Art. 6 Abs. 1 s. 1 lit. e DSGVO"
+                "context": "Bestandsdauer essentieller hwdatenschutz_cookie_ Cookies auf der Website der Gemeinde Wiernsheim.",
+                "evidence_location": "Alle hwdatenschutz_cookie_ haben eine Bestandsdauer von einem Monat und laufen nach diesem Zeitraum ab."
             }
         ],
-        "last_updated": "2026-11-09T03:19:50.359834+00:00"
+        "last_updated": "2026-12-02T03:32:03.922431+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "e0e5dcfc2f37911d769ffb57ab35c89f10191e38f619d41f42bc5a9bcfb68cb0",
+        "source_hash": "d3a69b26befe8caf5cbb9aa23cd41478496b6cde7694317051d7d116c2e18cf8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1198,7 +1198,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "2fa477f436697f83cdd7a94cdfdbd8791f85eb1ed47cdfccc3c23aaf73403fe9",
+        "source_hash": "62c56d7f5244b5eb580f49f3b937a40132cc1dbe1f923e83b0dbd4583a6765bb",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1242,7 +1242,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "5c1f918be5cf032de3e330251cfd13bb330635ea22048a8bf0c5f1083c760180",
+        "source_hash": "c765f497acdebc3b31146e1fee4d64b7fc6b60be6558ac2ecc43ab66187c1ce1",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {
@@ -1397,7 +1397,7 @@
         "last_updated": "2026-11-14T06:52:38.290994+00:00"
     },
     "praxis_slot_Z40": {
-        "source_hash": "e34defb78186ce59237fb4028eeed15eaaed4f6584a411804cacdd429ea51df1",
+        "source_hash": "a87763c4d4e45f98e936b889ceb20359d1cc1b98864e921e2954670210dd40d7",
         "legal_hash": "9c6ab7738a51e6bda2fad3b31d646cf371b528e739a47ef27ff983e3d59a38b5",
         "claims": [
             {

@@ -1,16 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-01 04:45:15)
-- [12B: KdU-Enzkreis Info] SGB II / Jobcenter Enzkreis: Das Grundsicherungsgeld besteht aus folgenden Komponenten: Regelbedarf Mehrbedarfe Leistungen für Unterkunft und Heizung
-- [12B: KdU-Enzkreis Info] ESF Plus Projektaufruf Enzkreis: 31.05.2025
-- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Das Grundsicherungsgeld löst zum 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab.
-- [31: Bürgergeld.org - Richtwerte & Rechner] § 20 SGB II: 563 Euro
-- [31: Bürgergeld.org - Richtwerte & Rechner] § 12 SGB II / Reform zum 01.07.2026: Wegfall der einjährigen Karenzzeit für Vermögen
-- [31: Bürgergeld.org - Richtwerte & Rechner] Rentenrückforderung / Erbenhaftung: 32.517 Euro
-- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Schulbedarf: 195,00 Euro pro Jahr
-- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Teilhabe am sozialen und kulturellen Leben: 15 EUR monatlich
-- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Altersgrenze Teilhabeleistungen: Unter 18 Jahre
-- [Z9: BuT Enzkreis (Jobcenter)] Bildungs- und Teilhabepaket - Altersgrenze übrige Bildungsleistungen: Bis zur Vollendung des 25. Lebensjahres
-- [Z25: Abfallgebühren Pforzheim] Abfallgebührensatzung Stadtkreis Pforzheim / Gebührentabelle: Gebührentabelle der Abfallwirtschaft Pforzheim zur Verwertung und Beseitigung von Abfällen
-- [ENZ_GM_13: Gemeinde Neulingen] Feuerwehr-Entschädigungssatzung - FwES: Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen
-- [ENZ_GM_13: Gemeinde Neulingen] § 7 KiTaG: Stellenausschreibung für Erzieher
-- [ENZ_GM_14: Gemeinde Niefern-Öschelbronn] Bekanntmachung Abfuhrplan 2027: 30. November bis 5. Dezember 2026
-- [ENZ_GM_14: Gemeinde Niefern-Öschelbronn] ReadSpeaker Cookie-Richtlinie: 360 000 000 Millisekunden
+RADAR-DELTA COMPACT (2026-12-02)
+- [Z25: Abfallgebühren Pforzheim] Behälterschlossgebühr: 30,00 €
+- [Z25: Abfallgebühren Pforzheim] § 12 Abs. 7 Abfallwirtschaftssatzung: 7,5 Liter pro Person und Woche
+- [ENZ_GM_21: Gemeinde Wiernsheim] Cookie-Richtlinie Gemeinde Wiernsheim: Alle hwdatenschutz_cookie_ haben eine Bestandsdauer von einem Monat und laufen nach diesem Zeitraum ab.

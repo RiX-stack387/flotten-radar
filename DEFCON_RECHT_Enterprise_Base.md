@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-01 04:45:15 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-02 04:42:46 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -391,7 +391,8 @@
 ## [Z25] Sektor Z25
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Abfallgebührensatzung Stadtkreis Pforzheim / Gebührentabelle** | Gebührentabelle der Abfallwirtschaft Pforzheim zur Verwertung und Beseitigung von Abfällen | Kommunale Gebührenregelung für die Abfallentsorgung im Stadtkreis Pforzheim |
+| **Behälterschlossgebühr** | 30,00 € | Gebühr für das Anbringen eines Behälterschlosses pro Müllbehälter. |
+| **§ 12 Abs. 7 Abfallwirtschaftssatzung** | 7,5 Liter pro Person und Woche | Vorgeschriebenes Mindestvolumen für Restmüll je Person und Woche. |
 
 ## [Z26] Sektor Z26
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -506,9 +507,8 @@
 ## [ENZ_GM_21] Sektor ENZ_GM_21
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 f) DSGVO** | Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen. | Speicherung und Löschung von IP-Adressen bei der Einbindung des NETZMonitors der Netze BW GmbH |
-| **Art. 6 Abs. 1 s. 1 lit. a DSGVO** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten beim Dienst YouTube | Einwilligung zur Verarbeitung personenbezogener Daten für die Einbettung von YouTube-Videos |
-| **Art. 6 Abs. 1 s. 1 lit. e DSGVO** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten bei Online-Formularen der Gemeinde Wiernsheim | Verarbeitung von Nutzerdaten bei der Anwendung von Online-Formularen auf der Webseite |
+| **Art. 6 Abs. 1 f) DSGVO** | Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen. | Speicherfrist und Anonymisierung von IP-Adressen im Rahmen der Datenverarbeitung des NETZMonitors der Netze BW auf der kommunalen Website. |
+| **Cookie-Richtlinie Gemeinde Wiernsheim** | Alle hwdatenschutz_cookie_ haben eine Bestandsdauer von einem Monat und laufen nach diesem Zeitraum ab. | Bestandsdauer essentieller hwdatenschutz_cookie_ Cookies auf der Website der Gemeinde Wiernsheim. |
 
 ## [ENZ_GM_22] Sektor ENZ_GM_22
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
