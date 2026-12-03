@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-02 04:43:04 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-03 04:44:43 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -463,8 +463,7 @@
 ## [ENZ_GM_13] Sektor ENZ_GM_13
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Feuerwehr-Entschädigungssatzung - FwES** | Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen | Öffentliche Bekanntmachung der Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen. |
-| **§ 7 KiTaG** | Stellenausschreibung für Erzieher (m/w/d), Sozialassistent (m/w/d) oder pädagogische Fachkraft (m/w/d) nach § 7 KiTaG in Vollzeit und unbefristet | Stellenausschreibung der Gemeinde Neulingen zur Verstärkung des Kita-Teams im täglichen Zeitfenster von 7.00 Uhr – 16.00 Uhr. |
+| **AbwS § 41** | Nach § 41 der Satzung über die öffentliche Abwasser­beseitigung (AbwS) werden Wassermengen, die nachweislich nicht in die öffentliche Abwasseranlagen eingeleitet werden, auf Antrag des Gebührenschuldners bei der Bemessung der Abwassergebühren abgesetzt. | Absetzungen bei Abwassergebühren und Tierbestand in der Gemeinde Neulingen |
 
 ## [ENZ_GM_14] Sektor ENZ_GM_14
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

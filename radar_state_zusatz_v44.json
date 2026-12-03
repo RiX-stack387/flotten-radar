@@ -53,7 +53,7 @@
         "last_updated": "2026-10-18T02:56:05.962556+00:00"
     },
     "praxis_slot_Z3": {
-        "source_hash": "da7357b9ad669ef650275d4fd2baca16a5b5df5e3a4ff3d71158e4787d526b05",
+        "source_hash": "5b846a77a3c22693cab9b02d7505b097ea97a099edf41a69f6202d26c9e84eaf",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -852,7 +852,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "bce1c7a41106844de37f369205f72e955a23263fd75d68a024cae73be26b5df5",
+        "source_hash": "92b74948ec264af7050e21d7cc643536b70f3d188f5e49c8ed27cd24da014583",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -866,7 +866,7 @@
         "last_updated": "2026-10-18T03:10:58.293260+00:00"
     },
     "praxis_slot_ENZ_ST_04": {
-        "source_hash": "7634294734ccf5c459347ce57459f4c0fa20065afe2126052d1164d027ffd225",
+        "source_hash": "2b660b62269bc28e57b314afab3f3f0a4623a066015e986c20247c2fb79cabfc",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -884,7 +884,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
-        "source_hash": "7acecfe7913cbbe0bf40ed01bff3d76550e5c569573660b6116ef3a207042daf",
+        "source_hash": "973a9a298826b66bfb30f8d3864b60a1f28169440e96f55e5c6d14cb72740daa",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_02": {
@@ -902,11 +902,11 @@
         "last_updated": "2026-10-18T03:11:32.952177+00:00"
     },
     "praxis_slot_ENZ_GM_03": {
-        "source_hash": "8cc95cdd6d62819ff78f61b3a400c4b72051dd504c5b22a11f02b065b352e1b7",
+        "source_hash": "0cd19939b91b77d4508e098e46f9d45995587a90f2ad421c7280e616f48f9d9c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
-        "source_hash": "437a36eed75fab4c040124f0d4cf21e95596f17d647f54639f41cd52e59c5734",
+        "source_hash": "d605a0fa3520ad17de436f32dd72f041c8681a3e4854c8e948697a10bb52f78d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -934,11 +934,11 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "3d440623e72fbe9956153b6cf3fab185a519f39d8575827f8a4e0e773313a9c6",
+        "source_hash": "7c11d6be6efaf1f9aeb71a75a984b64d7ef6e0b86ceab50152ec468c0996392c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "8c92b7a11251b45942f81e6cc532e1485cb8e4577a598bd59fc277d047e4f15c",
+        "source_hash": "6b5aebaff12948b63493bb0da3b7d942c9b867b075b2ff27ae714de4eb2d7dc3",
         "legal_hash": "0ccdd0af92d54ed505e34c3d48c63e72c01f41839e7de9da98f4585f4d87f1d4",
         "claims": [
             {
@@ -974,7 +974,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_10": {
-        "source_hash": "6bcafb01cea07f4fb664a2f73e974dc575203bfe2ace8201285a3b0ccb3ccbfe",
+        "source_hash": "e8c28aa7cef829c97d7d3dfc4adc4dca4066c7d37c53256f0d5b9ad1ce718173",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -995,7 +995,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "f1a22a76fb1f05ba25721609259d51ccb3cf6a6057aea0822daca2b3c94549b1",
+        "source_hash": "4969dffc86d8a6d65a0f7bd6fc3b04777a0740c86148bc55cc8aca39f070dae9",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -1009,7 +1009,7 @@
         "last_updated": "2026-11-17T00:09:19.747347+00:00"
     },
     "praxis_slot_ENZ_GM_12": {
-        "source_hash": "51d049fb60b1f5933e453ee1567ae34be2b42dfd38159643ac19c0522ecef821",
+        "source_hash": "3f46e244a109413847f95192dc2b178062dfc26962e6859fb2108c4a5f60e043",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1023,28 +1023,21 @@
         "last_updated": "2026-10-18T03:12:57.658715+00:00"
     },
     "praxis_slot_ENZ_GM_13": {
-        "source_hash": "1ba34f099434f66d6c45da7c0ef61b28c5ff1afabf0f5379939068804602840a",
-        "legal_hash": "2dbe1a2f9d343b69d4e5bbb0050e09301c3c6af2a24e5dddd95ce502b09869a1",
+        "source_hash": "9936bf5e577151ef5256427ed292f483e4ec165e64c2feebb601b94ee5ab794f",
+        "legal_hash": "554fee63133ea9cc78e0f393cb0316256a922ee872ce9b8eb0f28eddba0ee8fe",
         "claims": [
             {
-                "norm": "Feuerwehr-Entschädigungssatzung - FwES",
-                "extracted_value": "Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen",
+                "norm": "AbwS § 41",
+                "extracted_value": "Nach § 41 der Satzung über die öffentliche Abwasser­beseitigung (AbwS) werden Wassermengen, die nachweislich nicht in die öffentliche Abwasseranlagen eingeleitet werden, auf Antrag des Gebührenschuldners bei der Bemessung der Abwassergebühren abgesetzt.",
                 "value_type": "TEXT",
-                "context": "Öffentliche Bekanntmachung der Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen.",
-                "evidence_location": "Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen (Feuerwehr-Entschädigungssatzung - FwES)"
-            },
-            {
-                "norm": "§ 7 KiTaG",
-                "extracted_value": "Stellenausschreibung für Erzieher (m/w/d), Sozialassistent (m/w/d) oder pädagogische Fachkraft (m/w/d) nach § 7 KiTaG in Vollzeit und unbefristet",
-                "value_type": "TEXT",
-                "context": "Stellenausschreibung der Gemeinde Neulingen zur Verstärkung des Kita-Teams im täglichen Zeitfenster von 7.00 Uhr – 16.00 Uhr.",
-                "evidence_location": "Zur Verstärkung unseres Kita-Teams suchen wir zum nächstmöglichen Zeitpunkt eine/n Erzieher (m/w/d), Sozialassistent (m/w/d) oder pädagogische Fachkraft (m/w/d) nach § 7 KiTaG."
+                "context": "Absetzungen bei Abwassergebühren und Tierbestand in der Gemeinde Neulingen",
+                "evidence_location": "Nach § 41 der Satzung über die öffentliche Abwasser­beseitigung (AbwS) werden Wassermengen, die nachweislich nicht in die öffentliche Abwasseranlagen eingeleitet werden, auf Antrag des Gebührenschuldners bei der Bemessung der Abwassergebühren abgesetzt."
             }
         ],
-        "last_updated": "2026-12-01T03:32:56.632837+00:00"
+        "last_updated": "2026-12-03T03:32:25.839804+00:00"
     },
     "praxis_slot_ENZ_GM_14": {
-        "source_hash": "4f158f52c0fd8992a9a10844cf44b2c312f8e3938dbff2f934844c99eb5a70b2",
+        "source_hash": "181458a1baecd60b402d126649d18e8d75940c79bf1e3b70ce3c92a09a15369f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1065,7 +1058,7 @@
         "last_updated": "2026-12-01T03:33:25.322242+00:00"
     },
     "praxis_slot_ENZ_GM_15": {
-        "source_hash": "eaea16c2601d887ad6d9d7f53bd2c630262e5e155f77f010374a14a9e08c5337",
+        "source_hash": "f9d8e63183d7050455753dd7c47c3b7b9f37836d091cb6fd822146729b714d2f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1107,7 +1100,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "801739e58553dc086be55236afba19b299a44d5eac8fbb3d670dc439b3547fc3",
+        "source_hash": "04820215dd1dda811ac6b188d7837b9a6e871b5ae3bbd2c08974a4bf876be494",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1135,7 +1128,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "1cdf2bf9b938394b15c40b577a4e9522cd0ffbf07fb257ca67b3d09c9865bdc0",
+        "source_hash": "da697b43878ec84f4e7d42291b1e80da384474d9c382eeda267bec1a0700d60d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1163,8 +1156,8 @@
         "last_updated": "2026-10-18T03:14:08.134738+00:00"
     },
     "praxis_slot_ENZ_GM_21": {
-        "source_hash": "b784c5f30f7a3a24d12dda4ecc40bb95fa09abc7679da55ee52714d9724d4518",
-        "legal_hash": "d9a847a1a79ab44825bbf8e5720bca771d53d1344d871bf9be1567382a022718",
+        "source_hash": "b8dc01ccdcf8144490001b10322f0b569deed944bd48e85cad32e17518c2aa26",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
                 "norm": "Art. 6 Abs. 1 f) DSGVO",
@@ -1184,7 +1177,7 @@
         "last_updated": "2026-12-02T03:32:03.922431+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "d3a69b26befe8caf5cbb9aa23cd41478496b6cde7694317051d7d116c2e18cf8",
+        "source_hash": "4b51eed09557d72e957d83b34327f2ccf8095c4bb5bd6ec41c7e23dda17a65cc",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1198,7 +1191,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "62c56d7f5244b5eb580f49f3b937a40132cc1dbe1f923e83b0dbd4583a6765bb",
+        "source_hash": "ad6fa7b1ce7d8e6dd782126124f334bf44455ec5c77437936054f4acffe893d1",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1238,11 +1231,11 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_K5_WOHNBAU": {
-        "source_hash": "dba8b4db401fc34b70cab7ddfd2fc4e2459e295c656c3a694cb4ac33d75f5132",
+        "source_hash": "dbb234f9e1a5c4511066c3b9eb30e740196e5934024e111c32b956c6b6687d70",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "c765f497acdebc3b31146e1fee4d64b7fc6b60be6558ac2ecc43ab66187c1ce1",
+        "source_hash": "ba75fe68418f49290b207e0d725df0160693bc8a9d5fe647481644514fa1f2c0",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {
