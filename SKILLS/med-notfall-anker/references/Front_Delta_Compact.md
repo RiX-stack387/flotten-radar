@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-04)
+RADAR-DELTA COMPACT (2026-12-04 04:42:22)
 - [Z25: Abfallgebühren Pforzheim] § 12 Abs. 7 Abfallwirtschaftssatzung Stadt Pforzheim: Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten.
 - [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Jahresgebühr): 75,00 €
 - [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Behälterschlossgebühr): 30,00 €
