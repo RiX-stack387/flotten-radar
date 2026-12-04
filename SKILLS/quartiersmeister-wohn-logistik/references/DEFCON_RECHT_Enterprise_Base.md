@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-03 04:45:01 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-04 04:42:04 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -391,8 +391,16 @@
 ## [Z25] Sektor Z25
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Behälterschlossgebühr** | 30,00 € | Gebühr für das Anbringen eines Behälterschlosses pro Müllbehälter. |
-| **§ 12 Abs. 7 Abfallwirtschaftssatzung** | 7,5 Liter pro Person und Woche | Vorgeschriebenes Mindestvolumen für Restmüll je Person und Woche. |
+| **§ 12 Abs. 7 Abfallwirtschaftssatzung Stadt Pforzheim** | Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten. | Kommunale Satzungsvorgabe zum verbindlich vorzuhaltenden Mindestbehältervolumen für Restmüll je Einwohner und Woche in Pforzheim. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Jahresgebühr)** | 75,00 € | Reguläre Jahresgebühr für Abfallanschlussnehmer im Stadtkreis Pforzheim. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Behälterschlossgebühr)** | 30,00 € | Einmalige oder gesonderte Gebühr für die Anbringung bzw. Bereitstellung eines Behälterschlosses pro Müllbehälter. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 60 l)** | 4,79 € | Gebühr je Leerung für einen Restmüllbehälter mit 60 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 120 l)** | 7,67 € | Gebühr je Leerung für einen Restmüllbehälter mit 120 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 240 l)** | 13,95 € | Gebühr je Leerung für einen Restmüllbehälter mit 240 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 60 l)** | 1,50 € | Gebühr je Leerung für einen Bioabfallbehälter mit 60 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 120 l)** | 2,42 € | Gebühr je Leerung für einen Bioabfallbehälter mit 120 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 240 l)** | 4,29 € | Gebühr je Leerung für einen Bioabfallbehälter mit 240 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Müllgroßbehälter 1.100 l zweiwöchentlich)** | 1201,98 € | Gebühr für einen 1.100 Liter Restmüllgroßbehälter bei zweiwöchentlicher Leerung. |
 
 ## [Z26] Sektor Z26
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

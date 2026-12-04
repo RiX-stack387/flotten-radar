@@ -1,2 +1,11 @@
-RADAR-DELTA COMPACT (2026-12-03 04:45:01)
-- [ENZ_GM_13: Gemeinde Neulingen] AbwS § 41: Nach § 41 der Satzung über die öffentliche Abwasser­beseitigung
+RADAR-DELTA COMPACT (2026-12-04)
+- [Z25: Abfallgebühren Pforzheim] § 12 Abs. 7 Abfallwirtschaftssatzung Stadt Pforzheim: Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten.
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Jahresgebühr): 75,00 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Behälterschlossgebühr): 30,00 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 60 l): 4,79 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 120 l): 7,67 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 240 l): 13,95 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 60 l): 1,50 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 120 l): 2,42 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 240 l): 4,29 €
+- [Z25: Abfallgebühren Pforzheim] Abfallwirtschaftssatzung Stadt Pforzheim (Müllgroßbehälter 1.100 l zweiwöchentlich): 1201,98 €
