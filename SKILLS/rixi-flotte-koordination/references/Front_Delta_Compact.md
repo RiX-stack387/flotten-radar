@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-05)
+RADAR-DELTA COMPACT (2026-12-05 04:42:25)
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II: Das Grundsicherungsgeld ist seit dem 1. Juli 2026 die staatliche Grundsicherung für Arbeitsuchende nach SGB II und sichert das Existenzminimum.
 - [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: 01.07.2026
 - [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II: Übernahme von Miete, Nebenkosten und Heizkosten
