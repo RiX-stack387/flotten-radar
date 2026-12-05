@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-04 04:42:22 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-05 04:42:08 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,10 +206,12 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Das Grundsicherungsgeld löst zum 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab. | Einführung des Grundsicherungsgeldes mit strengeren Mitwirkungspflichten und geänderten Vorschriften bezüglich Vermögenseinsatz und Wohnkosten. |
-| **§ 20 SGB II** | 563 Euro | Monatliche Höhe des Bürgergeld-Regelsatzes für alleinstehende Erwachsene im Jahr 2026. |
-| **§ 12 SGB II / Reform zum 01.07.2026** | Wegfall der einjährigen Karenzzeit für Vermögen (bisher bis zu 40.000 Euro) und Ersetzung durch einen altersabhängigen Freibetrag zwischen 5.000 Euro und 20.000 Euro pro Person ab Leistungsbeginn. | Neuregelung des Schonvermögens beim Grundsicherungsgeld mit sofortiger Vermögensprüfung ab Antragstellung. |
-| **Rentenrückforderung / Erbenhaftung** | 32.517 Euro | Rückzahlungsforderung bezüglich zu viel gezahlter Rente durch die Erben eines verschollenen Vaters. |
+| **SGB II** | Das Grundsicherungsgeld ist seit dem 1. Juli 2026 die staatliche Grundsicherung für Arbeitsuchende nach SGB II und sichert das Existenzminimum. | Einführung des Grundsicherungsgeldes als Nachfolgeförderung des Bürgergeldes |
+| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Inkrafttreten der Reform zum Grundsicherungsgeld mit strengeren Mitwirkungspflichten und Neuregelungen zu Vermögen und Wohnkosten |
+| **§ 20 SGB II** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026 |
+| **§ 22 SGB II** | Übernahme von Miete, Nebenkosten und Heizkosten | Bedarfe für Unterkunft und Heizung (KdU) im Rahmen des Existenzminimums |
+| **§ 12 SGB II** | 5.000 bis 20.000 Euro | Altersabhängiger Freibetrag für unschädliches Schonvermögen pro Person ab dem 1. Juli 2026 |
+| **§ 12 SGB II** | Wegfall der Karenzzeit von bis zu 40.000 Euro im ersten Jahr; Vermögensprüfung erfolgt von Beginn an | Abschaffung der einjährigen Vermögens-Karenzzeit ab dem Reformzeitpunkt |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -589,9 +591,9 @@
 ## [CW_GM_01] Sektor CW_GM_01
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Aktion Wünsche erfüllen** | Maximal 30 Euro pro Wunschzettel bei Abgabe bis 27.11.2026 | Abgabe von Wunschzetteln für Familien mit geringem Einkommen |
-| **Verkehrsbekanntmachung Sperrung Fuchsklinge** | Vollsperrung der Gemeindeverbindungsstraße zwischen Hirsau und Althengstett vom 18.11.2026 bis 23.12.2026 | Vollsperrung wegen Asphaltarbeiten |
-| **Verkehrsregelung Winterzauber** | Aufbau- und Abbauzeiten von 08:00 Uhr bis 23:00 Uhr am 04.12.2026 | Zeitfenster für Vorbereitung und Abbau des Winterzaubers |
+| **§ 47d Abs. 2 und 7 BImSchG** | Aufstellung des Lärmaktionsplans Stufe 4 der Gemeinde Althengstett – Bekanntmachung zur Beschlussfassung gem. § 47d Abs. 2 und 7 BImSchG | Öffentliche Bekanntmachung der Gemeinde Althengstett zur Beschlussfassung über den Lärmaktionsplan Stufe 4 |
+| **8. Änderung der Abwasserbeseitigungssatzung 2027** | 8. Änderung der Abwasserbeseitigungssatzung 2027 | Bekanntmachung der Satzungsänderung zur gemeindlichen Abwasserbeseitigung für 2027 |
+| **7. Änderung der Wasserversorgungssatzung 2027** | 7. Änderung der Wasserversorgungssatzung 2027 | Bekanntmachung der Satzungsänderung zur gemeindlichen Wasserversorgung für 2027 |
 
 ## [CW_GM_03] Sektor CW_GM_03
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -674,6 +676,13 @@
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Bürgerservice Portal Baiersbronn** | Grundsicherung im Alter und bei Erwerbsminderung beantragen | Bereitstellung des Online-Prozesses zur Beantragung von Grundsicherung im Alter und bei Erwerbsminderung im Bürgerservice der Gemeinde Baiersbronn. |
+
+## [FDS_GM_02] Sektor FDS_GM_02
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Polizeiverordnung / Regelungen der öffentlichen Ordnung** | Neue Regelungen zum Schutz der öffentlichen Sicherheit und Ordnung | Bekanntmachung der Gemeinde Loßburg über geänderte bzw. neue Vorschriften zur Wahrung der öffentlichen Sicherheit und Ordnung. |
+| **Wasserversorgungssatzung Loßburg** | Wasserzählerablesung 2026 | Amtliche Ankündigung und Durchführung der Ablesung der Wasserzählerstände im Gemeindegebiet Loßburg für das Erfassungsjahr 2026. |
+| **Bundeszentralregistergesetz (BZRG) / Digitaler Bürgerservice** | Führungszeugnisse jetzt auch digital erhältlich: Neue digitale Ausgabeform spart Zeit und erleichtert die Vorlage | Einführung der neuen digitalen Ausgabeform für Führungszeugnisse im Rahmen des Bürgerservice der Gemeindeverwaltung Loßburg. |
 
 ## [FDS_GM_03] Sektor FDS_GM_03
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -1322,10 +1331,11 @@
 ## [CW_K5_WOHNBAU] Sektor CW_K5_WOHNBAU
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Kreisbau Genossenschaft Calw eG Mietangebot Altensteig** | 475 EUR | Kaltmiete fuer eine 2-Zimmer-Wohnung mit Balkon in 72213 Altensteig (ca. 53.35 m2) |
-| **Kreisbau Genossenschaft Calw eG Mietangebot Nagold** | 560 EUR | Kaltmiete fuer eine 3-Zimmer-Wohnung in 72202 Nagold (nur mit WBS, ca. 83.17 m2) |
-| **Kreisbau Genossenschaft Calw eG Mietangebot Nagold Erstbezug** | 775 EUR | Kaltmiete fuer Erstbezug nach umfassender Modernisierung in 72202 Nagold (ca. 65.84 m2) |
-| **Kreisbau Genossenschaft Calw eG Satzung und Kuendigung** | 3 Monate | Kuendigungsfrist fuer die Mitgliedschaft in der Genossenschaft zum Jahresende |
+| **Mietangebot 75365 Stammheim** | Kaltmiete: 1135 EUR, Warmmiete: 1385 EUR | Mietpreis für eine 4-Zimmer-Wohnung in Calw-Stammheim mit 94,55 m² Wohnfläche ab 01.03.2027 |
+| **Mietangebot 72213 Altensteig** | Kaltmiete: 475 EUR, Warmmiete: 620 EUR | Mietpreis für eine 2-Zimmer-Wohnung in Altensteig mit 53,35 m² Wohnfläche ab 01.12.2026 |
+| **Mietangebot 72202 Nagold (mit WBS)** | Kaltmiete: 560 EUR, Warmmiete: 830 EUR | Mietpreis für eine 3-Zimmer-Wohnung in Nagold (WBS erforderlich) mit 83,17 m² Wohnfläche ab 01.11.2026 |
+| **Satzung Kreisbau Calw eG - Kündigung** | Frist von drei Monaten zum Jahresende | Kündigungsfrist für die Mitgliedschaft in der Kreisbaugenossenschaft Calw eG |
+| **Mietbedingungen Kreisbau Calw eG - Mietkaution** | Nein, bei der Kreisbau Calw gibt es keine Mietkaution. | Befreiung von Mietkaution bei Anmietung einer Genossenschaftswohnung |
 
 ## [CW_FDS_KRITIS_WASSER] Sektor CW_FDS_KRITIS_WASSER
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

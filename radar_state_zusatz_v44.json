@@ -908,7 +908,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "430068a0c03f34610a5dd17ff9ab5240f3f170cd030c334a9b5b667fbb61e000",
+        "source_hash": "a00c87ec35e7df3030ca4a5dea7060ddff7c4e80eae730eeb20e7d51bc59ab8f",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -936,15 +936,15 @@
         "last_updated": "2026-10-18T03:11:06.335858+00:00"
     },
     "praxis_slot_ENZ_ST_05": {
-        "source_hash": "b04d6de0d8a8f3a5a54dc870965ffbabf323d4bc62784f673dc806ffb4a4321e",
+        "source_hash": "5522d54873b1be62e29fe4597c6046a0e89e42d7f68c530c49d88a73111b525f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
-        "source_hash": "c1574a869eaf85c99d88e2c58fbe670dd10ccf1a0916df78710af078fe0ad859",
+        "source_hash": "ad90107f5544a6743d79a98532edc3a0c4654dad91ab2c9fd1ae680c5dc7fc46",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_02": {
-        "source_hash": "478b1ea8eec8edad0643e68ba7fdc6e03af339710c4ee13e7e7c7299f62cda13",
+        "source_hash": "743c6dbbb1249619344474097468378fdd248287cba74d148efc97a32a03d006",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -958,11 +958,11 @@
         "last_updated": "2026-10-18T03:11:32.952177+00:00"
     },
     "praxis_slot_ENZ_GM_03": {
-        "source_hash": "e6ea2c582f1d460e6f12984f34b6dd070e3badb20b537dc5036d9634f8885fff",
+        "source_hash": "0a3b48643b34329e6f7a3ae338424c877b7ba324c4060f97b9ff7a2cd5812d40",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
-        "source_hash": "f26711797d682ef30d271bf7391ad6f060d4786bd8314be8a1ac83f16ac1b321",
+        "source_hash": "a9e94adc646d738e158bb5d0f03904a08ca371a6211c8c7195f9d902587daccd",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -976,7 +976,7 @@
         "last_updated": "2026-10-18T03:11:48.490372+00:00"
     },
     "praxis_slot_ENZ_GM_05": {
-        "source_hash": "852d8ec1e9527493dafa13181e4137426bc70da0d49d22996f3a1127a6e7a3a2",
+        "source_hash": "60a6a92c0fc29495ef6f79caab0b46910e8f87a4e6e34f79c1472a7a3f3e6115",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -990,11 +990,11 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "ef42f6a9b86917a56855d6fe7f3d00c80b1d6a70be3fec3fea44179f65a81d7e",
+        "source_hash": "d188a243fc516527e43ce631cd1c089787ab8907a1b2b48d45aa602bb694b010",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "ece8c8065904658caf0268872bf696c21fd803003a64fb16ec5c4ac61620f943",
+        "source_hash": "8850c550528f68b8b9f67f426a6b074ee529203f91f88947921a0dcea0cb5dfa",
         "legal_hash": "0ccdd0af92d54ed505e34c3d48c63e72c01f41839e7de9da98f4585f4d87f1d4",
         "claims": [
             {
@@ -1026,11 +1026,11 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_09": {
-        "source_hash": "574afe4f2055d73dbe9da33f0e97b9ffdaf91cb82429f3b71ab64711593fcd50",
+        "source_hash": "b2ab438f2238abfb2079e6fea9e277800446d09fb8525e44307ffeb124dcd687",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_10": {
-        "source_hash": "e8c28aa7cef829c97d7d3dfc4adc4dca4066c7d37c53256f0d5b9ad1ce718173",
+        "source_hash": "3d86bdfc29f0fcb3490170ecab96eaf7270985015c6be6463d2c265f0c58b79f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1051,7 +1051,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "1af1cea46de7de14737ffd4fa47fd7a624196280298bb73f52bc2f68f680d49f",
+        "source_hash": "2bedca59092ef0832453b7b9773ee170198320e0d7d31565894ab8a097ccf753",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -1079,7 +1079,7 @@
         "last_updated": "2026-10-18T03:12:57.658715+00:00"
     },
     "praxis_slot_ENZ_GM_13": {
-        "source_hash": "f8d38e3bb792a8f8f8a55f0eb37aeb90e6203c91bf18ae086d49defff430aa73",
+        "source_hash": "740d380309f5659ef2079ae1fcaafc6a37552a7bc461a685502e9655311a6824",
         "legal_hash": "554fee63133ea9cc78e0f393cb0316256a922ee872ce9b8eb0f28eddba0ee8fe",
         "claims": [
             {
@@ -1093,7 +1093,7 @@
         "last_updated": "2026-12-03T03:32:25.839804+00:00"
     },
     "praxis_slot_ENZ_GM_14": {
-        "source_hash": "181458a1baecd60b402d126649d18e8d75940c79bf1e3b70ce3c92a09a15369f",
+        "source_hash": "9e720e563bad3a95cf1e3c57d5338853fe6d38f88ca563c54e182d4c8f482191",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1114,7 +1114,7 @@
         "last_updated": "2026-12-01T03:33:25.322242+00:00"
     },
     "praxis_slot_ENZ_GM_15": {
-        "source_hash": "dfd338d1ab3a77ba366497514f350ee060d1ca8eaaada13f5c5c3376a3df52a7",
+        "source_hash": "34bcd4cb7375bea752d751901bb7b48ddd7d6e1332f78c7a1a4dae0fee10f9f3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1156,7 +1156,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "adcf65e8dd7511879a0b99e65676b9bc1dafa941235b14eacc8562fe496da35c",
+        "source_hash": "9d461c5a33a6e0164000e6979149f1b7b5268ca796442237fe53bf35da7313bd",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1170,7 +1170,7 @@
         "last_updated": "2026-11-10T13:43:44.463961+00:00"
     },
     "praxis_slot_ENZ_GM_18": {
-        "source_hash": "e4d9ed435683becb88be87dbd67aa7f2b6cd2350e7a94a9daa571f051b655761",
+        "source_hash": "e7d760f4f6cadf48b0dce04346b95154168330c6526ed6e19b0a4189af33ff3f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1184,7 +1184,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "53ddd5ee656a9884666c2c4e73157fe08bcef70c533d08e1f687edfa3f0829e3",
+        "source_hash": "8021bd9634bea1145718cb16fc21af2b841466238fbca47a82a9ded1f010eb6b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1198,7 +1198,7 @@
         "last_updated": "2026-10-18T03:13:57.539802+00:00"
     },
     "praxis_slot_ENZ_GM_20": {
-        "source_hash": "5c0f46d76ca39b5c6a1cf4fae6baedae2b8eabee02255b2437dd620abc0bb701",
+        "source_hash": "5b01bf43759a5c92e156635ede604f51ee74e5a44eae9ede05eb9666ba75bb14",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -1233,7 +1233,7 @@
         "last_updated": "2026-12-02T03:32:03.922431+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "ac13dd08ba0b094942bca1f015a4e6457b65986fe93127407ace5bc83d8f4d37",
+        "source_hash": "02830049e87adf0ac63cba11499269b047920850c66cd2786d0b39fdd9e18bf4",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1247,7 +1247,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "e526cc0fa621ab01dfa9a5b3bc27a60520b8fbf7e480e8e0df3ff9c21e4f150b",
+        "source_hash": "8b484379b4ea07a3bc586f0573d131528233fc853a33f1165772cb7358eb35fc",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1287,11 +1287,11 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_K5_WOHNBAU": {
-        "source_hash": "dbb234f9e1a5c4511066c3b9eb30e740196e5934024e111c32b956c6b6687d70",
+        "source_hash": "1bdc485c22e496e3540b23a932b9e0cd89829d9f95c0ce1a62933bd21075682d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "8ca6249c8aa2b2ecbb0cf1f93134943d2f2c6a7c20dbbccd027fb80d0eb73ffe",
+        "source_hash": "616e62c376199de8d44dfaa2438d60800f4a4eef3f59884fde61fff7210364be",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {

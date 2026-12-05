@@ -132,11 +132,11 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_02": {
-        "source_hash": "c852978d2c488197ac59adc893007cb77170ef2880d298e13c217d675c3aaf05",
+        "source_hash": "156655ea3eab0c1220097962ab17cd8a2aaa67b0981bcd6942043137bb4d1859",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_03": {
-        "source_hash": "429254c7ba84ba69faaf17261331a2cfc704730e204d8f0a966d431234446a2f",
+        "source_hash": "c281ac1a6d9dc8da88d9618858b04614917bf8deb58c1ef9b8ef630f7e177841",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_04": {
@@ -168,15 +168,15 @@
         "last_updated": "2026-11-27T03:36:34.076461+00:00"
     },
     "cw_fds_slot_CW_ST_05": {
-        "source_hash": "51e4fdaeb4899e1faab7e0944f4b76c4a30c90de9caaa96e9c357fae62b52e21",
+        "source_hash": "ff996f1f848b390723b826e4480ec61875ca06da8c73130a30126e50bec1eeb8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_06": {
-        "source_hash": "51e78a7167748766ed48ebdfa698d8f4a7dfb9eabbd145c280ad38d2b78180eb",
+        "source_hash": "998569a7d2e361fa7d65ef3710ffba73fd0aa6c48ac8e3a0507a9b381fc08875",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_07": {
-        "source_hash": "b4cf30af20f0a4a1a9aa4507c258a792590c72594023ba6826febfce5e301283",
+        "source_hash": "fb28eb1c34f7e12ac0ee1dc0764302fef2c93b979bb02c312b0e6fdf68c704f9",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_08": {
@@ -247,39 +247,39 @@
         "last_updated": "2026-10-30T05:45:46.438439+00:00"
     },
     "cw_fds_slot_CW_GM_01": {
-        "source_hash": "2b2a7c58e7147db479017173cd4f8f5f2fdd27ccd836bf8f78f7d3ab6a6b9705",
-        "legal_hash": "979af3761417f52644fe669048c8cc2dc96ef2518f32a52123e2e0bf6ec33520",
+        "source_hash": "fd87fd5cd55927969f0bca1dda9c75440c746862915bfc57b750d9d205e743a8",
+        "legal_hash": "7832b299c8ecd7595d5114409e21a673cd1c67bde91b23cfb5a412061a86193f",
         "claims": [
             {
-                "norm": "Aktion Wünsche erfüllen",
-                "extracted_value": "Maximal 30 Euro pro Wunschzettel bei Abgabe bis 27.11.2026",
-                "value_type": "EURO",
-                "context": "Abgabe von Wunschzetteln für Familien mit geringem Einkommen",
-                "evidence_location": "Bis 27.11.2026 können alle Eltern, die ihrem Kind einen Weihnachtswunsch nur schwer oder gar nicht erfüllen können, einen Wunschzettel (bis 30 Euro) abgeben."
+                "norm": "§ 47d Abs. 2 und 7 BImSchG",
+                "extracted_value": "Aufstellung des Lärmaktionsplans Stufe 4 der Gemeinde Althengstett – Bekanntmachung zur Beschlussfassung gem. § 47d Abs. 2 und 7 BImSchG",
+                "value_type": "TEXT",
+                "context": "Öffentliche Bekanntmachung der Gemeinde Althengstett zur Beschlussfassung über den Lärmaktionsplan Stufe 4",
+                "evidence_location": "02.12.2026 Öffentliche Bekanntmachung der Gemeinde Althengstett vom 02.12.2026 Aufstellung des Lärmaktionsplans Stufe 4 der Gemeinde Althengstett – Bekanntmachung zur Beschlussfassung gem. § 47d Abs. 2 und 7 BImSchG"
             },
             {
-                "norm": "Verkehrsbekanntmachung Sperrung Fuchsklinge",
-                "extracted_value": "Vollsperrung der Gemeindeverbindungsstraße zwischen Hirsau und Althengstett vom 18.11.2026 bis 23.12.2026",
-                "value_type": "DATE",
-                "context": "Vollsperrung wegen Asphaltarbeiten",
-                "evidence_location": "Im Zeitraum von Mittwoch, 18. November 2026, bis voraussichtlich Mittwoch, 23. Dezember 2026, wird die Gemeindeverbindungsstraße zwischen Hirsau und Althengstett aufgrund von Asphaltarbeiten voll gesperrt."
+                "norm": "8. Änderung der Abwasserbeseitigungssatzung 2027",
+                "extracted_value": "8. Änderung der Abwasserbeseitigungssatzung 2027",
+                "value_type": "TEXT",
+                "context": "Bekanntmachung der Satzungsänderung zur gemeindlichen Abwasserbeseitigung für 2027",
+                "evidence_location": "27.11.2026 8. Änderung der Abwasserbeseitigungssatzung 2027"
             },
             {
-                "norm": "Verkehrsregelung Winterzauber",
-                "extracted_value": "Aufbau- und Abbauzeiten von 08:00 Uhr bis 23:00 Uhr am 04.12.2026",
-                "value_type": "DATE",
-                "context": "Zeitfenster für Vorbereitung und Abbau des Winterzaubers",
-                "evidence_location": "Die Vorbereitungen für den Winterzauber am 04. Dezember 2026 beginnen um 08:00 Uhr und enden mit dem Abbau um 23:00 Uhr."
+                "norm": "7. Änderung der Wasserversorgungssatzung 2027",
+                "extracted_value": "7. Änderung der Wasserversorgungssatzung 2027",
+                "value_type": "TEXT",
+                "context": "Bekanntmachung der Satzungsänderung zur gemeindlichen Wasserversorgung für 2027",
+                "evidence_location": "27.11.2026 7. Änderung der Wasserversorgungssatzung 2027"
             }
         ],
-        "last_updated": "2026-11-22T03:37:32.817593+00:00"
+        "last_updated": "2026-12-05T03:35:37.446525+00:00"
     },
     "cw_fds_slot_CW_GM_02": {
-        "source_hash": "d9194bf8a108f15becd5b0f3e39cb56e8eb4ac67a81a022d3f6a7233e3dbaadc",
+        "source_hash": "7fb8742c4d3250bd7104e179b228301507d95673671b206b7f4f126885e6b0ab",
         "legal_hash": "83a3228c36f3307dac43e4a43f99c6aad8163da41cb7eba575d01f294449628f"
     },
     "cw_fds_slot_CW_GM_03": {
-        "source_hash": "909d2158d8e6fa4cc8f49c5e44b369e2e5415350a49e32efe926425447b096e5",
+        "source_hash": "fb9e6f9767f7b8150a6a600888b27df2ccb0b61380fde972df75492500f8cf01",
         "legal_hash": "bcad6e4b99c254f488c2606c6e9c7d4baaf03edf8f9f560a6b9a3c6a645c9a5a",
         "claims": [
             {
@@ -318,7 +318,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_05": {
-        "source_hash": "cd8e78372c6adf2d38f4c67bbc47a8c2a9df1b2251114aa3756b2fe8b9262b19",
+        "source_hash": "5af2c25b4a884d48be39713fa351aa62f75004849f608e9c47a74246cb4a3e72",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -353,7 +353,7 @@
         "last_updated": "2026-10-23T01:13:57.664871+00:00"
     },
     "cw_fds_slot_CW_GM_06": {
-        "source_hash": "984ade9289ca4766124151af3697574c8434cea9fb1d70e5a875acb91b28aa8e",
+        "source_hash": "1f754219b8e07ac905c959ae15196fa8540f9dfc6a628c4d2eecb32795101910",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_07": {
@@ -389,23 +389,23 @@
         "last_updated": "2026-11-29T03:39:36.553631+00:00"
     },
     "cw_fds_slot_CW_GM_09": {
-        "source_hash": "f9292d94ed17758a8a97516669e9ca2edd9e7467ddedb2083f4d75919c53b369",
+        "source_hash": "4aeebd72e3883b263e23aed51995bb77e3322daa18d9bf447d6db0243838a253",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_11": {
-        "source_hash": "893421ee74db7015cecdf286d0a6ff2129e528f96fbdc4d3765546ffb0e7bd29",
+        "source_hash": "631ad90987000df1133b170d3b95a82d17fc8b09ac9c48d790cf1557f981df3c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_12": {
-        "source_hash": "829acddf73efd4b8ed8350f3b4a0398e6a21551c33a58e297bd881fda3b544e3",
+        "source_hash": "69d2385bb34e76a0272561fd07900094a4cdc64769a5720fdb0bf90dc4f1370f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_13": {
-        "source_hash": "63d66eb64395bbf896520d7ce6bde6f2bface66cdcd87f1a3a8f99e5e54817a6",
+        "source_hash": "c3eb5d67564388bd4f6ac675a725828607f4e9ddd95638136a508ac89ebe152c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_14": {
-        "source_hash": "3eaeee4985d98949f6d92f5ce69a4961b2200b4a3c5aebd75935f2de6737ca96",
+        "source_hash": "84650d5f95e9f8d41268a811fae3fdef0683196586fde019e52b4f4f194dcb7d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -447,7 +447,7 @@
         "last_updated": "2026-11-27T03:40:40.819656+00:00"
     },
     "cw_fds_slot_FDS_Z1": {
-        "source_hash": "9b2084a92c3339f5512849c9991d8bcba40edc42d4cfc0793878c698037a4270",
+        "source_hash": "f01bb911e03b12e104418a4723d21fb9df0b49339b32517047a727a7b0172a00",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -655,7 +655,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_02": {
-        "source_hash": "146edaa0d209726cad2d762e6c7bbdd5380e39e34a4f4c9ed84c5c84b653f776",
+        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -673,7 +673,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_04": {
-        "source_hash": "dd7183ed45f5154a065ebea86fa5a0f049d38fdc54850320cd2c9f9694fa6833",
+        "source_hash": "5acd2a1b038247a3540adb644b5e657699621cdb81a9d5367186990a36f07c3c",
         "legal_hash": "6ced100935b0b1e855c33431f03a97a5810270b350680d1e7ed9162734e1be9d",
         "claims": [
             {
@@ -708,11 +708,35 @@
         "last_updated": "2026-11-12T10:02:06.931356+00:00"
     },
     "cw_fds_slot_FDS_GM_02": {
-        "source_hash": "1bb56bffb73f2a6c2e653e7f00f6e9fdce672b8153cd42a32c51272f63be0973",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        "source_hash": "4faa7a67484c4a41491592f6310d709fae758b4f27b61aac9366fed3a6da50a7",
+        "legal_hash": "5e1636c027f9f6ac83ef25d5b08286a153aa4b34a8b8c40f5b9b6dff2c3a05af",
+        "claims": [
+            {
+                "norm": "Polizeiverordnung / Regelungen der öffentlichen Ordnung",
+                "extracted_value": "Neue Regelungen zum Schutz der öffentlichen Sicherheit und Ordnung",
+                "value_type": "TEXT",
+                "context": "Bekanntmachung der Gemeinde Loßburg über geänderte bzw. neue Vorschriften zur Wahrung der öffentlichen Sicherheit und Ordnung.",
+                "evidence_location": "Veröffentlicht am 02.12.2026 Neue Regelungen zum Schutz der öffentlichen Sicherheit und Ordnung Weiterlesen"
+            },
+            {
+                "norm": "Wasserversorgungssatzung Loßburg",
+                "extracted_value": "Wasserzählerablesung 2026",
+                "value_type": "TEXT",
+                "context": "Amtliche Ankündigung und Durchführung der Ablesung der Wasserzählerstände im Gemeindegebiet Loßburg für das Erfassungsjahr 2026.",
+                "evidence_location": "Veröffentlicht am 16.11.2026 Wasserzählerablesung 2026 Weiterlesen"
+            },
+            {
+                "norm": "Bundeszentralregistergesetz (BZRG) / Digitaler Bürgerservice",
+                "extracted_value": "Führungszeugnisse jetzt auch digital erhältlich: Neue digitale Ausgabeform spart Zeit und erleichtert die Vorlage",
+                "value_type": "TEXT",
+                "context": "Einführung der neuen digitalen Ausgabeform für Führungszeugnisse im Rahmen des Bürgerservice der Gemeindeverwaltung Loßburg.",
+                "evidence_location": "Veröffentlicht am 15.10.2026 Führungszeugnisse jetzt auch digital erhältlich: Neue digitale Ausgabeform spart Zeit und erleichtert die Vorlage Weiterlesen"
+            }
+        ],
+        "last_updated": "2026-12-05T03:39:00.971667+00:00"
     },
     "cw_fds_slot_FDS_GM_03": {
-        "source_hash": "0f214f2326055378dc84479ebb984e6991185d1a42deedd3615e07ba63f0386f",
+        "source_hash": "0a23befbc4c2462e06d16ef7acf02f1376120c08978638d1fa2c8fd4d51a17b4",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -726,11 +750,11 @@
         "last_updated": "2026-10-18T03:22:48.876772+00:00"
     },
     "cw_fds_slot_FDS_GM_04": {
-        "source_hash": "121fb0038983cbc5483e223cd63b3a10291e2b82c54b0fa9c28df6378b055b90",
+        "source_hash": "6647da61bece4b432371985eebff879d1e4ed7c8a260c7d63d0a708d2b5a999a",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_05": {
-        "source_hash": "4b974f8cd06228f7eb78c41e62a3fffd85ad2b6f157f820acc14e1a7031d03d8",
+        "source_hash": "6328b300cb10e78ffc3c615ab39126d97dfa5480b7d57c633b21751fe92df8f5",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -815,27 +839,27 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_18": {
-        "source_hash": "146edaa0d209726cad2d762e6c7bbdd5380e39e34a4f4c9ed84c5c84b653f776",
+        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_19": {
-        "source_hash": "146edaa0d209726cad2d762e6c7bbdd5380e39e34a4f4c9ed84c5c84b653f776",
+        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_20": {
-        "source_hash": "146edaa0d209726cad2d762e6c7bbdd5380e39e34a4f4c9ed84c5c84b653f776",
+        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_21": {
-        "source_hash": "146edaa0d209726cad2d762e6c7bbdd5380e39e34a4f4c9ed84c5c84b653f776",
+        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_22": {
-        "source_hash": "146edaa0d209726cad2d762e6c7bbdd5380e39e34a4f4c9ed84c5c84b653f776",
+        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_K1_STROM": {
-        "source_hash": "4f1213e739dcfbceb62f9cdba4dde6226cfc4af68b6c372357754d4af6c5e5e0",
+        "source_hash": "7670bed07988d8f7100ce714afaa3a82546474b14db684da5edf89e42402419e",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_K2_APO": {
@@ -843,39 +867,46 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_K5_WOHNBAU": {
-        "source_hash": "505d47fddeb1a4cba10a00d6c9f4f9cd4f20c05c45882aa0c649dd7fb09d08fd",
-        "legal_hash": "94b07e03d21caa7229292572a99dbcd1c6360a27008d956cd95e71325a2d35c6",
+        "source_hash": "1d212b86dfead93f58bfef99e74f9e1f1c1879dfc2c71d7203f621590ef594b8",
+        "legal_hash": "c37fa073175c9a168dc9ddd6a9b277241c917a5d0e4b3ae95bd1fdac7fe00752",
         "claims": [
             {
-                "norm": "Kreisbau Genossenschaft Calw eG Mietangebot Altensteig",
-                "extracted_value": "475 EUR",
+                "norm": "Mietangebot 75365 Stammheim",
+                "extracted_value": "Kaltmiete: 1135 EUR, Warmmiete: 1385 EUR",
                 "value_type": "EURO",
-                "context": "Kaltmiete fuer eine 2-Zimmer-Wohnung mit Balkon in 72213 Altensteig (ca. 53.35 m2)",
-                "evidence_location": "Kaltmiete: 475 EUR"
+                "context": "Mietpreis für eine 4-Zimmer-Wohnung in Calw-Stammheim mit 94,55 m² Wohnfläche ab 01.03.2027",
+                "evidence_location": "Panora­ma­blick und Neubau­cha­rakter 75365 Stammheim, Etagenwohnung Zimmer: 4 Wohnfläche ca.: 94.55 m2 Verfügbar ab: 01.03.2027 Kaltmiete: 1135 EUR Warmmiete: 1385 EUR"
             },
             {
-                "norm": "Kreisbau Genossenschaft Calw eG Mietangebot Nagold",
-                "extracted_value": "560 EUR",
+                "norm": "Mietangebot 72213 Altensteig",
+                "extracted_value": "Kaltmiete: 475 EUR, Warmmiete: 620 EUR",
                 "value_type": "EURO",
-                "context": "Kaltmiete fuer eine 3-Zimmer-Wohnung in 72202 Nagold (nur mit WBS, ca. 83.17 m2)",
-                "evidence_location": "Kaltmiete: 560 EUR"
+                "context": "Mietpreis für eine 2-Zimmer-Wohnung in Altensteig mit 53,35 m² Wohnfläche ab 01.12.2026",
+                "evidence_location": "2-Zimmer-Wohnung mit Balkon 72213 Altensteig, Etagenwohnung Zimmer: 2 Wohnfläche ca.: 53.35 m2 Verfügbar ab: 01.12.2026 Kaltmiete: 475 EUR Warmmiete: 620 EUR"
             },
             {
-                "norm": "Kreisbau Genossenschaft Calw eG Mietangebot Nagold Erstbezug",
-                "extracted_value": "775 EUR",
+                "norm": "Mietangebot 72202 Nagold (mit WBS)",
+                "extracted_value": "Kaltmiete: 560 EUR, Warmmiete: 830 EUR",
                 "value_type": "EURO",
-                "context": "Kaltmiete fuer Erstbezug nach umfassender Modernisierung in 72202 Nagold (ca. 65.84 m2)",
-                "evidence_location": "Kaltmiete: 775 EUR"
+                "context": "Mietpreis für eine 3-Zimmer-Wohnung in Nagold (WBS erforderlich) mit 83,17 m² Wohnfläche ab 01.11.2026",
+                "evidence_location": "3-Zimmer-Wohnung in Nagold (nur mit WBS) 72202 Nagold, Etagenwohnung Zimmer: 3 Wohnfläche ca.: 83.17 m2 Verfügbar ab: 01.11.2026 Kaltmiete: 560 EUR Warmmiete: 830 EUR"
             },
             {
-                "norm": "Kreisbau Genossenschaft Calw eG Satzung und Kuendigung",
-                "extracted_value": "3 Monate",
+                "norm": "Satzung Kreisbau Calw eG - Kündigung",
+                "extracted_value": "Frist von drei Monaten zum Jahresende",
                 "value_type": "TEXT",
-                "context": "Kuendigungsfrist fuer die Mitgliedschaft in der Genossenschaft zum Jahresende",
+                "context": "Kündigungsfrist für die Mitgliedschaft in der Kreisbaugenossenschaft Calw eG",
                 "evidence_location": "Sie können mit einer Frist von drei Monaten zum Jahresende kündigen."
+            },
+            {
+                "norm": "Mietbedingungen Kreisbau Calw eG - Mietkaution",
+                "extracted_value": "Nein, bei der Kreisbau Calw gibt es keine Mietkaution.",
+                "value_type": "TEXT",
+                "context": "Befreiung von Mietkaution bei Anmietung einer Genossenschaftswohnung",
+                "evidence_location": "Nein, bei der Kreisbau Calw gibt es keine Mietkaution."
             }
         ],
-        "last_updated": "2026-11-14T02:09:30.011009+00:00"
+        "last_updated": "2026-12-05T03:41:51.116578+00:00"
     },
     "cw_fds_slot_CW_FDS_K6_DWD": {
         "source_hash": "8b1f92efd92371c670f8fa6212bb6255b86f1be59519dfea9a24a130f97f0ff6",
@@ -945,7 +976,7 @@
         "last_updated": "2026-11-12T04:18:27.596540+00:00"
     },
     "cw_fds_slot_CW_GM_10": {
-        "source_hash": "d139045a6e48e88472301e16e2b177034dff5772f827e23b3bfa4e9e92b28301",
+        "source_hash": "de281ec24e9098bd535bb77275019520eb7ca38b34b1bcef4db74ceb749d1821",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -959,7 +990,7 @@
         "last_updated": "2026-11-12T08:00:29.966802+00:00"
     },
     "cw_fds_slot_FDS_GM_10": {
-        "source_hash": "34624db8f5aab6a75a70a5a071506da55dc1045170ad16d9bd31a974c98591f9",
+        "source_hash": "90744df602998966d9ae036b23a1abc5db33029c0bc784c316baa58a0433eb11",
         "legal_hash": "2d6ab5cdf58dd008b8584c4193a0afaa390d954dc7d199e5ceebb1c792b6b99f",
         "claims": [
             {
