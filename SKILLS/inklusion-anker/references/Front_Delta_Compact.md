@@ -1,17 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-05 04:42:25)
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II: Das Grundsicherungsgeld ist seit dem 1. Juli 2026 die staatliche Grundsicherung für Arbeitsuchende nach SGB II und sichert das Existenzminimum.
-- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: 01.07.2026
-- [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II: Übernahme von Miete, Nebenkosten und Heizkosten
-- [31: Bürgergeld.org - Richtwerte & Rechner] § 12 SGB II: 5.000 bis 20.000 Euro
-- [31: Bürgergeld.org - Richtwerte & Rechner] § 12 SGB II: Wegfall der Karenzzeit von bis zu 40.000 Euro im ersten Jahr; Vermögensprüfung erfolgt von Beginn an
-- [CW_GM_01: Gemeinde Althengstett - Bürgerservice] § 47d Abs. 2 und 7 BImSchG: Aufstellung des Lärmaktionsplans Stufe 4 der Gemeinde Althengstett – Bekanntmachung zur Beschlussfassung gem. § 47d Abs. 2 und 7 BImSchG
-- [CW_GM_01: Gemeinde Althengstett - Bürgerservice] 8. Änderung der Abwasserbeseitigungssatzung 2027: 8. Änderung der Abwasserbeseitigungssatzung 2027
-- [CW_GM_01: Gemeinde Althengstett - Bürgerservice] 7. Änderung der Wasserversorgungssatzung 2027: 7. Änderung der Wasserversorgungssatzung 2027
-- [FDS_GM_02: Gemeinde Loßburg - Rathaus & Bürgerservice] Polizeiverordnung / Regelungen der öffentlichen Ordnung: Neue Regelungen zum Schutz der öffentlichen Sicherheit und Ordnung
-- [FDS_GM_02: Gemeinde Loßburg - Rathaus & Bürgerservice] Wasserversorgungssatzung Loßburg: Wasserzählerablesung 2026
-- [FDS_GM_02: Gemeinde Loßburg - Rathaus & Bürgerservice] Bundeszentralregistergesetz (BZRG) / Digitaler Bürgerservice: Führungszeugnisse jetzt auch digital erhältlich: Neue digitale Ausgabeform spart Zeit und erleichtert die Vorlage
-- [CW_K5_WOHNBAU: Kreisbaugesellschaft Calw mbH (Belegungsrechte & Mietwohnraum)] Mietangebot 75365 Stammheim: Kaltmiete: 1135 EUR, Warmmiete: 1385 EUR
-- [CW_K5_WOHNBAU: Kreisbaugesellschaft Calw mbH (Belegungsrechte & Mietwohnraum)] Mietangebot 72213 Altensteig: Kaltmiete: 475 EUR, Warmmiete: 620 EUR
-- [CW_K5_WOHNBAU: Kreisbaugesellschaft Calw mbH (Belegungsrechte & Mietwohnraum)] Mietangebot 72202 Nagold (mit WBS): Kaltmiete: 560 EUR, Warmmiete: 830 EUR
-- [CW_K5_WOHNBAU: Kreisbaugesellschaft Calw mbH (Belegungsrechte & Mietwohnraum)] Satzung Kreisbau Calw eG - Kündigung: Frist von drei Monaten zum Jahresende
-- [CW_K5_WOHNBAU: Kreisbaugesellschaft Calw mbH (Belegungsrechte & Mietwohnraum)] Mietbedingungen Kreisbau Calw eG - Mietkaution: Nein, bei der Kreisbau Calw gibt es keine Mietkaution.
+RADAR-DELTA COMPACT (2026-12-06)
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Karenzzeit und Schonvermögen): Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft.
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II (Bedarfe für Unterkunft und Heizung): Übernahme von Miete, Nebenkosten und Heizkosten
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Regelbedarfsstufe 1): 563 Euro

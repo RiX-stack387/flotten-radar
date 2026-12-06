@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-05 04:42:25 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-06 04:40:05 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,12 +206,10 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **SGB II** | Das Grundsicherungsgeld ist seit dem 1. Juli 2026 die staatliche Grundsicherung für Arbeitsuchende nach SGB II und sichert das Existenzminimum. | Einführung des Grundsicherungsgeldes als Nachfolgeförderung des Bürgergeldes |
-| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Inkrafttreten der Reform zum Grundsicherungsgeld mit strengeren Mitwirkungspflichten und Neuregelungen zu Vermögen und Wohnkosten |
-| **§ 20 SGB II** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026 |
-| **§ 22 SGB II** | Übernahme von Miete, Nebenkosten und Heizkosten | Bedarfe für Unterkunft und Heizung (KdU) im Rahmen des Existenzminimums |
-| **§ 12 SGB II** | 5.000 bis 20.000 Euro | Altersabhängiger Freibetrag für unschädliches Schonvermögen pro Person ab dem 1. Juli 2026 |
-| **§ 12 SGB II** | Wegfall der Karenzzeit von bis zu 40.000 Euro im ersten Jahr; Vermögensprüfung erfolgt von Beginn an | Abschaffung der einjährigen Vermögens-Karenzzeit ab dem Reformzeitpunkt |
+| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Ablösung des Bürgergeldes durch das Grundsicherungsgeld mit verschärften Mitwirkungspflichten und neuen Regelungen zu Vermögen und Wohnkosten. |
+| **SGB II (Karenzzeit und Schonvermögen)** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Wegfall der einjährigen Karenzzeit beim Vermögen und Einführung einer sofortigen Vermögensprüfung ab Beginn des Leistungsbezugs mit gestaffeltem Schonvermögen. |
+| **§ 22 SGB II (Bedarfe für Unterkunft und Heizung)** | Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsanspruch auf Übernahme der tatsächlichen Wohnkosten (Warmmiete) im Rahmen der Kosten der Unterkunft (KdU). |
+| **SGB II (Regelbedarfsstufe 1)** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
