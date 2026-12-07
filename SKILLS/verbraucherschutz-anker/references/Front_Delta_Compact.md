@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-07)
+RADAR-DELTA COMPACT (2026-12-07 04:46:44)
 - [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Zum 1. Juli 2026 löst das Grundsicherungsgeld das Bürgergeld ab; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und Wohnkosten.
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II § 20: 563 Euro
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II § 12 / Reform zum 1. Juli 2026: Abschaffung der Karenzzeit
