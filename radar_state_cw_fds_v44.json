@@ -132,15 +132,15 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_02": {
-        "source_hash": "156655ea3eab0c1220097962ab17cd8a2aaa67b0981bcd6942043137bb4d1859",
+        "source_hash": "d166583f2499bb676bb1efdb50871e1eb6ebf4938a3e38397f65d37a90668769",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_03": {
-        "source_hash": "2a5bdeeedb01d9a6236a054e2c3f0c924f3da6db7fbad2772bd74a2972c81d27",
+        "source_hash": "9c6edddf30ca363109e96464239e43ca91a4960c8cc709e9597f78eef2a0a99a",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_04": {
-        "source_hash": "4687bd31397e40ae72f9edd7dea4d20bd0a2cb375bee162789929b5d3e569c21",
+        "source_hash": "c4431a0f01b5d0a69d2518889b6f4eacf1b4bdeee58f25b4954be40567032d4b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -168,15 +168,15 @@
         "last_updated": "2026-11-27T03:36:34.076461+00:00"
     },
     "cw_fds_slot_CW_ST_05": {
-        "source_hash": "ff996f1f848b390723b826e4480ec61875ca06da8c73130a30126e50bec1eeb8",
+        "source_hash": "608f16fd9e53111ac8ce649f8034ba91b61d66e0619f07be1f2f35f4561d5749",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_06": {
-        "source_hash": "f2357deb217620826d8e419e9cb6083e8cfb1656ec000cd8dac0322bc40b8f0b",
+        "source_hash": "2a2c942e570b360e93cd5387794e52218c1516a094d72cf52fa20065f21069d0",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_07": {
-        "source_hash": "131d1d7e35f33178d5435b1dd5dfc391eadbe5100e3766f55aa160a328604657",
+        "source_hash": "13f56ee0c80d9e66ec0223ed59797068a202b7bfc2b0fd65ca2b2e6b7a1220b5",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_08": {
@@ -205,49 +205,28 @@
         "last_updated": "2026-11-27T03:37:44.322794+00:00"
     },
     "cw_fds_slot_CW_ST_10": {
-        "source_hash": "c4bd57db9631b405cf3aee95a1a38d21017b53c029990bfb33b252ade16e6c15",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "4eeb92cb373c128758731953e7756ec951805c65fa959ee2217fa1d10312de7c",
+        "legal_hash": "aa9ffbdfea8f7c3afbbdabd5fda29f722701ab660601ea0da48bee6993d7f7eb",
         "claims": [
             {
                 "norm": "Art. 6 Abs. 1 s. 1 lit. e DSGVO",
-                "extracted_value": "Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten im Rahmen der Online-Formulare ist Art. 6 Abs. 1 s. 1 lit. e DSGVO.",
+                "extracted_value": "Rechtsgrundlage für die Verarbeitung personenbezogener Daten im Rahmen der Bereitstellung von Online-Formularen und Medienbannern der Stadt Bad Teinach-Zavelstein.",
                 "value_type": "TEXT",
-                "context": "Datenschutzrechtliche Rechtsgrundlage für die Datenverarbeitung bei Nutzung von Online-Formularen auf der Webseite der Stadt Bad Teinach-Zavelstein.",
-                "evidence_location": "Im Folgenden wird die nach Art. 6 I 1 DSGVO geforderte Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten genannt. Art. 6 Abs. 1 s. 1 lit. e DSGVO Ort der Verarbeitung Europäische Union"
+                "context": "Verarbeitung von Nutzerdaten auf der städtischen Website",
+                "evidence_location": "Im Folgenden wird die nach Art. 6 I 1 DSGVO geforderte Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten genannt. Art. 6 Abs. 1 s. 1 lit. e DSGVO"
             },
             {
                 "norm": "Art. 6 Abs. 1 f) DSGVO",
-                "extracted_value": "Die Rechtsgrundlage für die Verarbeitung von Energiedaten und Störungsinformationen über Netze BW GmbH ist Art. 6 Abs. 1 f) DSGVO; die Löschung bzw. Anonymisierung einer IP-Adresse erfolgt spätestens nach 7 Tagen.",
+                "extracted_value": "Löschung bzw. Anonymisierung von gespeicherten IP-Adressen nach spätestens 7 Tagen bei der Nutzung der Netze BW Komponenten.",
                 "value_type": "TEXT",
-                "context": "Rechtsgrundlage und Löschungsfrist für IP-Adressdaten beim NETZMonitor der Netze BW GmbH.",
-                "evidence_location": "Die Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 f) DSGVO. Die Daten werden gelöscht, sobald sie für die zuvor genannten Zwecke nicht mehr erforderlich sind. Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen."
-            },
-            {
-                "norm": "Verkehrsrechtliche Anordnung / Straßenbaumaßnahme Zavelstein - Station Teinach",
-                "extracted_value": "14.11.2026",
-                "value_type": "DATE",
-                "context": "Verlängerung der Vollsperrung der Straße zwischen Zavelstein und Station Teinach.",
-                "evidence_location": "Straßenbaumaßnahme zwischen Zavelstein und Station Teinach Vollsperrung bis 14.11.2026 verlängert"
-            },
-            {
-                "norm": "VOB/A",
-                "extracted_value": "Alle Öffentlichen Ausschreibungen der Stadt Bad Teinach-Zavelstein erfolgen gemäß VOB/A.",
-                "value_type": "TEXT",
-                "context": "Vergaberechtliche Vorschrift für kommunale Bauausschreibungen.",
-                "evidence_location": "Öffentliche Ausschreibungen Alle Öffentlichen Ausschreibungen gemäß VOB/A der Stadt Bad Teinach-Zavelstein finden Sie hier."
-            },
-            {
-                "norm": "Art. 6 Abs. 1 s. 1 lit. a DSGVO",
-                "extracted_value": "Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten bei der Nutzung des Kartendienstes Google Maps ist Art. 6 Abs. 1 s. 1 lit. a DSGVO.",
-                "value_type": "TEXT",
-                "context": "Rechtsgrundlage und Einwilligungserfordernis für externe Kartendienste auf der Website.",
-                "evidence_location": "Im Folgenden wird die nach Art. 6 I 1 DSGVO geforderte Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten genannt. Art. 6 Abs. 1 s. 1 lit. a DSGVO"
+                "context": "Aufbewahrungsfrist von Server-Logfiles und IP-Adressen bei Bereitstellung von Energiedaten",
+                "evidence_location": "Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen."
             }
         ],
-        "last_updated": "2026-10-30T05:45:46.438439+00:00"
+        "last_updated": "2026-12-07T03:40:56.303804+00:00"
     },
     "cw_fds_slot_CW_GM_01": {
-        "source_hash": "d7b1f7781b1c12dd404026e7b372f4080e8c2ed970beefaeca1bf51068bb1d16",
+        "source_hash": "ec87e0c45e515883ff6bb8ecbbccbafb67534a4d52eea0e65b09a6ee15e8bef7",
         "legal_hash": "7832b299c8ecd7595d5114409e21a673cd1c67bde91b23cfb5a412061a86193f",
         "claims": [
             {
@@ -275,7 +254,7 @@
         "last_updated": "2026-12-05T03:35:37.446525+00:00"
     },
     "cw_fds_slot_CW_GM_02": {
-        "source_hash": "48718b7032af06659ce4dcafebff7c7010659993555bb31902ef80b144a45000",
+        "source_hash": "d4cb0e6921d20e79bccc1ec381f91decaa254e04a44419b55accedc2fffaaa27",
         "legal_hash": "83a3228c36f3307dac43e4a43f99c6aad8163da41cb7eba575d01f294449628f"
     },
     "cw_fds_slot_CW_GM_03": {
@@ -318,7 +297,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_05": {
-        "source_hash": "5af2c25b4a884d48be39713fa351aa62f75004849f608e9c47a74246cb4a3e72",
+        "source_hash": "8794611ee126512f04cba9a5aaf6406989f7584a4d384c2699c8394e822b67c9",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -353,11 +332,11 @@
         "last_updated": "2026-10-23T01:13:57.664871+00:00"
     },
     "cw_fds_slot_CW_GM_06": {
-        "source_hash": "b59ea0cfbb6954ea2a2d19d59983e942fcb310514da718297142e91259b65c3a",
+        "source_hash": "1f05a2c27365e038f982059f5d529853aeb0b33ac7859d6929a7d00cc501fd7d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_07": {
-        "source_hash": "5521e7f3318e3454f374eb3c3361da71b5914217d59a12c9823446ad32221348",
+        "source_hash": "3297a8fcef1ba495944272e1917325ac356210e781ea38d12767ea223160808a",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_08": {
@@ -389,7 +368,7 @@
         "last_updated": "2026-11-29T03:39:36.553631+00:00"
     },
     "cw_fds_slot_CW_GM_09": {
-        "source_hash": "4aeebd72e3883b263e23aed51995bb77e3322daa18d9bf447d6db0243838a253",
+        "source_hash": "e3b7895d7f487f3a255bb3768b6d3a6c5cf7a4bc9621e842240fa968a095c476",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_11": {
@@ -397,11 +376,11 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_12": {
-        "source_hash": "124bdc3236666b271c87b6e2bf2821d7870be7ee8fe381c209144fa9a92dab2b",
+        "source_hash": "b3b8d5df91d50ce42f24e48d0d3190a1098f9c0dde6a229b27d259d0b9381637",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_13": {
-        "source_hash": "c3eb5d67564388bd4f6ac675a725828607f4e9ddd95638136a508ac89ebe152c",
+        "source_hash": "81b7b24395e440449e0be3b55a92d1a9c00264a17a51089d55604d30275626a0",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_14": {
@@ -447,7 +426,7 @@
         "last_updated": "2026-11-27T03:40:40.819656+00:00"
     },
     "cw_fds_slot_FDS_Z1": {
-        "source_hash": "f01bb911e03b12e104418a4723d21fb9df0b49339b32517047a727a7b0172a00",
+        "source_hash": "1efc0433c1c5f00b4daf0dd9a41cb09a2dee23bd66d8a77e61f835c1162314d1",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -669,11 +648,11 @@
         "last_updated": "2026-10-18T03:22:07.516275+00:00"
     },
     "cw_fds_slot_FDS_ST_03": {
-        "source_hash": "7875cb844d6d3287c37bf3fdc65cd511dcaeea3452218f02de0450afb9b91f4d",
+        "source_hash": "fdd29db9dec1a21e0eb650ca0545140a5f99dd6e84ee11a4d33d0d20dee57d8d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_04": {
-        "source_hash": "d5509fa7b65d07c5ac208c414780120ef2365116c98797d3e9f53f44da67aed8",
+        "source_hash": "5246038dd8c45e445ba2a5ac044d53e8139f8150f1086bc5ff5861bf769e2cfb",
         "legal_hash": "6ced100935b0b1e855c33431f03a97a5810270b350680d1e7ed9162734e1be9d",
         "claims": [
             {
@@ -736,7 +715,7 @@
         "last_updated": "2026-12-05T03:39:00.971667+00:00"
     },
     "cw_fds_slot_FDS_GM_03": {
-        "source_hash": "29cabea3a6085419a98c07718872787c4905b3dbead5915e87c1177b07f740d8",
+        "source_hash": "5023ac7d3a9d0fb0ce4d7251dfd24187a7f58aa1a8e63b52526ea1ae57bf0401",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -750,11 +729,11 @@
         "last_updated": "2026-10-18T03:22:48.876772+00:00"
     },
     "cw_fds_slot_FDS_GM_04": {
-        "source_hash": "289609801cb1d231d4f0ae5a77373dc5b88180dcadd7f45c2b4aea2e37050350",
+        "source_hash": "f9a921fbe585424659e8eb2693d609180704b6bb0505b31b01302c0ea4d487b6",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_05": {
-        "source_hash": "ca17927687c699425c79a4dfc0653f9e3e907ed37669de859e63a8bbab4703e5",
+        "source_hash": "bbf822c8ae06ad0714a6bde65eb03df78cd952661033a9fab40dfd139f7c0a7c",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -793,7 +772,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_07": {
-        "source_hash": "6270abb32dd37a3d8cede6cc7bb630fb9de87e23d7d653d1ad61db13bc873115",
+        "source_hash": "7ef1e3eb1ac4f028457897f7289c0baa9f2d3e4e79e4b92feeb9cfe0ba5acc25",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_09": {
@@ -867,7 +846,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_K5_WOHNBAU": {
-        "source_hash": "59cd9588de5e74c5539e8cdef9200f299e967e6447e6fbb1fcbb99b2cbe87568",
+        "source_hash": "a216b61d0989a559d82e211240c95d7652eebbbecb7da4509fdc2800faea5424",
         "legal_hash": "c37fa073175c9a168dc9ddd6a9b277241c917a5d0e4b3ae95bd1fdac7fe00752",
         "claims": [
             {
@@ -955,7 +934,7 @@
         "last_updated": "2026-10-22T00:37:55.404748+00:00"
     },
     "cw_fds_slot_FDS_GM_08": {
-        "source_hash": "0227eeb2d293043a58ccacb718185d4144c5f35357f12991c8e52bc3bdde4bb4",
+        "source_hash": "24b229781368ff463a6c408f4e7ef5b0b532b88fdf115e87f58266a1ed843607",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -976,7 +955,7 @@
         "last_updated": "2026-11-12T04:18:27.596540+00:00"
     },
     "cw_fds_slot_CW_GM_10": {
-        "source_hash": "b7613903bfb7be25ef3c14bc468b996937e45213c67204b91281fc33b9c4fd30",
+        "source_hash": "d34cd330b58e8fd414b9c1839e1f748b8da8e579610ad02586cd85248a18e8a8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -990,7 +969,7 @@
         "last_updated": "2026-11-12T08:00:29.966802+00:00"
     },
     "cw_fds_slot_FDS_GM_10": {
-        "source_hash": "90744df602998966d9ae036b23a1abc5db33029c0bc784c316baa58a0433eb11",
+        "source_hash": "78d162a1bce430ba7b171a6e4653f3aac774230481556724f6622b0c773b4003",
         "legal_hash": "2d6ab5cdf58dd008b8584c4193a0afaa390d954dc7d199e5ceebb1c792b6b99f",
         "claims": [
             {

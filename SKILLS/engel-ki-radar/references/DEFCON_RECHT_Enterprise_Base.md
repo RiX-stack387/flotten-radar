@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-06 04:40:24 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-07 04:46:25 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,10 +206,9 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Ablösung des Bürgergeldes durch das Grundsicherungsgeld mit verschärften Mitwirkungspflichten und neuen Regelungen zu Vermögen und Wohnkosten. |
-| **SGB II (Karenzzeit und Schonvermögen)** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Wegfall der einjährigen Karenzzeit beim Vermögen und Einführung einer sofortigen Vermögensprüfung ab Beginn des Leistungsbezugs mit gestaffeltem Schonvermögen. |
-| **§ 22 SGB II (Bedarfe für Unterkunft und Heizung)** | Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsanspruch auf Übernahme der tatsächlichen Wohnkosten (Warmmiete) im Rahmen der Kosten der Unterkunft (KdU). |
-| **SGB II (Regelbedarfsstufe 1)** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026. |
+| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 löst das Grundsicherungsgeld das Bürgergeld ab; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und Wohnkosten. | Einführung des Grundsicherungsgeldes und Ablösung des Bürgergeldes im SGB II |
+| **SGB II § 20** | 563 Euro | Monatlicher Regelsatz für alleinstehende Erwachsene im Jahr 2026 |
+| **SGB II § 12 / Reform zum 1. Juli 2026** | Abschaffung der Karenzzeit (früher bis zu 40.000 Euro im ersten Jahr); Festlegung eines altersabhängigen Freibetrags für unschädliches Schonvermögen zwischen 5.000 und 20.000 Euro pro Person ab Amtsantritt. | Änderungen bei der Vermögensprüfung und Wegfall der Vermögens-Karenzzeit beim Grundsicherungsgeld |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -525,7 +524,8 @@
 ## [ENZ_GM_23] Sektor ENZ_GM_23
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Energieberatung keep Enzkreis** | Energieberatung der Klimaschutz- und Energieagentur Enzkreis Pforzheim (keep) am Mittwoch, 21. Oktober 2026 von 15:00 Uhr - 18:00 Uhr im Rathaus Wurmberg, Raum 3 | Beratungstermin für Bürgerenergieberatung im Rathaus Wurmberg |
+| **Heckengäu-Pinnwand** | 1199 Euro | Angebot für eine Kamera CANON EOS D 90 inklusive 3 Objektiven auf der kommunalen Pinnwand |
+| **Landesstraße L 1135** | Vollsperrung der Landesstraße L 1135 zwischen Wurmberg und Wiernsheim vom 30.11. bis 18.12.2026 | Verkehrsrechtliche Anordnung einer Vollsperrung auf der L 1135 |
 
 ## [Z41] Sektor Z41
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -580,11 +580,8 @@
 ## [CW_ST_10] Sektor CW_ST_10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 s. 1 lit. e DSGVO** | Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten im Rahmen der Online-Formulare ist Art. 6 Abs. 1 s. 1 lit. e DSGVO. | Datenschutzrechtliche Rechtsgrundlage für die Datenverarbeitung bei Nutzung von Online-Formularen auf der Webseite der Stadt Bad Teinach-Zavelstein. |
-| **Art. 6 Abs. 1 f) DSGVO** | Die Rechtsgrundlage für die Verarbeitung von Energiedaten und Störungsinformationen über Netze BW GmbH ist Art. 6 Abs. 1 f) DSGVO; die Löschung bzw. Anonymisierung einer IP-Adresse erfolgt spätestens nach 7 Tagen. | Rechtsgrundlage und Löschungsfrist für IP-Adressdaten beim NETZMonitor der Netze BW GmbH. |
-| **Verkehrsrechtliche Anordnung / Straßenbaumaßnahme Zavelstein - Station Teinach** | 14.11.2026 | Verlängerung der Vollsperrung der Straße zwischen Zavelstein und Station Teinach. |
-| **VOB/A** | Alle Öffentlichen Ausschreibungen der Stadt Bad Teinach-Zavelstein erfolgen gemäß VOB/A. | Vergaberechtliche Vorschrift für kommunale Bauausschreibungen. |
-| **Art. 6 Abs. 1 s. 1 lit. a DSGVO** | Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten bei der Nutzung des Kartendienstes Google Maps ist Art. 6 Abs. 1 s. 1 lit. a DSGVO. | Rechtsgrundlage und Einwilligungserfordernis für externe Kartendienste auf der Website. |
+| **Art. 6 Abs. 1 s. 1 lit. e DSGVO** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten im Rahmen der Bereitstellung von Online-Formularen und Medienbannern der Stadt Bad Teinach-Zavelstein. | Verarbeitung von Nutzerdaten auf der städtischen Website |
+| **Art. 6 Abs. 1 f) DSGVO** | Löschung bzw. Anonymisierung von gespeicherten IP-Adressen nach spätestens 7 Tagen bei der Nutzung der Netze BW Komponenten. | Aufbewahrungsfrist von Server-Logfiles und IP-Adressen bei Bereitstellung von Energiedaten |
 
 ## [CW_GM_01] Sektor CW_GM_01
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

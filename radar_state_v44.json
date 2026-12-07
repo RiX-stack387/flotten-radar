@@ -935,7 +935,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "slot_25": {
-        "source_hash": "322b6efb086d8a9e3975d6e385fa788d6579b955ed7bb423fea36afe26b9e61d",
+        "source_hash": "bf5d3b89d14f330949873380129b6766e6e4d32beecaf283086b3f419ae9445d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1082,39 +1082,32 @@
         "last_updated": "2026-10-18T02:55:09.121721+00:00"
     },
     "slot_31": {
-        "source_hash": "efec359469034668cd1382f745b814f6dfc4c0a5693840cc63a85ad069c15e02",
-        "legal_hash": "2a448b19d9cfb95b957d5bb8e93d6540b7aa5eb94c0ccb0dec40f55c4e86ecff",
+        "source_hash": "631417826a62423b88347041cd5be3ed734e6c31e0b334312b4e721a7deb1554",
+        "legal_hash": "7941c6089ca3570079becb5d13f5fea445a788de67de276917a65672b098c013",
         "claims": [
             {
                 "norm": "13. Änderungsgesetz zum SGB II",
-                "extracted_value": "01.07.2026",
-                "value_type": "DATE",
-                "context": "Ablösung des Bürgergeldes durch das Grundsicherungsgeld mit verschärften Mitwirkungspflichten und neuen Regelungen zu Vermögen und Wohnkosten.",
+                "extracted_value": "Zum 1. Juli 2026 löst das Grundsicherungsgeld das Bürgergeld ab; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und Wohnkosten.",
+                "value_type": "TEXT",
+                "context": "Einführung des Grundsicherungsgeldes und Ablösung des Bürgergeldes im SGB II",
                 "evidence_location": "Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt. Mit dem 13. Änderungsgesetz zum SGB II gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und zu den Wohnkosten ."
             },
             {
-                "norm": "SGB II (Karenzzeit und Schonvermögen)",
-                "extracted_value": "Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft.",
-                "value_type": "TEXT",
-                "context": "Wegfall der einjährigen Karenzzeit beim Vermögen und Einführung einer sofortigen Vermögensprüfung ab Beginn des Leistungsbezugs mit gestaffeltem Schonvermögen.",
-                "evidence_location": "Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft."
-            },
-            {
-                "norm": "§ 22 SGB II (Bedarfe für Unterkunft und Heizung)",
-                "extracted_value": "Übernahme von Miete, Nebenkosten und Heizkosten",
-                "value_type": "TEXT",
-                "context": "Leistungsanspruch auf Übernahme der tatsächlichen Wohnkosten (Warmmiete) im Rahmen der Kosten der Unterkunft (KdU).",
-                "evidence_location": "Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten"
-            },
-            {
-                "norm": "SGB II (Regelbedarfsstufe 1)",
+                "norm": "SGB II § 20",
                 "extracted_value": "563 Euro",
                 "value_type": "EURO",
-                "context": "Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026.",
+                "context": "Monatlicher Regelsatz für alleinstehende Erwachsene im Jahr 2026",
                 "evidence_location": "563 Euro für alleinstehende Erwachsene"
+            },
+            {
+                "norm": "SGB II § 12 / Reform zum 1. Juli 2026",
+                "extracted_value": "Abschaffung der Karenzzeit (früher bis zu 40.000 Euro im ersten Jahr); Festlegung eines altersabhängigen Freibetrags für unschädliches Schonvermögen zwischen 5.000 und 20.000 Euro pro Person ab Amtsantritt.",
+                "value_type": "TEXT",
+                "context": "Änderungen bei der Vermögensprüfung und Wegfall der Vermögens-Karenzzeit beim Grundsicherungsgeld",
+                "evidence_location": "Als unschädliches Schonvermögen gilt seit der Reform zum 1. Juli 2026 (Grundsicherungsgeld) ein altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person – je jünger du bist, desto niedriger fällt er aus. Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft."
             }
         ],
-        "last_updated": "2026-12-06T03:20:25.787253+00:00"
+        "last_updated": "2026-12-07T03:21:50.777635+00:00"
     },
     "slot_18": {
         "source_hash": "61d6d0af2eefa10c8784fedb95fad4fd6fe69064f589c608b5f8a555b7dd6a40",
@@ -1145,7 +1138,7 @@
         "last_updated": "2026-10-24T03:26:12.011115+00:00"
     },
     "slot_32": {
-        "source_hash": "760cf0c98681658c0b751fd89b7c360c48d935c179a48b57ce789e15c25ab831",
+        "source_hash": "779f049c242085bd2a07950d78e050b8c731b1bc6bbfc23af78cb96ab2577c89",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
