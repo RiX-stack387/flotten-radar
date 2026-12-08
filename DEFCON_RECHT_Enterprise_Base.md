@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-07 04:46:44 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-08 04:40:16 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -143,10 +143,11 @@
 ## [19] Sektor 19
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **8 AZB 6/26** | Fünfmonatsfrist zur vollständigen Absetzung von Urteilen | Entscheidung des Bundesarbeitsgerichts vom 18.09.2026 zur Fünfmonatsfrist für Urteilsabsetzungen |
-| **2 AZN 339/26** | Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile | Entscheidung des Bundesarbeitsgerichts vom 30.09.2026 zu Vertretungszwang und halluzinierten Urteilen bei einer Nichtzulassungsbeschwerde |
-| **§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG** | 1,50 Euro | Kosten für die Überlassung einer elektronisch gespeicherten Entscheidungsdatei |
-| **§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG** | 5,00 Euro | Höchstbetrag für die Überlassung elektronisch gespeicherter Entscheidungsdateien in einem Arbeitsgang |
+| **§ 4 Abs. 1 JVKostG** | 1,50 Euro | Kosten für die Überlassung elektronisch gespeicherter Entscheidungsdateien des Bundesarbeitsgerichts |
+| **§ 4 Abs. 1 JVKostG** | 5,00 Euro | Höchstbetrag für in einem Arbeitsgang elektronisch überlassene Entscheidungen |
+| **JVKostG** | 0,50 Euro | Schreibauslagen pro Seite für die ersten 50 Seiten bei Entscheidungsabdrucken |
+| **JVKostG** | 0,15 Euro | Schreibauslagen pro Seite ab der 51. Seite bei Entscheidungsabdrucken |
+| **§ 13 BGB** | Zwei Wochen | Widerrufsfrist für Verbraucher bei entgeltlichen Entscheidungsanforderungen |
 
 ## [20] Sektor 20
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -206,9 +207,11 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 löst das Grundsicherungsgeld das Bürgergeld ab; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und Wohnkosten. | Einführung des Grundsicherungsgeldes und Ablösung des Bürgergeldes im SGB II |
-| **SGB II § 20** | 563 Euro | Monatlicher Regelsatz für alleinstehende Erwachsene im Jahr 2026 |
-| **SGB II § 12 / Reform zum 1. Juli 2026** | Abschaffung der Karenzzeit (früher bis zu 40.000 Euro im ersten Jahr); Festlegung eines altersabhängigen Freibetrags für unschädliches Schonvermögen zwischen 5.000 und 20.000 Euro pro Person ab Amtsantritt. | Änderungen bei der Vermögensprüfung und Wegfall der Vermögens-Karenzzeit beim Grundsicherungsgeld |
+| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt. | Ablösung des Bürgergeldes durch das Grundsicherungsgeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II zum 01.07.2026. |
+| **SGB II / Regelbedarf** | 563 Euro | Höhe des Bürgergeld- bzw. Grundsicherungsgeld-Regelsatzes (RBS 1) für alleinstehende Erwachsene im Jahr 2026. |
+| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsumfang bezüglich Unterkunfts- und Heizkosten im SGB II. |
+| **13. Änderungsgesetz zum SGB II / Vermögensprüfung** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Abschaffung der einjährigen Vermögens-Karenzzeit beim Grundsicherungsgeld ab 01.07.2026 und sofortige Vermögensprüfung. |
+| **SGB II / Schonvermögen** | Als unschädliches Schonvermögen gilt seit der Reform zum 1. Juli 2026 (Grundsicherungsgeld) ein altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person – je jünger du bist, desto niedriger fällt er aus. | Neuregelung des unschädlichen Schonvermögens im Grundsicherungsgeld ab dem 01.07.2026 mit altersabhängigen Freibeträgen. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -524,8 +527,8 @@
 ## [ENZ_GM_23] Sektor ENZ_GM_23
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Heckengäu-Pinnwand** | 1199 Euro | Angebot für eine Kamera CANON EOS D 90 inklusive 3 Objektiven auf der kommunalen Pinnwand |
-| **Landesstraße L 1135** | Vollsperrung der Landesstraße L 1135 zwischen Wurmberg und Wiernsheim vom 30.11. bis 18.12.2026 | Verkehrsrechtliche Anordnung einer Vollsperrung auf der L 1135 |
+| **L 1135** | Vollsperrung der Landesstraße L 1135 zwischen Wurmberg und Wiernsheim vom 30.11. bis 18.12.2026 | Ankündigung einer Vollsperrung der Landesstraße L 1135 zwischen Wurmberg und Wiernsheim. |
+| **Gemeinderat Sitzungsbericht** | Sitzungsbericht vom 26.11.2026 | Veröffentlichung des Sitzungsberichts der Gemeinderatssitzung Wurmberg. |
 
 ## [Z41] Sektor Z41
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

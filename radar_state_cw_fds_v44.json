@@ -132,11 +132,11 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_02": {
-        "source_hash": "d166583f2499bb676bb1efdb50871e1eb6ebf4938a3e38397f65d37a90668769",
+        "source_hash": "4b292d0bcdbe3aac18abf30f2102e9df43e38987c818d14098c3e265a8e6cbac",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_03": {
-        "source_hash": "9c6edddf30ca363109e96464239e43ca91a4960c8cc709e9597f78eef2a0a99a",
+        "source_hash": "6ea65a2cd1490f92f28797419d50bf4d46c1702ad2f9558a813f6f179c065b8c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_04": {
@@ -168,15 +168,15 @@
         "last_updated": "2026-11-27T03:36:34.076461+00:00"
     },
     "cw_fds_slot_CW_ST_05": {
-        "source_hash": "608f16fd9e53111ac8ce649f8034ba91b61d66e0619f07be1f2f35f4561d5749",
+        "source_hash": "8b0e5941c4e09ffa5b6ed8be939dce42138c9f1c98efa767557d1e1fb563ac92",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_06": {
-        "source_hash": "2a2c942e570b360e93cd5387794e52218c1516a094d72cf52fa20065f21069d0",
+        "source_hash": "d1c070993761b161980e3b8d486c54e972fd6e2b5d1f2653657c0545a673e171",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_07": {
-        "source_hash": "13f56ee0c80d9e66ec0223ed59797068a202b7bfc2b0fd65ca2b2e6b7a1220b5",
+        "source_hash": "02f9dd83855e8732726ca7329bdaf237cf19744040867b9e602a294c9225faf3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_08": {
@@ -184,7 +184,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_09": {
-        "source_hash": "89e08ece56554b6ce07cf9039b7aeab856aca8028a39d146c3444978a97ef8ba",
+        "source_hash": "45407cf565eda9fac0e1a9fb114e012b7e5b065d04e77e02ded33a77a42fadb9",
         "legal_hash": "6dc0f4170e8e241bf20f45af48dc2413935d981a781c4decbc121eb67d9f1172",
         "claims": [
             {
@@ -226,7 +226,7 @@
         "last_updated": "2026-12-07T03:40:56.303804+00:00"
     },
     "cw_fds_slot_CW_GM_01": {
-        "source_hash": "ec87e0c45e515883ff6bb8ecbbccbafb67534a4d52eea0e65b09a6ee15e8bef7",
+        "source_hash": "667b612446893b5611e5bcafa148ceacde1323ffcd40570024413e63d09ba112",
         "legal_hash": "7832b299c8ecd7595d5114409e21a673cd1c67bde91b23cfb5a412061a86193f",
         "claims": [
             {
@@ -254,7 +254,7 @@
         "last_updated": "2026-12-05T03:35:37.446525+00:00"
     },
     "cw_fds_slot_CW_GM_02": {
-        "source_hash": "d4cb0e6921d20e79bccc1ec381f91decaa254e04a44419b55accedc2fffaaa27",
+        "source_hash": "383620297b9883d403e4e8bfdc3a4f0f6e6ddd9db0f275e5137f25d307f89359",
         "legal_hash": "83a3228c36f3307dac43e4a43f99c6aad8163da41cb7eba575d01f294449628f"
     },
     "cw_fds_slot_CW_GM_03": {
@@ -293,11 +293,11 @@
         "last_updated": "2026-10-30T05:47:50.782690+00:00"
     },
     "cw_fds_slot_CW_GM_04": {
-        "source_hash": "5eb0769dd5777b0550b61700720fb28e8780591e0072eab21f305bc4b65b5b73",
+        "source_hash": "313e3433a91ca1c8a1c9417128c33210d7d22147812d6f578744a7ab490d98e7",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_05": {
-        "source_hash": "8794611ee126512f04cba9a5aaf6406989f7584a4d384c2699c8394e822b67c9",
+        "source_hash": "df36bfa2d373533fe7917fe65fb92353587a295e8a6de59275c48372946da1b1",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -332,11 +332,11 @@
         "last_updated": "2026-10-23T01:13:57.664871+00:00"
     },
     "cw_fds_slot_CW_GM_06": {
-        "source_hash": "1f05a2c27365e038f982059f5d529853aeb0b33ac7859d6929a7d00cc501fd7d",
+        "source_hash": "3c20b98189e767e90a24e9897d9bca1ccb115ebda4717a74c70c4a70d1a04d86",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_07": {
-        "source_hash": "3297a8fcef1ba495944272e1917325ac356210e781ea38d12767ea223160808a",
+        "source_hash": "128e659a3d00828c7aca6c7ed2aee9992009c82e33a3a6524e7d4c5f43e95e74",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_08": {
@@ -376,7 +376,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_12": {
-        "source_hash": "b3b8d5df91d50ce42f24e48d0d3190a1098f9c0dde6a229b27d259d0b9381637",
+        "source_hash": "1520b246de0cdd99f5d0294a0a76d5266414d8ea8462c53dcfe38db3971b6bb8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_13": {
@@ -398,7 +398,7 @@
         "last_updated": "2026-10-18T03:20:12.198559+00:00"
     },
     "cw_fds_slot_CW_GM_15": {
-        "source_hash": "e12a2b00f00a6f822c5ef703a7c990e0be63b2e08bc7053e3e9efc8a41f93367",
+        "source_hash": "f5db72962253bd45509eb9392eadc8c71981aadaa1ba48922bfdda4a98aaa904",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -426,7 +426,7 @@
         "last_updated": "2026-11-27T03:40:40.819656+00:00"
     },
     "cw_fds_slot_FDS_Z1": {
-        "source_hash": "1efc0433c1c5f00b4daf0dd9a41cb09a2dee23bd66d8a77e61f835c1162314d1",
+        "source_hash": "a81993e13ee7b284210b330d460e640e1dbdd5d46e91cf29e55d820c64906be6",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -634,7 +634,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_02": {
-        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
+        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -648,11 +648,11 @@
         "last_updated": "2026-10-18T03:22:07.516275+00:00"
     },
     "cw_fds_slot_FDS_ST_03": {
-        "source_hash": "fdd29db9dec1a21e0eb650ca0545140a5f99dd6e84ee11a4d33d0d20dee57d8d",
+        "source_hash": "17dc49493749cfc6702d94f291752bed24d4f77927902fa2f6ecc939a5381c9f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_04": {
-        "source_hash": "5246038dd8c45e445ba2a5ac044d53e8139f8150f1086bc5ff5861bf769e2cfb",
+        "source_hash": "6d5332677f3b3e04d164bc7391b787d52fc65e1505e7fb3a8774f93be9fcd53a",
         "legal_hash": "6ced100935b0b1e855c33431f03a97a5810270b350680d1e7ed9162734e1be9d",
         "claims": [
             {
@@ -715,7 +715,7 @@
         "last_updated": "2026-12-05T03:39:00.971667+00:00"
     },
     "cw_fds_slot_FDS_GM_03": {
-        "source_hash": "5023ac7d3a9d0fb0ce4d7251dfd24187a7f58aa1a8e63b52526ea1ae57bf0401",
+        "source_hash": "520153a58f5c20acd6b7300bb1d04cc4579b50d7f0c232dadde203cd900b8a9a",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -729,11 +729,11 @@
         "last_updated": "2026-10-18T03:22:48.876772+00:00"
     },
     "cw_fds_slot_FDS_GM_04": {
-        "source_hash": "f9a921fbe585424659e8eb2693d609180704b6bb0505b31b01302c0ea4d487b6",
+        "source_hash": "504c0544ed341c5feffc0e93e99f0606c5afa4dce625618945138c26f47d6301",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_05": {
-        "source_hash": "bbf822c8ae06ad0714a6bde65eb03df78cd952661033a9fab40dfd139f7c0a7c",
+        "source_hash": "b828891f993dd0d0d0ddf9d69c12ed0c80c3ff0daad74f1c790e6f7a120911f1",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -772,7 +772,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_07": {
-        "source_hash": "7ef1e3eb1ac4f028457897f7289c0baa9f2d3e4e79e4b92feeb9cfe0ba5acc25",
+        "source_hash": "6c4f6bda549d48fb2385972674b1032af4bf78077188adbe3336011a6c8800fe",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_09": {
@@ -784,7 +784,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_12": {
-        "source_hash": "0411e3907b0262131fd62cbdb2ff82eb0a67a951cb4553de420f658a856956e8",
+        "source_hash": "848b4216e45f44c21a492608f73d9931bb9d25289178a6b6d24aff5f22bd10a7",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -818,23 +818,23 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_18": {
-        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
+        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_19": {
-        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
+        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_20": {
-        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
+        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_21": {
-        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
+        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_22": {
-        "source_hash": "efaea9decd025e7501d3679cf8a735eed0139b905a922131104f3513ee504aaa",
+        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_K1_STROM": {
@@ -846,7 +846,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_K5_WOHNBAU": {
-        "source_hash": "a216b61d0989a559d82e211240c95d7652eebbbecb7da4509fdc2800faea5424",
+        "source_hash": "3f7aec6c268a6b78349d4803a0df9646e13bc90badb561bd89bb14edaf311d04",
         "legal_hash": "c37fa073175c9a168dc9ddd6a9b277241c917a5d0e4b3ae95bd1fdac7fe00752",
         "claims": [
             {

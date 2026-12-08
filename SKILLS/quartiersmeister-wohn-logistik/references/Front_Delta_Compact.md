@@ -1,8 +1,13 @@
-RADAR-DELTA COMPACT (2026-12-07 04:46:44)
-- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Zum 1. Juli 2026 löst das Grundsicherungsgeld das Bürgergeld ab; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und Wohnkosten.
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II § 20: 563 Euro
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II § 12 / Reform zum 1. Juli 2026: Abschaffung der Karenzzeit
-- [CW_ST_10: Stadt Bad Teinach-Zavelstein - Rathaus & Kurbetrieb] Art. 6 Abs. 1 s. 1 lit. e DSGVO: Rechtsgrundlage für die Verarbeitung personenbezogener Daten im Rahmen der Bereitstellung von Online-Formularen und Medienbannern der Stadt Bad Teinach-Zavelstein.
-- [CW_ST_10: Stadt Bad Teinach-Zavelstein - Rathaus & Kurbetrieb] Art. 6 Abs. 1 f) DSGVO: Löschung bzw. Anonymisierung von gespeicherten IP-Adressen nach spätestens 7 Tagen bei der Nutzung der Netze BW Komponenten.
-- [ENZ_GM_23: Gemeinde Wurmberg] Heckengäu-Pinnwand: 1199 Euro
-- [ENZ_GM_23: Gemeinde Wurmberg] Landesstraße L 1135: Vollsperrung der Landesstraße L 1135 zwischen Wurmberg und Wiernsheim vom 30.11. bis 18.12.2026
+RADAR-DELTA COMPACT (2026-12-08)
+- [19: BAG Entscheidungsdatenbank] § 4 Abs. 1 JVKostG: 1,50 Euro
+- [19: BAG Entscheidungsdatenbank] § 4 Abs. 1 JVKostG: 5,00 Euro
+- [19: BAG Entscheidungsdatenbank] JVKostG: 0,50 Euro
+- [19: BAG Entscheidungsdatenbank] JVKostG: 0,15 Euro
+- [19: BAG Entscheidungsdatenbank] § 13 BGB: Zwei Wochen
+- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt.
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II / Regelbedarf: 563 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II: Wohnkosten
+- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II / Vermögensprüfung: Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft.
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II / Schonvermögen: Als unschädliches Schonvermögen gilt seit der Reform zum 1. Juli 2026
+- [ENZ_GM_23: Gemeinde Wurmberg] L 1135: Vollsperrung der Landesstraße L 1135 zwischen Wurmberg und Wiernsheim vom 30.11. bis 18.12.2026
+- [ENZ_GM_23: Gemeinde Wurmberg] Gemeinderat Sitzungsbericht: Sitzungsbericht vom 26.11.2026
