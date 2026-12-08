@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-08)
+RADAR-DELTA COMPACT (2026-12-08 04:40:35)
 - [19: BAG Entscheidungsdatenbank] § 4 Abs. 1 JVKostG: 1,50 Euro
 - [19: BAG Entscheidungsdatenbank] § 4 Abs. 1 JVKostG: 5,00 Euro
 - [19: BAG Entscheidungsdatenbank] JVKostG: 0,50 Euro
