@@ -132,15 +132,15 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_02": {
-        "source_hash": "4b292d0bcdbe3aac18abf30f2102e9df43e38987c818d14098c3e265a8e6cbac",
+        "source_hash": "fbb0137c9cd50c80c5443051d8b53e8de526b9af10b62ece389de77a0854e758",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_03": {
-        "source_hash": "6ea65a2cd1490f92f28797419d50bf4d46c1702ad2f9558a813f6f179c065b8c",
+        "source_hash": "219a668c9d5466a5e852f7d09e57a996d0b63d5029fdd821c6d79753c8682207",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_04": {
-        "source_hash": "c4431a0f01b5d0a69d2518889b6f4eacf1b4bdeee58f25b4954be40567032d4b",
+        "source_hash": "80b892513c6be49b4df75af76d354e1e9dafe32f9e24fce084c71106f887e23b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -168,15 +168,15 @@
         "last_updated": "2026-11-27T03:36:34.076461+00:00"
     },
     "cw_fds_slot_CW_ST_05": {
-        "source_hash": "8b0e5941c4e09ffa5b6ed8be939dce42138c9f1c98efa767557d1e1fb563ac92",
+        "source_hash": "ac82e40d3cbd0af8b53e2d681368309204e88c589698588949d17c763aad56f4",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_06": {
-        "source_hash": "d1c070993761b161980e3b8d486c54e972fd6e2b5d1f2653657c0545a673e171",
+        "source_hash": "253cc016ce5fd6031105c2fcf5825e1fac68d48dfb491ba0a7ac22efa3cb1a98",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_07": {
-        "source_hash": "02f9dd83855e8732726ca7329bdaf237cf19744040867b9e602a294c9225faf3",
+        "source_hash": "f064ad09acc8c8b49336c4db965a69c64521bcc1c067f901f374a7acb7b5306c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_08": {
@@ -184,25 +184,18 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_09": {
-        "source_hash": "45407cf565eda9fac0e1a9fb114e012b7e5b065d04e77e02ded33a77a42fadb9",
-        "legal_hash": "6dc0f4170e8e241bf20f45af48dc2413935d981a781c4decbc121eb67d9f1172",
+        "source_hash": "50d6284a1112d9d038588765c80afb7415921949619b441b3cd0f24dd1f16d71",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
-                "norm": "§ 2 Abs. 1 i. V. m. § 1 Abs. 8 Baugesetzbuch (BauGB)",
-                "extracted_value": "Aufstellungsbeschluss zur Aufhebung des vorhabenbezogenen Bebauungsplans „Neues Wohnen/Kurpromenade“ einschließlich des Vorhaben- und Erschließungsplans",
+                "norm": "Paragraf 43, Absatz 2 der Gemeindeordnung für Baden-Württemberg",
+                "extracted_value": "Bürgermeister Klaus Hoffmann legt Widerspruch gegen den Beschluss des Gemeinderats zur Benutzungsgebührensatzung für die Schulkindbetreuung ein.",
                 "value_type": "TEXT",
-                "context": "Öffentliche Bekanntmachung der Stadt Bad Herrenalb am 26.11.2026 zur Aufhebung eines Bebauungsplans",
-                "evidence_location": "Aufstellungsbeschluss zur Aufhebung des vorhabenbezogenen Bebauungsplans „Neues Wohnen/Kurpromenade“ einschließlich des Vorhaben- und Erschließungsplans gemäß § 2 Abs. 1 i. V. m. § 1 Abs. 8 Baugesetzbuch (BauGB)"
-            },
-            {
-                "norm": "VOB",
-                "extracted_value": "Öffentliche Ausschreibung der Ausgleichsmaßnahme, Räumen des Geländes, Erdaushub und Anlegen einer Fettwiese in Bad Herrenalb, Gewann Steinhäusle",
-                "value_type": "TEXT",
-                "context": "Öffentliche Ausschreibung der Stadt Bad Herrenalb im Landkreis Calw nach VOB vom 24.11.2026",
-                "evidence_location": "Die Stadt Bad Herrenalb im Landkreis Calw schreibt die Ausgleichsmaßnahme, Räumen des Geländes, Erdaushub und Anlegen einer Fettwiese in Bad Herrenalb, Gewann Steinhäusle aus."
+                "context": "Der Herrenalber Gemeinderat lehnte am 25. November die Beschlussempfehlung der Verwaltung für die Benutzungsgebührensatzung für die Inanspruchnahme der Schulkindbetreuung in Bad Herrenalb ab.",
+                "evidence_location": "Gegen diesen Beschluss legt Herrenalbs Bürgermeister Klaus Hoffmann gemäß Paragraf 43, Absatz 2 der Gemeindeordnung für Baden-Württemberg Widerspruch ein."
             }
         ],
-        "last_updated": "2026-11-27T03:37:44.322794+00:00"
+        "last_updated": "2026-12-09T03:35:50.484182+00:00"
     },
     "cw_fds_slot_CW_ST_10": {
         "source_hash": "4eeb92cb373c128758731953e7756ec951805c65fa959ee2217fa1d10312de7c",
@@ -254,7 +247,7 @@
         "last_updated": "2026-12-05T03:35:37.446525+00:00"
     },
     "cw_fds_slot_CW_GM_02": {
-        "source_hash": "383620297b9883d403e4e8bfdc3a4f0f6e6ddd9db0f275e5137f25d307f89359",
+        "source_hash": "102124508c56abb0c6e5b90fe9e2794fb542bdf279210e91bfe1d77d3a9bfe5b",
         "legal_hash": "83a3228c36f3307dac43e4a43f99c6aad8163da41cb7eba575d01f294449628f"
     },
     "cw_fds_slot_CW_GM_03": {
@@ -297,7 +290,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_05": {
-        "source_hash": "df36bfa2d373533fe7917fe65fb92353587a295e8a6de59275c48372946da1b1",
+        "source_hash": "2fef459501926603adb7caf2c268452c8e5d0eb97358fcd418bd1505a8f95a93",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -332,15 +325,15 @@
         "last_updated": "2026-10-23T01:13:57.664871+00:00"
     },
     "cw_fds_slot_CW_GM_06": {
-        "source_hash": "3c20b98189e767e90a24e9897d9bca1ccb115ebda4717a74c70c4a70d1a04d86",
+        "source_hash": "feb9b6aea1595cd961a45c9771df3c98482b422770f55c1fbbc91fa8b49ae184",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_07": {
-        "source_hash": "128e659a3d00828c7aca6c7ed2aee9992009c82e33a3a6524e7d4c5f43e95e74",
+        "source_hash": "1af1e5e0dc3b4a433eab3b23c0a9655ff74b5a0a249b8a670c0299700150c362",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_08": {
-        "source_hash": "3273fbfa1e71f12f93f9eeb8dded1fdefcd5dc81ddefc564e6e1e0363363b070",
+        "source_hash": "9aebd4cf1335bbacb1c5525ae9b149d2fe3af4ca09a159eab48795a0790fde47",
         "legal_hash": "c6557fde066c29c32f4008de6705478206a0d11d5a049320b085daf1423dd2db",
         "claims": [
             {
@@ -376,7 +369,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_12": {
-        "source_hash": "1520b246de0cdd99f5d0294a0a76d5266414d8ea8462c53dcfe38db3971b6bb8",
+        "source_hash": "afe89f5ff8e943317a99a3a92935436fecfdc5c5131985e927afcba6e9d539f8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_13": {
@@ -398,7 +391,7 @@
         "last_updated": "2026-10-18T03:20:12.198559+00:00"
     },
     "cw_fds_slot_CW_GM_15": {
-        "source_hash": "f5db72962253bd45509eb9392eadc8c71981aadaa1ba48922bfdda4a98aaa904",
+        "source_hash": "20e7ed67c2607be596afa63675006163e4a321464b91a466d72da8c0f1d608d6",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -426,7 +419,7 @@
         "last_updated": "2026-11-27T03:40:40.819656+00:00"
     },
     "cw_fds_slot_FDS_Z1": {
-        "source_hash": "a81993e13ee7b284210b330d460e640e1dbdd5d46e91cf29e55d820c64906be6",
+        "source_hash": "a7b959841ec2ca3f10a8f303e75f82cdcbf1eb6dc56e6eda16f75b890a382874",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -630,11 +623,11 @@
         "last_updated": "2026-10-23T03:17:21.644617+00:00"
     },
     "cw_fds_slot_FDS_ST_01": {
-        "source_hash": "a2bfffc93518f786bf21c15df7c5114d22ea392f783dac03dd84b85a934160f2",
+        "source_hash": "bf662d03010bf20b42327229996ce878d5321cf93433f3468ea0aadf86ada847",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_02": {
-        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
+        "source_hash": "29be9c13b1dfa77a93bb33ee1c8d61a5817d04d76e2cf9841388f0ad6a5f45d3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -648,11 +641,11 @@
         "last_updated": "2026-10-18T03:22:07.516275+00:00"
     },
     "cw_fds_slot_FDS_ST_03": {
-        "source_hash": "17dc49493749cfc6702d94f291752bed24d4f77927902fa2f6ecc939a5381c9f",
+        "source_hash": "db6cb68acc29689927da598110d1af99222e91899788ec202652e8874f6bbea6",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_04": {
-        "source_hash": "6d5332677f3b3e04d164bc7391b787d52fc65e1505e7fb3a8774f93be9fcd53a",
+        "source_hash": "7a7ef8824b86d867302309555482e6f6248536a809db5954d8efa978bdad2c50",
         "legal_hash": "6ced100935b0b1e855c33431f03a97a5810270b350680d1e7ed9162734e1be9d",
         "claims": [
             {
@@ -715,7 +708,7 @@
         "last_updated": "2026-12-05T03:39:00.971667+00:00"
     },
     "cw_fds_slot_FDS_GM_03": {
-        "source_hash": "520153a58f5c20acd6b7300bb1d04cc4579b50d7f0c232dadde203cd900b8a9a",
+        "source_hash": "30c4e5bdc282f886ba0e6643186ad0a84c2835cd062b501117bbafad95b61f05",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -729,11 +722,11 @@
         "last_updated": "2026-10-18T03:22:48.876772+00:00"
     },
     "cw_fds_slot_FDS_GM_04": {
-        "source_hash": "504c0544ed341c5feffc0e93e99f0606c5afa4dce625618945138c26f47d6301",
+        "source_hash": "a28f642a4658621952df87687a6d2bd2579d0321e7e2bf7f2b8bcb3492e9cb31",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_05": {
-        "source_hash": "b828891f993dd0d0d0ddf9d69c12ed0c80c3ff0daad74f1c790e6f7a120911f1",
+        "source_hash": "08b5cd52748f9fa93363ad7db32158d75da519a32e6ca85d15b15a2f090077fe",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -784,7 +777,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_12": {
-        "source_hash": "848b4216e45f44c21a492608f73d9931bb9d25289178a6b6d24aff5f22bd10a7",
+        "source_hash": "8e25dd2d535ce0f92b3d07a2df22b9f64fd738d4dcf66069f8e47fdd910ade94",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -818,27 +811,27 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_18": {
-        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
+        "source_hash": "29be9c13b1dfa77a93bb33ee1c8d61a5817d04d76e2cf9841388f0ad6a5f45d3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_19": {
-        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
+        "source_hash": "29be9c13b1dfa77a93bb33ee1c8d61a5817d04d76e2cf9841388f0ad6a5f45d3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_20": {
-        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
+        "source_hash": "29be9c13b1dfa77a93bb33ee1c8d61a5817d04d76e2cf9841388f0ad6a5f45d3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_21": {
-        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
+        "source_hash": "29be9c13b1dfa77a93bb33ee1c8d61a5817d04d76e2cf9841388f0ad6a5f45d3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_22": {
-        "source_hash": "6f27c280277252a8c0e2162e9d71959fca5badc0636ee482d443caf1673c2d4c",
+        "source_hash": "29be9c13b1dfa77a93bb33ee1c8d61a5817d04d76e2cf9841388f0ad6a5f45d3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_K1_STROM": {
-        "source_hash": "4f1213e739dcfbceb62f9cdba4dde6226cfc4af68b6c372357754d4af6c5e5e0",
+        "source_hash": "574b1cbb578d6d6c0bcc4d033c2938fc2b7724a1da9b2bf208594c44d20b271f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_K2_APO": {
@@ -846,7 +839,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_K5_WOHNBAU": {
-        "source_hash": "3f7aec6c268a6b78349d4803a0df9646e13bc90badb561bd89bb14edaf311d04",
+        "source_hash": "59cd9588de5e74c5539e8cdef9200f299e967e6447e6fbb1fcbb99b2cbe87568",
         "legal_hash": "c37fa073175c9a168dc9ddd6a9b277241c917a5d0e4b3ae95bd1fdac7fe00752",
         "claims": [
             {
@@ -955,7 +948,7 @@
         "last_updated": "2026-11-12T04:18:27.596540+00:00"
     },
     "cw_fds_slot_CW_GM_10": {
-        "source_hash": "d34cd330b58e8fd414b9c1839e1f748b8da8e579610ad02586cd85248a18e8a8",
+        "source_hash": "36067148f22ca715baa656919ab95ce961698c9596d58d1a7d077e7284fd67da",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -969,7 +962,7 @@
         "last_updated": "2026-11-12T08:00:29.966802+00:00"
     },
     "cw_fds_slot_FDS_GM_10": {
-        "source_hash": "78d162a1bce430ba7b171a6e4653f3aac774230481556724f6622b0c773b4003",
+        "source_hash": "a3f08235de320acd89a8168c0bacf4c4eed864a157e19f0b8baa85301e15ff00",
         "legal_hash": "2d6ab5cdf58dd008b8584c4193a0afaa390d954dc7d199e5ceebb1c792b6b99f",
         "claims": [
             {

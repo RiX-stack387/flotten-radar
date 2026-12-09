@@ -1,13 +1,12 @@
-RADAR-DELTA COMPACT (2026-12-08 04:40:35)
-- [19: BAG Entscheidungsdatenbank] § 4 Abs. 1 JVKostG: 1,50 Euro
-- [19: BAG Entscheidungsdatenbank] § 4 Abs. 1 JVKostG: 5,00 Euro
-- [19: BAG Entscheidungsdatenbank] JVKostG: 0,50 Euro
-- [19: BAG Entscheidungsdatenbank] JVKostG: 0,15 Euro
-- [19: BAG Entscheidungsdatenbank] § 13 BGB: Zwei Wochen
-- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt.
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II / Regelbedarf: 563 Euro
-- [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II: Wohnkosten
-- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II / Vermögensprüfung: Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft.
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II / Schonvermögen: Als unschädliches Schonvermögen gilt seit der Reform zum 1. Juli 2026
-- [ENZ_GM_23: Gemeinde Wurmberg] L 1135: Vollsperrung der Landesstraße L 1135 zwischen Wurmberg und Wiernsheim vom 30.11. bis 18.12.2026
-- [ENZ_GM_23: Gemeinde Wurmberg] Gemeinderat Sitzungsbericht: Sitzungsbericht vom 26.11.2026
+RADAR-DELTA COMPACT (2026-12-09)
+- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und zu den Wohnkosten.
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 1 (RBS 1): 563 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 2: 506 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 3: 451 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 4: 471 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 5: 390 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 6: 357 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II: Übernahme von Miete, Nebenkosten und Heizkosten
+- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Vermögensprüfung / Schonvermögen: Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr entfällt; stattdessen gilt ein altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person mit sofortiger Prüfung.
+- [31: Bürgergeld.org - Richtwerte & Rechner] BSG (Bundessozialgericht): Das Bundessozialgericht stoppt eine Renten-Rückforderung von fast 10.000 Euro nach Zwangsverrentung durch das Jobcenter.
+- [CW_ST_09: Stadt Bad Herrenalb - Rathaus & Kurbetrieb] Paragraf 43, Absatz 2 der Gemeindeordnung für Baden-Württemberg: Bürgermeister Klaus Hoffmann legt Widerspruch gegen den Beschluss des Gemeinderats zur Benutzungsgebührensatzung für die Schulkindbetreuung ein.

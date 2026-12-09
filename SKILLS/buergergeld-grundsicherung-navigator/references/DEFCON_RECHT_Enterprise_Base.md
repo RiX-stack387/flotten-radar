@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-08 04:40:35 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-09 04:41:13 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -207,11 +207,16 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt. | Ablösung des Bürgergeldes durch das Grundsicherungsgeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II zum 01.07.2026. |
-| **SGB II / Regelbedarf** | 563 Euro | Höhe des Bürgergeld- bzw. Grundsicherungsgeld-Regelsatzes (RBS 1) für alleinstehende Erwachsene im Jahr 2026. |
-| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsumfang bezüglich Unterkunfts- und Heizkosten im SGB II. |
-| **13. Änderungsgesetz zum SGB II / Vermögensprüfung** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Abschaffung der einjährigen Vermögens-Karenzzeit beim Grundsicherungsgeld ab 01.07.2026 und sofortige Vermögensprüfung. |
-| **SGB II / Schonvermögen** | Als unschädliches Schonvermögen gilt seit der Reform zum 1. Juli 2026 (Grundsicherungsgeld) ein altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person – je jünger du bist, desto niedriger fällt er aus. | Neuregelung des unschädlichen Schonvermögens im Grundsicherungsgeld ab dem 01.07.2026 mit altersabhängigen Freibeträgen. |
+| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und zu den Wohnkosten. | Einführung des Grundsicherungsgeldes als Nachfolge-Grundsicherung für Arbeitsuchende nach SGB II ab dem 01.07.2026. |
+| **SGB II - Regelbedarf Stufe 1 (RBS 1)** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026. |
+| **SGB II - Regelbedarf Stufe 2** | 506 Euro | Monatlicher Regelbedarf pro Person für Eheleute und Lebenspartner im Jahr 2026. |
+| **SGB II - Regelbedarf Stufe 3** | 451 Euro | Monatlicher Regelbedarf für Volljährige unter 25 Jahren im Haushalt der Eltern im Jahr 2026. |
+| **SGB II - Regelbedarf Stufe 4** | 471 Euro | Monatlicher Regelbedarf für Jugendliche zwischen 14 und 17 Jahren im Jahr 2026. |
+| **SGB II - Regelbedarf Stufe 5** | 390 Euro | Monatlicher Regelbedarf für Kinder zwischen 6 und 13 Jahren im Jahr 2026. |
+| **SGB II - Regelbedarf Stufe 6** | 357 Euro | Monatlicher Regelbedarf für Kinder bis 5 Jahre im Jahr 2026. |
+| **§ 22 SGB II** | Übernahme von Miete, Nebenkosten und Heizkosten (Warmmiete) im Rahmen der Bedarfe für Unterkunft und Heizung (KdU). | Wohnkosten-Leistungen neben dem Regelbedarf zur Existenzsicherung. |
+| **SGB II - Vermögensprüfung / Schonvermögen** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr entfällt; stattdessen gilt ein altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person mit sofortiger Prüfung. | Abschaffung der Karenzzeit beim Schonvermögen im Rahmen der Reform zum Grundsicherungsgeld ab 01.07.2026. |
+| **BSG (Bundessozialgericht)** | Das Bundessozialgericht stoppt eine Renten-Rückforderung von fast 10.000 Euro nach Zwangsverrentung durch das Jobcenter. | Gerichtliche Entscheidung des Bundessozialgerichts bezüglich unzulässiger Renten-Rückforderung nach Zwangsverrentung. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -577,8 +582,7 @@
 ## [CW_ST_09] Sektor CW_ST_09
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 2 Abs. 1 i. V. m. § 1 Abs. 8 Baugesetzbuch (BauGB)** | Aufstellungsbeschluss zur Aufhebung des vorhabenbezogenen Bebauungsplans „Neues Wohnen/Kurpromenade“ einschließlich des Vorhaben- und Erschließungsplans | Öffentliche Bekanntmachung der Stadt Bad Herrenalb am 26.11.2026 zur Aufhebung eines Bebauungsplans |
-| **VOB** | Öffentliche Ausschreibung der Ausgleichsmaßnahme, Räumen des Geländes, Erdaushub und Anlegen einer Fettwiese in Bad Herrenalb, Gewann Steinhäusle | Öffentliche Ausschreibung der Stadt Bad Herrenalb im Landkreis Calw nach VOB vom 24.11.2026 |
+| **Paragraf 43, Absatz 2 der Gemeindeordnung für Baden-Württemberg** | Bürgermeister Klaus Hoffmann legt Widerspruch gegen den Beschluss des Gemeinderats zur Benutzungsgebührensatzung für die Schulkindbetreuung ein. | Der Herrenalber Gemeinderat lehnte am 25. November die Beschlussempfehlung der Verwaltung für die Benutzungsgebührensatzung für die Inanspruchnahme der Schulkindbetreuung in Bad Herrenalb ab. |
 
 ## [CW_ST_10] Sektor CW_ST_10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
