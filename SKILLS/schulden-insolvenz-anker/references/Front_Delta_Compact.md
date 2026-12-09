@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-09)
+RADAR-DELTA COMPACT (2026-12-09 04:41:42)
 - [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und zu den Wohnkosten.
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 1 (RBS 1): 563 Euro
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelbedarf Stufe 2: 506 Euro
