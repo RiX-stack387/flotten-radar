@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-10)
+RADAR-DELTA COMPACT (2026-12-10 04:42:37)
 - [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: 1. Juli 2026
 - [31: Bürgergeld.org - Richtwerte & Rechner] § 20 SGB II: 563 Euro
 - [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II: Übernahme von Miete, Nebenkosten und Heizkosten
