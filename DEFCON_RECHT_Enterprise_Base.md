@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-09 04:41:42 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-10 04:42:18 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -207,16 +207,10 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Zum 1. Juli 2026 wurde das Bürgergeld durch das Grundsicherungsgeld ersetzt; es gelten strengere Mitwirkungspflichten sowie neue Regelungen zum Vermögen und zu den Wohnkosten. | Einführung des Grundsicherungsgeldes als Nachfolge-Grundsicherung für Arbeitsuchende nach SGB II ab dem 01.07.2026. |
-| **SGB II - Regelbedarf Stufe 1 (RBS 1)** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026. |
-| **SGB II - Regelbedarf Stufe 2** | 506 Euro | Monatlicher Regelbedarf pro Person für Eheleute und Lebenspartner im Jahr 2026. |
-| **SGB II - Regelbedarf Stufe 3** | 451 Euro | Monatlicher Regelbedarf für Volljährige unter 25 Jahren im Haushalt der Eltern im Jahr 2026. |
-| **SGB II - Regelbedarf Stufe 4** | 471 Euro | Monatlicher Regelbedarf für Jugendliche zwischen 14 und 17 Jahren im Jahr 2026. |
-| **SGB II - Regelbedarf Stufe 5** | 390 Euro | Monatlicher Regelbedarf für Kinder zwischen 6 und 13 Jahren im Jahr 2026. |
-| **SGB II - Regelbedarf Stufe 6** | 357 Euro | Monatlicher Regelbedarf für Kinder bis 5 Jahre im Jahr 2026. |
-| **§ 22 SGB II** | Übernahme von Miete, Nebenkosten und Heizkosten (Warmmiete) im Rahmen der Bedarfe für Unterkunft und Heizung (KdU). | Wohnkosten-Leistungen neben dem Regelbedarf zur Existenzsicherung. |
-| **SGB II - Vermögensprüfung / Schonvermögen** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr entfällt; stattdessen gilt ein altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person mit sofortiger Prüfung. | Abschaffung der Karenzzeit beim Schonvermögen im Rahmen der Reform zum Grundsicherungsgeld ab 01.07.2026. |
-| **BSG (Bundessozialgericht)** | Das Bundessozialgericht stoppt eine Renten-Rückforderung von fast 10.000 Euro nach Zwangsverrentung durch das Jobcenter. | Gerichtliche Entscheidung des Bundessozialgerichts bezüglich unzulässiger Renten-Rückforderung nach Zwangsverrentung. |
+| **13. Änderungsgesetz zum SGB II** | 1. Juli 2026 | Ablösung des Bürgergeldes durch das Grundsicherungsgeld zum 1. Juli 2026 mit strengeren Mitwirkungspflichten und neuen Regelungen zu Vermögen und Wohnkosten. |
+| **§ 20 SGB II** | 563 Euro | Monatliche Höhe des Bürgergeld-Regelsatzes bzw. der Grundsicherung für alleinstehende Erwachsene im Jahr 2026. |
+| **§ 22 SGB II** | Übernahme von Miete, Nebenkosten und Heizkosten | Leistungen für Unterkunft und Heizung (KdU) im Rahmen des Grundsicherungsgeldes. |
+| **§ 12 SGB II** | Altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person; vollständiger Wegfall der früheren Karenzzeit mit 40.000 Euro | Regelung des Schonvermögens und Wegfall der einjährigen Karenzzeit ab dem 1. Juli 2026 beim Grundsicherungsgeld. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -521,8 +515,8 @@
 ## [ENZ_GM_21] Sektor ENZ_GM_21
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 f) DSGVO** | Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen. | Speicherfrist und Anonymisierung von IP-Adressen im Rahmen der Datenverarbeitung des NETZMonitors der Netze BW auf der kommunalen Website. |
-| **Cookie-Richtlinie Gemeinde Wiernsheim** | Alle hwdatenschutz_cookie_ haben eine Bestandsdauer von einem Monat und laufen nach diesem Zeitraum ab. | Bestandsdauer essentieller hwdatenschutz_cookie_ Cookies auf der Website der Gemeinde Wiernsheim. |
+| **Art. 6 Abs. 1 f) DSGVO** | Die Erhebung und Verarbeitung dieser Daten erfolgt, um Ihnen die Webseite anzeigen zu können, die Stabilität zu gewährleisten und zu verbessern sowie aus Sicherheitsgründen. Die Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 f) DSGVO. Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen. | Datenschutzrechtliche Rechtsgrundlage und Löschfrist für Logfiles und IP-Adressen beim Dienst Netze BW GmbH auf der Website der Gemeinde Wiernsheim. |
+| **Satzung zur Verlängerung der Veränderungssperre Bebauungsplan „Kazenloch – 1. Änderung“** | Satzungsbeschluss und Inkrafttreten der Satzung zur Verlängerung der Veränderungssperre für den Geltungsbereich des Bebauungsplans „Kazenloch – 1. Änderung“ Wiernsheim | Öffentliche Bekanntmachung über die Verlängerung einer Veränderungssperre durch die Gemeinde Wiernsheim. |
 
 ## [ENZ_GM_22] Sektor ENZ_GM_22
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -1207,9 +1201,8 @@
 ## [PF_SOZ_02] Sektor PF_SOZ_02
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Veranstaltungstermin Ausstellung Urbanfotografie** | 11.09. bis 27.09.2026 | Zeitraum der Kunstausstellung 'EINBLICKE. AUSBLICKE. GETEILTE ORTE.' in Pforzheim. |
-| **Beratungsdienstleistung Existenzsicherung / Behördenhilfe** | Beratung und Unterstützung bezüglich Wohnung, Existenzsicherung/Einkommen und Antragstellung bei Behörden. | Leistungsangebot der Beratungsstellen des Wichernhauses Pforzheim für von Wohnungslosigkeit Bedrohte. |
-| **Stationäre Hilfe für Obdachlose** | Stationäre Aufnahme von obdachlosen Menschen mit erhöhtem Hilfebedarf. | Hilfsangebot für wohnungslose Personen mit erhöhtem Betreuungsbedarf. |
+| **Spendenmitteilung Wichernhaus** | 5.000 Euro Spendenbetrag für das Wichernhaus | Finanzielle Spende zur Unterstützung des Wichernhauses Pforzheim |
+| **Ausstellungsdatum Urbanfotografie** | 11.09. bis 27.09.2026 | Zeitraum der Ausstellung Urbanfotografie EINBLICKE. AUSBLICKE. GETEILTE ORTE. in Pforzheim |
 
 ## [PF_SOZ_11] Sektor PF_SOZ_11
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
