@@ -588,7 +588,7 @@
         "last_updated": "2026-12-01T03:18:39.273519+00:00"
     },
     "slot_13": {
-        "source_hash": "24d5b520b6b6e0ae11f38226af68ade74b03398982f6c5e31fd3dd25df22db7a",
+        "source_hash": "46026d915a9ffbdd961c4a30f43fc53498b67abd6097a220e00da7e708b2a005",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -630,7 +630,7 @@
         "last_updated": "2026-10-18T02:50:02.298451+00:00"
     },
     "slot_14": {
-        "source_hash": "9773970c3db2b6f4474de866ff1fabff3cf209b0b8db0ad88bd65e8ba00ded6f",
+        "source_hash": "3cd40b1ae26315b03a06fc68dbce3d36b85ce5de59479e7b6bca9c874a03bb45",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -784,46 +784,39 @@
         "last_updated": "2026-10-18T02:50:49.992888+00:00"
     },
     "slot_19": {
-        "source_hash": "7e8b4fce1938ca1fb917047ded2cf9ef84f9b436fe42686262dd051802e881ba",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "3529daff23d2fff8372a208814a321c0c30fd196671782493969ce79d1b31996",
+        "legal_hash": "326df3d9449271bc499434f5d8e5d7b3eb0f1bf6cbd3120140ae210bb55b8244",
         "claims": [
             {
-                "norm": "§ 4 Abs. 1 JVKostG",
-                "extracted_value": "1,50 Euro",
-                "value_type": "EURO",
-                "context": "Kosten für die Überlassung elektronisch gespeicherter Entscheidungsdateien des Bundesarbeitsgerichts",
-                "evidence_location": "Für die Überlassung elektronisch gespeicherter Dateien werden 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen erhoben (§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz [JVKostG])."
+                "norm": "7 ABR 30/25",
+                "extracted_value": "Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX",
+                "value_type": "URTEIL_TEXT",
+                "context": "Gesetzliche Aufgaben der Schwerbehindertenvertretung nach dem SGB IX",
+                "evidence_location": "7 ABR 30/25 05.08.2026 Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX 10.12.2026"
             },
             {
-                "norm": "§ 4 Abs. 1 JVKostG",
-                "extracted_value": "5,00 Euro",
+                "norm": "2 AZN 339/26",
+                "extracted_value": "Nichtzulassungsbeschwerde - Vertretungszwang - \"halluzinierte\" Urteile",
+                "value_type": "URTEIL_TEXT",
+                "context": "Verfahren zur Nichtzulassungsbeschwerde bezüglich Vertretungszwang und fiktiven bzw. halluzinierten Urteilen",
+                "evidence_location": "2 AZN 339/26 30.09.2026 Nichtzulassungsbeschwerde - Vertretungszwang - \"halluzinierte\" Urteile 13.10.2026"
+            },
+            {
+                "norm": "§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG",
+                "extracted_value": "1,50 Euro",
                 "value_type": "EURO",
-                "context": "Höchstbetrag für in einem Arbeitsgang elektronisch überlassene Entscheidungen",
+                "context": "Gebühr für die Überlassung einer elektronisch gespeicherten Datei je Entscheidung",
                 "evidence_location": "Für die Überlassung elektronisch gespeicherter Dateien werden 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen erhoben (§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz [JVKostG])."
             },
             {
                 "norm": "JVKostG",
                 "extracted_value": "0,50 Euro",
                 "value_type": "EURO",
-                "context": "Schreibauslagen pro Seite für die ersten 50 Seiten bei Entscheidungsabdrucken",
+                "context": "Schreibauslagen je Seite für die ersten 50 Seiten eines Entscheidungsabdrucks",
                 "evidence_location": "Für die Versendung der Entscheidungsabdrucke werden Schreibauslagen in Höhe von 0,50 Euro pro Seite für die ersten 50 Seiten erhoben, für jede weitere Seite werden 0,15 Euro erhoben."
-            },
-            {
-                "norm": "JVKostG",
-                "extracted_value": "0,15 Euro",
-                "value_type": "EURO",
-                "context": "Schreibauslagen pro Seite ab der 51. Seite bei Entscheidungsabdrucken",
-                "evidence_location": "Für die Versendung der Entscheidungsabdrucke werden Schreibauslagen in Höhe von 0,50 Euro pro Seite für die ersten 50 Seiten erhoben, für jede weitere Seite werden 0,15 Euro erhoben."
-            },
-            {
-                "norm": "§ 13 BGB",
-                "extracted_value": "Zwei Wochen",
-                "value_type": "TEXT",
-                "context": "Widerrufsfrist für Verbraucher bei entgeltlichen Entscheidungsanforderungen",
-                "evidence_location": "Sie können Ihre Vertragserklärung innerhalb von zwei Wochen ohne Angabe von Gründen in Textform (z.B. Brief, Fax, E-Mail) oder durch Rücksendung der Sache widerrufen."
             }
         ],
-        "last_updated": "2026-12-08T03:19:31.108347+00:00"
+        "last_updated": "2026-12-11T03:19:46.081770+00:00"
     },
     "slot_20": {
         "source_hash": "6e2644496faa018e68cd6fedaab1d63486e2cefba3ddb65a7ca234f84ec40726",
@@ -942,7 +935,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "slot_25": {
-        "source_hash": "4db47e0166f34f724d0e8065826368c25264796ee8a348f392d8178173e57251",
+        "source_hash": "6cfde064b9685c40f744030e9d9c50ada2283a531ef90edafad04af4af85dc88",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1152,7 +1145,7 @@
         "last_updated": "2026-10-24T03:26:12.011115+00:00"
     },
     "slot_32": {
-        "source_hash": "a236242b8233f9fcd9e80df76ba7ed4ee1823eeb1970064fff1cea22268eff39",
+        "source_hash": "4c052b609afd98676001462f6c5a6de02ae80a2d72ddb6f63c3b3910a12bc9ff",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {

@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-10 04:42:37 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-11 04:43:07 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -143,11 +143,10 @@
 ## [19] Sektor 19
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 4 Abs. 1 JVKostG** | 1,50 Euro | Kosten für die Überlassung elektronisch gespeicherter Entscheidungsdateien des Bundesarbeitsgerichts |
-| **§ 4 Abs. 1 JVKostG** | 5,00 Euro | Höchstbetrag für in einem Arbeitsgang elektronisch überlassene Entscheidungen |
-| **JVKostG** | 0,50 Euro | Schreibauslagen pro Seite für die ersten 50 Seiten bei Entscheidungsabdrucken |
-| **JVKostG** | 0,15 Euro | Schreibauslagen pro Seite ab der 51. Seite bei Entscheidungsabdrucken |
-| **§ 13 BGB** | Zwei Wochen | Widerrufsfrist für Verbraucher bei entgeltlichen Entscheidungsanforderungen |
+| **7 ABR 30/25** | Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX | Gesetzliche Aufgaben der Schwerbehindertenvertretung nach dem SGB IX |
+| **2 AZN 339/26** | Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile | Verfahren zur Nichtzulassungsbeschwerde bezüglich Vertretungszwang und fiktiven bzw. halluzinierten Urteilen |
+| **§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG** | 1,50 Euro | Gebühr für die Überlassung einer elektronisch gespeicherten Datei je Entscheidung |
+| **JVKostG** | 0,50 Euro | Schreibauslagen je Seite für die ersten 50 Seiten eines Entscheidungsabdrucks |
 
 ## [20] Sektor 20
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -515,8 +514,9 @@
 ## [ENZ_GM_21] Sektor ENZ_GM_21
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 f) DSGVO** | Die Erhebung und Verarbeitung dieser Daten erfolgt, um Ihnen die Webseite anzeigen zu können, die Stabilität zu gewährleisten und zu verbessern sowie aus Sicherheitsgründen. Die Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 f) DSGVO. Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen. | Datenschutzrechtliche Rechtsgrundlage und Löschfrist für Logfiles und IP-Adressen beim Dienst Netze BW GmbH auf der Website der Gemeinde Wiernsheim. |
-| **Satzung zur Verlängerung der Veränderungssperre Bebauungsplan „Kazenloch – 1. Änderung“** | Satzungsbeschluss und Inkrafttreten der Satzung zur Verlängerung der Veränderungssperre für den Geltungsbereich des Bebauungsplans „Kazenloch – 1. Änderung“ Wiernsheim | Öffentliche Bekanntmachung über die Verlängerung einer Veränderungssperre durch die Gemeinde Wiernsheim. |
+| **Art. 6 Abs. 1 s. 1 lit. a DSGVO** | Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten bei der Nutzung von YouTube-Diensten durch Einwilligung | Datenschutzrechtliche Rechtsgrundlage zur Videowiedergabe auf der Webseite der Gemeinde Wiernsheim |
+| **Art. 6 Abs. 1 f) DSGVO** | Rechtsgrundlage zur Erhebung und Verarbeitung von Daten zur Gewährleistung der Stabilität und Sicherheit der Webseite | Datenschutzrechtliche Rechtsgrundlage für die Bereitstellung von Energiedaten und Störungsinformationen der Netze BW GmbH |
+| **Art. 6 Abs. 1 s. 1 lit. e DSGVO** | Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten bei der Bedienung von Online-Formularen | Datenschutzrechtliche Rechtsgrundlage für die Bereitstellung von Online-Formularen der Gemeinde Wiernsheim |
 
 ## [ENZ_GM_22] Sektor ENZ_GM_22
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -581,8 +581,9 @@
 ## [CW_ST_10] Sektor CW_ST_10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 s. 1 lit. e DSGVO** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten im Rahmen der Bereitstellung von Online-Formularen und Medienbannern der Stadt Bad Teinach-Zavelstein. | Verarbeitung von Nutzerdaten auf der städtischen Website |
-| **Art. 6 Abs. 1 f) DSGVO** | Löschung bzw. Anonymisierung von gespeicherten IP-Adressen nach spätestens 7 Tagen bei der Nutzung der Netze BW Komponenten. | Aufbewahrungsfrist von Server-Logfiles und IP-Adressen bei Bereitstellung von Energiedaten |
+| **Art. 6 Abs. 1 lit. f DSGVO** | Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen. | Speicherfrist und Anonymisierung von IP-Adressen zur Gewährleistung von Systemsicherheit und Website-Betrieb bei Netze BW Komponenten. |
+| **VOB/A** | Alle Öffentlichen Ausschreibungen gemäß VOB/A der Stadt Bad Teinach-Zavelstein finden Sie hier. | Durchführung von öffentlichen Ausschreibungen der Kommune nach den Vorgaben der Vergabe- und Vertragsordnung für Bauleistungen. |
+| **Cookie-Richtlinie Stadt Bad Teinach-Zavelstein** | Alle hwdatenschutz_cookie_ haben eine Bestandsdauer von einem Monat und laufen nach diesem Zeitraum ab. | Gültigkeitsdauer und Frist der essentiellen Zustimmungs-Cookies auf dem Webportal der Stadt. |
 
 ## [CW_GM_01] Sektor CW_GM_01
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
