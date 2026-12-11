@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-11)
+RADAR-DELTA COMPACT (2026-12-11 04:43:26)
 - [19: BAG Entscheidungsdatenbank] 7 ABR 30/25: Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX
 - [19: BAG Entscheidungsdatenbank] 2 AZN 339/26: Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile
 - [19: BAG Entscheidungsdatenbank] § 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG: 1,50 Euro
