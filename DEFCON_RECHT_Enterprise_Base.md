@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-11 04:43:26 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-12 04:40:37 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,10 +206,12 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | 1. Juli 2026 | Ablösung des Bürgergeldes durch das Grundsicherungsgeld zum 1. Juli 2026 mit strengeren Mitwirkungspflichten und neuen Regelungen zu Vermögen und Wohnkosten. |
-| **§ 20 SGB II** | 563 Euro | Monatliche Höhe des Bürgergeld-Regelsatzes bzw. der Grundsicherung für alleinstehende Erwachsene im Jahr 2026. |
-| **§ 22 SGB II** | Übernahme von Miete, Nebenkosten und Heizkosten | Leistungen für Unterkunft und Heizung (KdU) im Rahmen des Grundsicherungsgeldes. |
-| **§ 12 SGB II** | Altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person; vollständiger Wegfall der früheren Karenzzeit mit 40.000 Euro | Regelung des Schonvermögens und Wegfall der einjährigen Karenzzeit ab dem 1. Juli 2026 beim Grundsicherungsgeld. |
+| **SGB II (13. Änderungsgesetz)** | 1. Juli 2026 | Einführung des Grundsicherungsgelds als Ablösung des Bürgergelds durch das 13. Änderungsgesetz zum SGB II. |
+| **§ 20 SGB II** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026. |
+| **§ 20 SGB II** | 506 Euro | Monatlicher Regelbedarf pro Person für Eheleute und Lebenspartner in einer Bedarfsgemeinschaft im Jahr 2026. |
+| **§ 12 SGB II** | 5.000 bis 20.000 Euro | Altersabhängiger Freibetrag für unschädliches Schonvermögen pro Person seit der Reform zum 1. Juli 2026 beim Grundsicherungsgeld. |
+| **§ 12 SGB II** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Wegfall der einjährigen Karenzzeit bezüglich des Schonvermögens und sofortige Vermögensprüfung ab Leistungsbeginn. |
+| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungen für Unterkunft und Heizung zur Deckung des Existenzminimums durch das Jobcenter. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -1336,8 +1338,8 @@
 ## [CW_FDS_KRITIS_WASSER] Sektor CW_FDS_KRITIS_WASSER
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Preisblatt Wasser 2026 (Energie Calw GmbH)** | 3,81 EUR | Endpreis brutto inklusive 7 % Mehrwertsteuer pro Kubikmeter Trinkwasser in Calw ab dem 01. Januar 2026. |
-| **Abwassergebühr der Stadt Calw (Gebührenstand Januar 2026)** | 3,24 EUR | Abwassergebühr der Stadt Calw je Kubikmeter Abwasser ab dem 01. Januar 2026. |
-| **Niederschlagswassergebühr der Stadt Calw (Gebührenstand Januar 2026)** | 0,60 EUR | Gebühr für Niederschlagswasser der Stadt Calw pro Quadratmeter versiegelter Fläche ab Januar 2026. |
-| **Regelungen zur Standrohrausleihe der Energie Calw GmbH** | 500 € | Höhe der Sicherheitsleistung (Kaution) für die kurzfristige Leihe eines Standrohres. |
-| **Trinkwasserverordnung (TrinkwV)** | 50 mg Nitrat pro Liter | Festgesetzter gesetzlicher Grenzwert für Nitrat im Trinkwasser. |
+| **Regelungen zur Standrohrausleihe der Energie Calw GmbH** | 500 € | Für die Ausleihe eines Standrohrs bei der Energie Calw GmbH ist vorab eine Kaution in Höhe von 500 Euro zu hinterlegen. |
+| **Preisblatt Wasser 2026 (Energie Calw GmbH)** | 3,81 EUR | Endpreis pro Kubikmeter Trinkwasser ab dem 01.01.2026 (netto 3,56 EUR zzgl. 7% MwSt.). |
+| **Abwassergebührensatzung der Stadt Calw (Gebührenstand Januar 2026)** | 3,24 EUR | Die Abwassergebühr der Stadt Calw beträgt 3,24 Euro pro Kubikmeter. |
+| **Abwassergebührensatzung der Stadt Calw (Gebührenstand Januar 2026)** | 0,60 EUR | Die Gebühr für Niederschlagswasser in Calw beträgt 0,60 Euro pro Quadratmeter Fläche. |
+| **Preisblatt Wasser 2027 (Energie Calw GmbH)** | 3,92 EUR | Endpreis pro Kubikmeter Trinkwasser ab dem 01.01.2027 (netto 3,66 EUR zzgl. 7% MwSt.). |

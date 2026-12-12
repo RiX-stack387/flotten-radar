@@ -132,15 +132,15 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_02": {
-        "source_hash": "f7773058eb5df85ac9bece4fe180a467fe395650db1e38050d99104c3a0d346e",
+        "source_hash": "bbe9bc9dbd546c3b937355654be05a4d25f72270f42484ebaf15cd8590e44f70",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_03": {
-        "source_hash": "2396acb641d410a99e0daa181b91a6ad5bc4970542e801049f43c6735e9c55f6",
+        "source_hash": "a515b411ee933831ffc298efc6b24c952f06d6c0e24f08d8d991f764d5e2364a",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_04": {
-        "source_hash": "554b9de0b1d7f0ad7f64a9835da0b75825b4c0f6b942a1c1be55177768726d0c",
+        "source_hash": "d3f53a9cb88d0a151da09d9702b01a5b5f0beb5587a285ad1380ae996fd3a42b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -168,7 +168,7 @@
         "last_updated": "2026-11-27T03:36:34.076461+00:00"
     },
     "cw_fds_slot_CW_ST_05": {
-        "source_hash": "8e92a53c815842f9e0e9ca77e5f0094341e20c1eee9afef7ea10fea07b5f5b05",
+        "source_hash": "6779d90a1a22e3657f0617fa609b534078d39ce4c39467e83170aafd97c8394d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_06": {
@@ -176,7 +176,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_07": {
-        "source_hash": "fba2a283ad0dfe199bdc18dd7be2447affbeff4a2377fe76c8a993d352c31bd8",
+        "source_hash": "b977aaf884d805a6200fa3213f2b3c4ba9d4c59ae2d04ceee8ef782994af5e2b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_ST_08": {
@@ -226,7 +226,7 @@
         "last_updated": "2026-12-11T03:37:47.415107+00:00"
     },
     "cw_fds_slot_CW_GM_01": {
-        "source_hash": "3f241f813daa52c61c08cd8967874805e85ebd91bec8c0d8e842d483efb96158",
+        "source_hash": "cc8e02677d8ee65b430893dcb381775429a1fec38e2d2f0cfa3f9a9c151853c6",
         "legal_hash": "7832b299c8ecd7595d5114409e21a673cd1c67bde91b23cfb5a412061a86193f",
         "claims": [
             {
@@ -254,11 +254,11 @@
         "last_updated": "2026-12-05T03:35:37.446525+00:00"
     },
     "cw_fds_slot_CW_GM_02": {
-        "source_hash": "6a22a12c5ee23ba8bd97fff08247f2a49762b5587f3c6d693815f82ac251484f",
+        "source_hash": "a149e843640d56b6606333c2b344fd3db4c752bf1e43dc29f6bbb9d75b045ad5",
         "legal_hash": "83a3228c36f3307dac43e4a43f99c6aad8163da41cb7eba575d01f294449628f"
     },
     "cw_fds_slot_CW_GM_03": {
-        "source_hash": "0294c6a7b0c7fa94a81de6f88cd02c6216ab389e9c7e35163784a5d303975fcc",
+        "source_hash": "25e2e5502f46e006389e5fe71d1b746df575e6d892a5ed122ae406c0c90538fe",
         "legal_hash": "bcad6e4b99c254f488c2606c6e9c7d4baaf03edf8f9f560a6b9a3c6a645c9a5a",
         "claims": [
             {
@@ -297,7 +297,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_05": {
-        "source_hash": "d651d95da5deacdca8813f378517ec83daf953fa97bb3c05e134598538783d5b",
+        "source_hash": "db4cf15a2c155eb08a3694c35430a2c60659e53b3dcadda3dfc39fc0a10cb4ce",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -332,7 +332,7 @@
         "last_updated": "2026-10-23T01:13:57.664871+00:00"
     },
     "cw_fds_slot_CW_GM_06": {
-        "source_hash": "4ec0460f548a61214ee2b6c81933c3a002d57081866aa2af8b1da6f7a35a5012",
+        "source_hash": "a86e40c3c75e7b72e649d9d3702b26ab9713138375ebf8bcd35e6c842c6e139e",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_07": {
@@ -372,7 +372,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_11": {
-        "source_hash": "631ad90987000df1133b170d3b95a82d17fc8b09ac9c48d790cf1557f981df3c",
+        "source_hash": "64112e444953dc0f1773ed046ebbd85b5ddff3b0955953d74eeb081a135dd674",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_GM_12": {
@@ -398,7 +398,7 @@
         "last_updated": "2026-10-18T03:20:12.198559+00:00"
     },
     "cw_fds_slot_CW_GM_15": {
-        "source_hash": "a9934b7569befde2449edc7d2096336daa7fd522aff3ebc8bb3c56f04efecc0f",
+        "source_hash": "b397a8a6f14dcf80d95cc636270d58b1c286913568aae26bf76b7a1d88ca7b68",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -426,7 +426,7 @@
         "last_updated": "2026-11-27T03:40:40.819656+00:00"
     },
     "cw_fds_slot_FDS_Z1": {
-        "source_hash": "9b2084a92c3339f5512849c9991d8bcba40edc42d4cfc0793878c698037a4270",
+        "source_hash": "f01bb911e03b12e104418a4723d21fb9df0b49339b32517047a727a7b0172a00",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -630,11 +630,11 @@
         "last_updated": "2026-10-23T03:17:21.644617+00:00"
     },
     "cw_fds_slot_FDS_ST_01": {
-        "source_hash": "4658a7249a47e2a53dcccf48fea07cfa09b398ac6395b1229067a0fd085dcb23",
+        "source_hash": "170ead8700d72a07256334532d7343aee3d3809b316be088c99da72434bb4b37",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_02": {
-        "source_hash": "d94eea9ecf6c43145cd64d7e8705c47a2fc40db461dce8cba593d4f0833e62d5",
+        "source_hash": "a2c9507ce77a4c2ea869407a7763a22d9646c5b750f932e4ec55dce51d926097",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -652,7 +652,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_ST_04": {
-        "source_hash": "1f5caad837c30e467d0224b7bc2e215cc46c0d3e5c129786a35c317a1bf770c3",
+        "source_hash": "809fcff07b729ae880d61754b660a7d6f4576fc357f77d07d9964865342880eb",
         "legal_hash": "6ced100935b0b1e855c33431f03a97a5810270b350680d1e7ed9162734e1be9d",
         "claims": [
             {
@@ -687,7 +687,7 @@
         "last_updated": "2026-11-12T10:02:06.931356+00:00"
     },
     "cw_fds_slot_FDS_GM_02": {
-        "source_hash": "c86a40bbc6d9ba50000b986d73d8054a46e6a38f5696090d888ee1a91d3c96e8",
+        "source_hash": "5a4854850559fb0cbda95591eca0599d8e71b8fb7be0c22a7814de3c53326af2",
         "legal_hash": "5e1636c027f9f6ac83ef25d5b08286a153aa4b34a8b8c40f5b9b6dff2c3a05af",
         "claims": [
             {
@@ -715,7 +715,7 @@
         "last_updated": "2026-12-05T03:39:00.971667+00:00"
     },
     "cw_fds_slot_FDS_GM_03": {
-        "source_hash": "ed69f305af20d35923d75fb793243ce36e8cf71af804440b5e7b72d3338561c0",
+        "source_hash": "5fa7388279ffba1df63560fd356a7898973a670a8a5c1593886d7883847710e5",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -729,7 +729,7 @@
         "last_updated": "2026-10-18T03:22:48.876772+00:00"
     },
     "cw_fds_slot_FDS_GM_04": {
-        "source_hash": "71069765552b77b81832d6fd5b0dcc698fb14515dca6816bcc23f5e2ac053299",
+        "source_hash": "121fb0038983cbc5483e223cd63b3a10291e2b82c54b0fa9c28df6378b055b90",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_05": {
@@ -818,27 +818,27 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_18": {
-        "source_hash": "d94eea9ecf6c43145cd64d7e8705c47a2fc40db461dce8cba593d4f0833e62d5",
+        "source_hash": "a2c9507ce77a4c2ea869407a7763a22d9646c5b750f932e4ec55dce51d926097",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_19": {
-        "source_hash": "d94eea9ecf6c43145cd64d7e8705c47a2fc40db461dce8cba593d4f0833e62d5",
+        "source_hash": "a2c9507ce77a4c2ea869407a7763a22d9646c5b750f932e4ec55dce51d926097",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_20": {
-        "source_hash": "d94eea9ecf6c43145cd64d7e8705c47a2fc40db461dce8cba593d4f0833e62d5",
+        "source_hash": "a2c9507ce77a4c2ea869407a7763a22d9646c5b750f932e4ec55dce51d926097",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_21": {
-        "source_hash": "d94eea9ecf6c43145cd64d7e8705c47a2fc40db461dce8cba593d4f0833e62d5",
+        "source_hash": "a2c9507ce77a4c2ea869407a7763a22d9646c5b750f932e4ec55dce51d926097",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_FDS_GM_22": {
-        "source_hash": "d94eea9ecf6c43145cd64d7e8705c47a2fc40db461dce8cba593d4f0833e62d5",
+        "source_hash": "a2c9507ce77a4c2ea869407a7763a22d9646c5b750f932e4ec55dce51d926097",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_K1_STROM": {
-        "source_hash": "6aa2ab0eb55394da9618901993a301b303170e19df25fdfe285745a7cb5c3822",
+        "source_hash": "d7e66db7b3c43a85570de023589cb1adb42983c5191a09d07508a7777e8df683",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_K2_APO": {
@@ -846,7 +846,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_K5_WOHNBAU": {
-        "source_hash": "9fe8dc5c7db6dab08a29d5213cc0ad94fb45ffb6f0930610c4ce82fb62ba21fc",
+        "source_hash": "d3db55af9c9fad7b87c798478e3accc6e24eb3033f55576540bbae7a69e34c8b",
         "legal_hash": "c37fa073175c9a168dc9ddd6a9b277241c917a5d0e4b3ae95bd1fdac7fe00752",
         "claims": [
             {
@@ -892,46 +892,46 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "cw_fds_slot_CW_FDS_KRITIS_WASSER": {
-        "source_hash": "d266f6527ff2e6ced51ff99c8c840f56d872b36bdc70176ea1b3f9cb478bc49f",
-        "legal_hash": "626bd135a2186239ccdeaf336866c5451d8ea2246c72dbb78417ab4e56c44622",
+        "source_hash": "dddb309747145ed112654a8f40b954d0a9eb19edbf925beb262e18eb71de5325",
+        "legal_hash": "976a43f55871653ea1e32bc508a7e043802236efb514c738f2527ddaedea4710",
         "claims": [
-            {
-                "norm": "Preisblatt Wasser 2026 (Energie Calw GmbH)",
-                "extracted_value": "3,81 EUR",
-                "value_type": "EURO",
-                "context": "Endpreis brutto inklusive 7 % Mehrwertsteuer pro Kubikmeter Trinkwasser in Calw ab dem 01. Januar 2026.",
-                "evidence_location": "Wasser m3 3,56 EUR + 7% 3,81 EUR"
-            },
-            {
-                "norm": "Abwassergebühr der Stadt Calw (Gebührenstand Januar 2026)",
-                "extracted_value": "3,24 EUR",
-                "value_type": "EURO",
-                "context": "Abwassergebühr der Stadt Calw je Kubikmeter Abwasser ab dem 01. Januar 2026.",
-                "evidence_location": "Abwasser** m3 3,24 EUR"
-            },
-            {
-                "norm": "Niederschlagswassergebühr der Stadt Calw (Gebührenstand Januar 2026)",
-                "extracted_value": "0,60 EUR",
-                "value_type": "EURO",
-                "context": "Gebühr für Niederschlagswasser der Stadt Calw pro Quadratmeter versiegelter Fläche ab Januar 2026.",
-                "evidence_location": "Niederschlagswasser*** m2 (Fläche) 0,60 EUR"
-            },
             {
                 "norm": "Regelungen zur Standrohrausleihe der Energie Calw GmbH",
                 "extracted_value": "500 €",
                 "value_type": "EURO",
-                "context": "Höhe der Sicherheitsleistung (Kaution) für die kurzfristige Leihe eines Standrohres.",
+                "context": "Für die Ausleihe eines Standrohrs bei der Energie Calw GmbH ist vorab eine Kaution in Höhe von 500 Euro zu hinterlegen.",
                 "evidence_location": "Wichtiger Hinweis: Die Ausgabe erfolgt erst nach Eingang einer Kaution von 500 €."
             },
             {
-                "norm": "Trinkwasserverordnung (TrinkwV)",
-                "extracted_value": "50 mg Nitrat pro Liter",
-                "value_type": "TEXT",
-                "context": "Festgesetzter gesetzlicher Grenzwert für Nitrat im Trinkwasser.",
-                "evidence_location": "In der Trinkwasserverordnung ist der Grenzwert von 50 mg Nitrat pro Liter festgesetzt."
+                "norm": "Preisblatt Wasser 2026 (Energie Calw GmbH)",
+                "extracted_value": "3,81 EUR",
+                "value_type": "EURO",
+                "context": "Endpreis pro Kubikmeter Trinkwasser ab dem 01.01.2026 (netto 3,56 EUR zzgl. 7% MwSt.).",
+                "evidence_location": "Wasser m3 3,56 EUR + 7% 3,81 EUR"
+            },
+            {
+                "norm": "Abwassergebührensatzung der Stadt Calw (Gebührenstand Januar 2026)",
+                "extracted_value": "3,24 EUR",
+                "value_type": "EURO",
+                "context": "Die Abwassergebühr der Stadt Calw beträgt 3,24 Euro pro Kubikmeter.",
+                "evidence_location": "Abwasser** m3 3,24 EUR"
+            },
+            {
+                "norm": "Abwassergebührensatzung der Stadt Calw (Gebührenstand Januar 2026)",
+                "extracted_value": "0,60 EUR",
+                "value_type": "EURO",
+                "context": "Die Gebühr für Niederschlagswasser in Calw beträgt 0,60 Euro pro Quadratmeter Fläche.",
+                "evidence_location": "Niederschlagswasser*** m2 (Fläche) 0,60 EUR"
+            },
+            {
+                "norm": "Preisblatt Wasser 2027 (Energie Calw GmbH)",
+                "extracted_value": "3,92 EUR",
+                "value_type": "EURO",
+                "context": "Endpreis pro Kubikmeter Trinkwasser ab dem 01.01.2027 (netto 3,66 EUR zzgl. 7% MwSt.).",
+                "evidence_location": "Wasser m3 3,66 EUR + 7% 3,92 EUR"
             }
         ],
-        "last_updated": "2026-10-22T00:37:55.404748+00:00"
+        "last_updated": "2026-12-12T03:40:31.425152+00:00"
     },
     "cw_fds_slot_FDS_GM_08": {
         "source_hash": "24b229781368ff463a6c408f4e7ef5b0b532b88fdf115e87f58266a1ed843607",
@@ -955,7 +955,7 @@
         "last_updated": "2026-11-12T04:18:27.596540+00:00"
     },
     "cw_fds_slot_CW_GM_10": {
-        "source_hash": "dc59208d7a36f294b23889543ef2e91c4f9c30c85e1418ad80b336952ad358b9",
+        "source_hash": "fd63acbcae0e154b95c66d718bcf2971e5bb8e7d28892f64fc83b16a7ce9dd85",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -969,7 +969,7 @@
         "last_updated": "2026-11-12T08:00:29.966802+00:00"
     },
     "cw_fds_slot_FDS_GM_10": {
-        "source_hash": "34ec3bb8e4f415fedf6604bfa2be3db2ecd7ecc9b2798c5d7eb63a46a26c633c",
+        "source_hash": "451f0b1c5764d793bc86c6f16b717c3611b757cbdbd0a21c9c16eb8cad93faad",
         "legal_hash": "2d6ab5cdf58dd008b8584c4193a0afaa390d954dc7d199e5ceebb1c792b6b99f",
         "claims": [
             {
