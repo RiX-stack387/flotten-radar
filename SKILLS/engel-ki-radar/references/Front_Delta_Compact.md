@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-12)
+RADAR-DELTA COMPACT (2026-12-12 04:40:56)
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (13. Änderungsgesetz): 1. Juli 2026
 - [31: Bürgergeld.org - Richtwerte & Rechner] § 20 SGB II: 506 Euro
 - [31: Bürgergeld.org - Richtwerte & Rechner] § 12 SGB II: 5.000 bis 20.000 Euro
