@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-12 04:40:56 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-13 04:40:53 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -206,12 +206,9 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **SGB II (13. Änderungsgesetz)** | 1. Juli 2026 | Einführung des Grundsicherungsgelds als Ablösung des Bürgergelds durch das 13. Änderungsgesetz zum SGB II. |
-| **§ 20 SGB II** | 563 Euro | Monatlicher Regelbedarf für alleinstehende Erwachsene im Jahr 2026. |
-| **§ 20 SGB II** | 506 Euro | Monatlicher Regelbedarf pro Person für Eheleute und Lebenspartner in einer Bedarfsgemeinschaft im Jahr 2026. |
-| **§ 12 SGB II** | 5.000 bis 20.000 Euro | Altersabhängiger Freibetrag für unschädliches Schonvermögen pro Person seit der Reform zum 1. Juli 2026 beim Grundsicherungsgeld. |
-| **§ 12 SGB II** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Wegfall der einjährigen Karenzzeit bezüglich des Schonvermögens und sofortige Vermögensprüfung ab Leistungsbeginn. |
-| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungen für Unterkunft und Heizung zur Deckung des Existenzminimums durch das Jobcenter. |
+| **13. Änderungsgesetz zum SGB II** | Das Grundsicherungsgeld löst am 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab. | Systemwechsel und Reform der Grundsicherung für Arbeitsuchende im SGB II zum 1. Juli 2026. |
+| **SGB II - Regelsatz 2026** | 563 Euro | Monatlicher Regelbedarf (RBS 1) für alleinstehende Erwachsene im Jahr 2026. |
+| **§ 22 SGB II / Vermögensprüfung 2026** | Altersabhängiger Freibetrag beim Schonvermögen zwischen 5.000 und 20.000 Euro pro Person. Die frühere Karenzzeit mit bis zu 40.000 Euro Freibetrag entfällt. | Abschaffung der einjährigen Vermögens-Karenzzeit und Neueinführung eines altersabhängigen Freibetrags ab dem 1. Juli 2026. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
