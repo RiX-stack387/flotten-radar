@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-14)
+RADAR-DELTA COMPACT (2026-12-14 04:41:17)
 - [19: BAG Entscheidungsdatenbank] § 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG: 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen
 - [19: BAG Entscheidungsdatenbank] Justizverwaltungskostengesetz (JVKostG): 0,50 Euro pro Seite für die ersten 50 Seiten, für jede weitere Seite werden 0,15 Euro erhoben
 - [19: BAG Entscheidungsdatenbank] BAG, Beschluss vom 05.08.2026 - 7 ABR 30/25: Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX
