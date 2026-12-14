@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-13 04:41:11 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-14 04:40:58 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -143,10 +143,12 @@
 ## [19] Sektor 19
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **7 ABR 30/25** | Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX | Gesetzliche Aufgaben der Schwerbehindertenvertretung nach dem SGB IX |
-| **2 AZN 339/26** | Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile | Verfahren zur Nichtzulassungsbeschwerde bezüglich Vertretungszwang und fiktiven bzw. halluzinierten Urteilen |
-| **§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG** | 1,50 Euro | Gebühr für die Überlassung einer elektronisch gespeicherten Datei je Entscheidung |
-| **JVKostG** | 0,50 Euro | Schreibauslagen je Seite für die ersten 50 Seiten eines Entscheidungsabdrucks |
+| **§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG** | 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen | Gebühren für die Überlassung elektronisch gespeicherter Dateien von Entscheidungen des Bundesarbeitsgerichts |
+| **Justizverwaltungskostengesetz (JVKostG)** | 0,50 Euro pro Seite für die ersten 50 Seiten, für jede weitere Seite werden 0,15 Euro erhoben | Schreibauslagen für die Versendung von Entscheidungsabdrucken des Bundesarbeitsgerichts |
+| **BAG, Beschluss vom 05.08.2026 - 7 ABR 30/25** | Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX | Entscheidung des Bundesarbeitsgerichts zu den gesetzlichen Aufgaben der Schwerbehindertenvertretung nach § 178 Abs. 1 Satz 1 SGB IX |
+| **BAG, Beschluss vom 18.09.2026 - 8 AZB 6/26** | Fünfmonatsfrist zur vollständigen Absetzung von Urteilen | Entscheidung des Bundesarbeitsgerichts zur Frist für die Absetzung von Urteilen |
+| **BAG, Beschluss vom 30.09.2026 - 2 AZN 339/26** | Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile | Entscheidung des Bundesarbeitsgerichts zu Nichtzulassungsbeschwerde, Vertretungszwang und fiktiven bzw. halluzinierten Urteilen |
+| **§ 13 BGB** | zwei Wochen | Widerrufsfrist für Verbraucher bei Anforderung von Entscheidungsabdrucken |
 
 ## [20] Sektor 20
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -206,9 +208,11 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Das Grundsicherungsgeld löst am 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab. | Systemwechsel und Reform der Grundsicherung für Arbeitsuchende im SGB II zum 1. Juli 2026. |
-| **SGB II - Regelsatz 2026** | 563 Euro | Monatlicher Regelbedarf (RBS 1) für alleinstehende Erwachsene im Jahr 2026. |
-| **§ 22 SGB II / Vermögensprüfung 2026** | Altersabhängiger Freibetrag beim Schonvermögen zwischen 5.000 und 20.000 Euro pro Person. Die frühere Karenzzeit mit bis zu 40.000 Euro Freibetrag entfällt. | Abschaffung der einjährigen Vermögens-Karenzzeit und Neueinführung eines altersabhängigen Freibetrags ab dem 1. Juli 2026. |
+| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Inkrafttreten der SGB II Reform mit Ablösung des Bürgergelds durch das Grundsicherungsgeld sowie Einfuehrung strengerer Mitwirkungspflichten und neuer Regelungen zum Vermoegen und den Wohnkosten |
+| **§ 20 SGB II** | 563 Euro | Monatlicher Regelbedarf fuer alleinstehende Erwachsene im Jahr 2026 |
+| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsumfang der Kosten der Unterkunft und Heizung (KdU) im Rahmen der Grundsicherung |
+| **§ 12 SGB II** | 5.000 und 20.000 Euro | Altersabhaengiger Freibetrag fuer unschaedliches Schonvermoegen pro Person ab dem 1. Juli 2026 |
+| **§ 12 SGB II** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Abschaffung der Vermoegenskarenzzeit und unmittelbare Pruefung des Vermoegens ab Beginn des Leistungsbezugs |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -447,9 +451,9 @@
 ## [ENZ_GM_07] Sektor ENZ_GM_07
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Benutzungsordnung für öffentliche Einrichtungen der Gemeinde Kämpfelbach** | Inkrafttreten der neuen Benutzungsordnung für die öffentlichen Einrichtungen der Gemeinde Kämpfelbach einschließlich Hausordnung und zugehöriger Anlagen zum 01.01.2027 | Öffentliche Bekanntmachung der Gemeinde Kämpfelbach bezüglich der Wirkung der neuen Benutzungsordnung für öffentliche Einrichtungen. |
-| **Spende Volksbank pur** | 500 Euro | Spende der Volksbank pur an die Gemeinde Kämpfelbach für die Ausrichtung der Adventsfeier Ü60. |
-| **Gemeinderatssitzung Kämpfelbach** | 16. November 2026 | Ankündigung und Terminfestlegung für die öffentliche Sitzung des Gemeinderats Kämpfelbach. |
+| **Wasserversorgungssatzung / Kundenselbstablesung Wasserzähler Kämpfelbach** | 31.12.2026 | Frist für die Online-Übermittlung der Zählerstände bei der Kundenselbstablesung der Wasserzähler in Kämpfelbach. |
+| **Stellenausschreibung Gemeindeverwaltungsverband Kämpfelbachtal** | 21. Dezember 2026 | Bewerbungsfrist für die Vollzeitstelle als Geschäftsführer (m/w/d) beim Gemeindeverwaltungsverband Kämpfelbachtal. |
+| **Dienstbetrieb / Schließzeiten Rathäuser Kämpfelbach** | 24.12. bis einschließlich 31.12.2026 | Schließung beider Rathäuser einschließlich aller Fachämter und Bürgerbüros über Weihnachten und den Jahreswechsel. |
 
 ## [ENZ_GM_10] Sektor ENZ_GM_10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -470,7 +474,7 @@
 ## [ENZ_GM_13] Sektor ENZ_GM_13
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **AbwS § 41** | Nach § 41 der Satzung über die öffentliche Abwasser­beseitigung (AbwS) werden Wassermengen, die nachweislich nicht in die öffentliche Abwasseranlagen eingeleitet werden, auf Antrag des Gebührenschuldners bei der Bemessung der Abwassergebühren abgesetzt. | Absetzungen bei Abwassergebühren und Tierbestand in der Gemeinde Neulingen |
+| **Feuerwehr-Entschädigungssatzung - FwES** | Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen | Bekanntmachung der Satzung über die Entschädigung der ehrenamtlich tätigen Feuerwehrangehörigen in Neulingen. |
 
 ## [ENZ_GM_14] Sektor ENZ_GM_14
 | Norm / AZ | Wert / Parameter | Kontext / Detail |

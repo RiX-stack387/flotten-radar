@@ -890,7 +890,7 @@
         "last_updated": "2026-10-18T03:10:31.480827+00:00"
     },
     "praxis_slot_ENZ_ST_01": {
-        "source_hash": "4f8bebbfe759660f592ca2af0f0b6dab2970323d93cde0a8800737e969ac34e5",
+        "source_hash": "2da8c5a6733478a51ee9aa7243eadf2023281f9f2d308573db5f928e3337ed26",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -908,7 +908,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "f6fa76ef62f4c967520b47459d69b1436cb9bf2070ea73f8bd57c3121bb7a953",
+        "source_hash": "190c4c3ebd53643ee009c4e98e41259b6bfd4f20d1d70670853015d79e6618d5",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -936,7 +936,7 @@
         "last_updated": "2026-10-18T03:11:06.335858+00:00"
     },
     "praxis_slot_ENZ_ST_05": {
-        "source_hash": "1eb0ab58d998863434f625df385e61c5c85c39280e68d74a6a15a3d86278e787",
+        "source_hash": "cc08d8fcc7fd080010b676f5a03bb187b3619d178861b710aabf1337322bdf8b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
@@ -944,7 +944,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_02": {
-        "source_hash": "042c66f8f850a908ad717347dd6752effe94571bf39cac87dfc741174d2d06b5",
+        "source_hash": "eca1d5c4a2a3389c315e360267ced8a1222c381160e72eeee0795fbbed31d7ac",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -958,11 +958,11 @@
         "last_updated": "2026-10-18T03:11:32.952177+00:00"
     },
     "praxis_slot_ENZ_GM_03": {
-        "source_hash": "af9f0ee7d1750d086c513075da82c213e620f925c07c2a0f04cc64739f448022",
+        "source_hash": "247c0fe2d88b584c798fcd34cee6e030a2d229dccd683eca6cf127a48c3dd148",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
-        "source_hash": "5b5b7c7d38838915ec174b4aad941078571f4d470e5ff52599bc0cfd931ecce2",
+        "source_hash": "12de64e04104defe2b948ce2aab57e95b5bffebdb448c0cd3975ab8505af43b0",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -990,47 +990,47 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "e8346fc21b9d6d40a7e947bf5a675862bf0688f4763d4d750dba3787d61362d3",
+        "source_hash": "693d0b7b046cb8dfb0ddfba5c6a23d12c18b7c2e1f24c6b0732d7a8064556398",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "4d64d55b8ec87f4ff7c3960a67889745f9a3ad2986d35fa37abc22c729a7ffb4",
-        "legal_hash": "0ccdd0af92d54ed505e34c3d48c63e72c01f41839e7de9da98f4585f4d87f1d4",
+        "source_hash": "a6e034adf21d909fe32f0e0aafdf1c14de3a8144bea0480f70c1778dcb73de8c",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
-                "norm": "Benutzungsordnung für öffentliche Einrichtungen der Gemeinde Kämpfelbach",
-                "extracted_value": "Inkrafttreten der neuen Benutzungsordnung für die öffentlichen Einrichtungen der Gemeinde Kämpfelbach einschließlich Hausordnung und zugehöriger Anlagen zum 01.01.2027",
+                "norm": "Wasserversorgungssatzung / Kundenselbstablesung Wasserzähler Kämpfelbach",
+                "extracted_value": "31.12.2026",
                 "value_type": "DATE",
-                "context": "Öffentliche Bekanntmachung der Gemeinde Kämpfelbach bezüglich der Wirkung der neuen Benutzungsordnung für öffentliche Einrichtungen.",
-                "evidence_location": "Bekanntmachung der neuen Benutzungsordnung für die öffentlichen Einrichtungen der Gemeinde Kämpfelbach einschließlich Hausordnung und zugehöriger Anlagen mit Wirkung zum 01.01.2027"
+                "context": "Frist für die Online-Übermittlung der Zählerstände bei der Kundenselbstablesung der Wasserzähler in Kämpfelbach.",
+                "evidence_location": "Ihre Zählerstände können bequem und einfach online (bis 31.12.) übermittelt werden."
             },
             {
-                "norm": "Spende Volksbank pur",
-                "extracted_value": "500 Euro",
-                "value_type": "EURO",
-                "context": "Spende der Volksbank pur an die Gemeinde Kämpfelbach für die Ausrichtung der Adventsfeier Ü60.",
-                "evidence_location": "Die Volksbank pur unterstützt die traditionelle Veranstaltung mit einer großzügigen Spende in Höhe von 500 Euro."
+                "norm": "Stellenausschreibung Gemeindeverwaltungsverband Kämpfelbachtal",
+                "extracted_value": "21. Dezember 2026",
+                "value_type": "DATE",
+                "context": "Bewerbungsfrist für die Vollzeitstelle als Geschäftsführer (m/w/d) beim Gemeindeverwaltungsverband Kämpfelbachtal.",
+                "evidence_location": "Bewerbung bis 21. Dezember 2026: Geschäftsführer beim Gemeindeverwaltungsverband"
             },
             {
-                "norm": "Gemeinderatssitzung Kämpfelbach",
-                "extracted_value": "16. November 2026",
-                "value_type": "DATE",
-                "context": "Ankündigung und Terminfestlegung für die öffentliche Sitzung des Gemeinderats Kämpfelbach.",
-                "evidence_location": "Die nächste Gemeinderatssitzung findet am Montag, den 16. November 2026 um 18.30 Uhr in der Weinbrennerkelter Bilfingen statt."
+                "norm": "Dienstbetrieb / Schließzeiten Rathäuser Kämpfelbach",
+                "extracted_value": "24.12. bis einschließlich 31.12.2026",
+                "value_type": "TEXT",
+                "context": "Schließung beider Rathäuser einschließlich aller Fachämter und Bürgerbüros über Weihnachten und den Jahreswechsel.",
+                "evidence_location": "Beide Rathäuser bleiben – einschließlich aller Fachämter und Bürgerbüros – vom 24.12. bis einschließlich 31.12.2026 geschlossen."
             }
         ],
-        "last_updated": "2026-11-25T03:29:52.427362+00:00"
+        "last_updated": "2026-12-14T03:29:45.410059+00:00"
     },
     "praxis_slot_ENZ_GM_08": {
-        "source_hash": "c9790cd76079ab32d2f8516668d519e69a48a17088deb87879ed0aa61d74548d",
+        "source_hash": "39d5b557b45d7da0e12d8e369e3a7df0c50d79a8d354506c212586b79a63f061",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_09": {
-        "source_hash": "9eec9f914059417c233f13dc0c53ec88246feb39d226ccd5c7c4e6944267633a",
+        "source_hash": "327ccdd74aa11d6962b58057d245cb5704ea441d58617f8e3482e38617d27ab2",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_10": {
-        "source_hash": "c59f9a58950fe29d638729b3591aa072fd0086846cfec8cbd168bacf3601df30",
+        "source_hash": "ef683990d233275b1c810adf095e16237d68c09995c56e9175828473f5dfc403",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1051,7 +1051,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "d446b95aea388e70fe17a0375c23ab7292e3a637b2046437c5a917bdd7fbf7ef",
+        "source_hash": "90d8a0d8403834cf394f171bac844e01cb9f2f7488d6db59b9498afa6d21d416",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -1065,7 +1065,7 @@
         "last_updated": "2026-11-17T00:09:19.747347+00:00"
     },
     "praxis_slot_ENZ_GM_12": {
-        "source_hash": "5e8d502f3667921ac22002e84498aaccecffd839f712a88a02f46b24a2a03131",
+        "source_hash": "f229bfaa4a9abfe25059f12986d7ddc1f78ce807f00d02e9beb8b5aead1ab8e1",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1079,21 +1079,21 @@
         "last_updated": "2026-10-18T03:12:57.658715+00:00"
     },
     "praxis_slot_ENZ_GM_13": {
-        "source_hash": "2e9e03ebaf70ddb14da5019488ebc9a38906eb343cc6f381e2b37667b8c9c39d",
-        "legal_hash": "554fee63133ea9cc78e0f393cb0316256a922ee872ce9b8eb0f28eddba0ee8fe",
+        "source_hash": "a250659eb5b5113fc49804a3f8ba04c239cb212e89df57481567c8ffbb678bfb",
+        "legal_hash": "60fa087ee610d0047b10878e9fadf954e2f32714535e94e295563fcd7498cd92",
         "claims": [
             {
-                "norm": "AbwS § 41",
-                "extracted_value": "Nach § 41 der Satzung über die öffentliche Abwasser­beseitigung (AbwS) werden Wassermengen, die nachweislich nicht in die öffentliche Abwasseranlagen eingeleitet werden, auf Antrag des Gebührenschuldners bei der Bemessung der Abwassergebühren abgesetzt.",
+                "norm": "Feuerwehr-Entschädigungssatzung - FwES",
+                "extracted_value": "Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen",
                 "value_type": "TEXT",
-                "context": "Absetzungen bei Abwassergebühren und Tierbestand in der Gemeinde Neulingen",
-                "evidence_location": "Nach § 41 der Satzung über die öffentliche Abwasser­beseitigung (AbwS) werden Wassermengen, die nachweislich nicht in die öffentliche Abwasseranlagen eingeleitet werden, auf Antrag des Gebührenschuldners bei der Bemessung der Abwassergebühren abgesetzt."
+                "context": "Bekanntmachung der Satzung über die Entschädigung der ehrenamtlich tätigen Feuerwehrangehörigen in Neulingen.",
+                "evidence_location": "Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen (Feuerwehr-Entschädigungssatzung - FwES)"
             }
         ],
-        "last_updated": "2026-12-03T03:32:25.839804+00:00"
+        "last_updated": "2026-12-14T03:30:25.132371+00:00"
     },
     "praxis_slot_ENZ_GM_14": {
-        "source_hash": "59338457fad6427e2e601fc811914f8e69e6476c259549e79f5b487f5d1a69f2",
+        "source_hash": "3816227fe1f8b37ead9467f68c0bc592cbde1c039df2c5d899e05d39d3c007b4",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1156,7 +1156,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "19676758952819776a0e084035d4005a180705383bd15da982e42ebd7fe371c1",
+        "source_hash": "ed941eb8d51f780ce65a1b5bd16b7e3bd1b8eb0fb75f17ecb88c4e03374b0134",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1184,7 +1184,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "1bcaac6886f05cb9d0a7d22f201033a0ca85e05e2e98d0633539e5cd2cf8a402",
+        "source_hash": "9e6edb2c394528eeff97d1cc0838ca77d8a4f4b8f094aed2c32f27c9f3fc2c1d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1198,7 +1198,7 @@
         "last_updated": "2026-10-18T03:13:57.539802+00:00"
     },
     "praxis_slot_ENZ_GM_20": {
-        "source_hash": "993c22c1c95c11a0086aec5526096af12d75d989315f7ee427042c26273e32ce",
+        "source_hash": "13f8e2bfa9aa27bf8b7efabf9f1f0dc552960566abc50dc6d09a13d274263c46",
         "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
         "claims": [
             {
@@ -1212,7 +1212,7 @@
         "last_updated": "2026-10-18T03:14:08.134738+00:00"
     },
     "praxis_slot_ENZ_GM_21": {
-        "source_hash": "af8912b7fa795317e1511aff81c2793478755714daf64cce84153c361ec2ae31",
+        "source_hash": "ee597ba79f70299c4655fe574ac3d7d9ad54a3d6f4cce93a78053474364178dd",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1240,7 +1240,7 @@
         "last_updated": "2026-12-11T03:32:53.561642+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "f3e48a19ddbde9cd3dbe3df7ad3eb278410f63abf3e9b82ee5b76664b663dc64",
+        "source_hash": "dde9c337cc07ec754e21178ab09a44b00662a1f650485334f18b43910cf843f9",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1254,7 +1254,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "157b9f262d89eb7bbd9f786e3720e7c89f3e3dd23456e8dbf9335585927f2387",
+        "source_hash": "d4357597bbe0beff72ac6df0e5193d8f48197f4e324b75d04a867c1305a6299a",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1305,7 +1305,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "8757d8bd65eba4105a79b6dd49d040420e00704d3f7ebc63605dc781b496ad98",
+        "source_hash": "4ffb0949261f7b325ac9ec1a283b90be17bd4be10532a330ef1989d64acb968b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {

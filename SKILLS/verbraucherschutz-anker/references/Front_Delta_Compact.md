@@ -1,4 +1,16 @@
-RADAR-DELTA COMPACT (2026-12-13 04:41:11)
-- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: Das Grundsicherungsgeld löst am 1. Juli 2026 das Bürgergeld als staatliche Grundsicherung für Arbeitsuchende nach dem SGB II ab.
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II - Regelsatz 2026: 563 Euro
-- [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II / Vermögensprüfung 2026: Altersabhängiger Freibetrag beim Schonvermögen zwischen 5.000 und 20.000 Euro pro Person. Die frühere Karenzzeit mit bis zu 40.000 Euro Freibetrag entfällt.
+RADAR-DELTA COMPACT (2026-12-14)
+- [19: BAG Entscheidungsdatenbank] § 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG: 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen
+- [19: BAG Entscheidungsdatenbank] Justizverwaltungskostengesetz (JVKostG): 0,50 Euro pro Seite für die ersten 50 Seiten, für jede weitere Seite werden 0,15 Euro erhoben
+- [19: BAG Entscheidungsdatenbank] BAG, Beschluss vom 05.08.2026 - 7 ABR 30/25: Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX
+- [19: BAG Entscheidungsdatenbank] BAG, Beschluss vom 18.09.2026 - 8 AZB 6/26: Fünfmonatsfrist zur vollständigen Absetzung von Urteilen
+- [19: BAG Entscheidungsdatenbank] BAG, Beschluss vom 30.09.2026 - 2 AZN 339/26: Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile
+- [19: BAG Entscheidungsdatenbank] § 13 BGB: zwei Wochen
+- [31: Bürgergeld.org - Richtwerte & Rechner] 13. Änderungsgesetz zum SGB II: 01.07.2026
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 20 SGB II: 563 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 22 SGB II: Wohnkosten
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 12 SGB II: 5.000 und 20.000 Euro
+- [31: Bürgergeld.org - Richtwerte & Rechner] § 12 SGB II: Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft.
+- [ENZ_GM_07: Gemeinde Kämpfelbach] Wasserversorgungssatzung / Kundenselbstablesung Wasserzähler Kämpfelbach: 31.12.2026
+- [ENZ_GM_07: Gemeinde Kämpfelbach] Stellenausschreibung Gemeindeverwaltungsverband Kämpfelbachtal: 21. Dezember 2026
+- [ENZ_GM_07: Gemeinde Kämpfelbach] Dienstbetrieb / Schließzeiten Rathäuser Kämpfelbach: 24.12. bis einschließlich 31.12.2026
+- [ENZ_GM_13: Gemeinde Neulingen] Feuerwehr-Entschädigungssatzung - FwES: Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen
