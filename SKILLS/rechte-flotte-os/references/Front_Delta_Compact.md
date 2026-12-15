@@ -1,4 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-15)
+RADAR-DELTA COMPACT (2026-12-15 04:43:30)
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Regelbedarf): 563 Euro
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Regelbedarf): 506 Euro
 - [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Schonvermögen / Karenzzeit): Wegfall der Karenzzeit von 40.000 Euro im ersten Jahr; stattdessen Schonvermögen als altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person mit Prüfung von Beginn an.
