@@ -1,5 +1,5 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-12-14 04:41:17 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Stand: 2026-12-15 04:43:12 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
 > Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
@@ -208,11 +208,11 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Inkrafttreten der SGB II Reform mit Ablösung des Bürgergelds durch das Grundsicherungsgeld sowie Einfuehrung strengerer Mitwirkungspflichten und neuer Regelungen zum Vermoegen und den Wohnkosten |
-| **§ 20 SGB II** | 563 Euro | Monatlicher Regelbedarf fuer alleinstehende Erwachsene im Jahr 2026 |
-| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsumfang der Kosten der Unterkunft und Heizung (KdU) im Rahmen der Grundsicherung |
-| **§ 12 SGB II** | 5.000 und 20.000 Euro | Altersabhaengiger Freibetrag fuer unschaedliches Schonvermoegen pro Person ab dem 1. Juli 2026 |
-| **§ 12 SGB II** | Die frühere Karenzzeit mit einem Freibetrag von bis zu 40.000 Euro im ersten Jahr gibt es nicht mehr, dein Vermögen wird jetzt von Anfang an geprüft. | Abschaffung der Vermoegenskarenzzeit und unmittelbare Pruefung des Vermoegens ab Beginn des Leistungsbezugs |
+| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Stichtag für die Ablösung des Bürgergeldes durch das Grundsicherungsgeld nach SGB II mit strengeren Mitwirkungspflichten und neuen Regelungen zu Vermögen und Wohnkosten. |
+| **SGB II (Regelbedarf)** | 563 Euro | Monatlicher Regelbedarf (RBS 1) für alleinstehende Erwachsene im Jahr 2026. |
+| **SGB II (Regelbedarf)** | 506 Euro | Monatlicher Regelbedarf pro Person für Eheleute bzw. Lebenspartner. |
+| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsumfang der Kosten der Unterkunft und Heizung zur Existenzminimumssicherung. |
+| **SGB II (Schonvermögen / Karenzzeit)** | Wegfall der Karenzzeit von 40.000 Euro im ersten Jahr; stattdessen Schonvermögen als altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person mit Prüfung von Beginn an. | Abschaffung der Karenzzeitregelung für Vermögen im Rahmen der Grundsicherungsgeld-Reform zum 01.07.2026. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -594,6 +594,11 @@
 | **§ 47d Abs. 2 und 7 BImSchG** | Aufstellung des Lärmaktionsplans Stufe 4 der Gemeinde Althengstett – Bekanntmachung zur Beschlussfassung gem. § 47d Abs. 2 und 7 BImSchG | Öffentliche Bekanntmachung der Gemeinde Althengstett zur Beschlussfassung über den Lärmaktionsplan Stufe 4 |
 | **8. Änderung der Abwasserbeseitigungssatzung 2027** | 8. Änderung der Abwasserbeseitigungssatzung 2027 | Bekanntmachung der Satzungsänderung zur gemeindlichen Abwasserbeseitigung für 2027 |
 | **7. Änderung der Wasserversorgungssatzung 2027** | 7. Änderung der Wasserversorgungssatzung 2027 | Bekanntmachung der Satzungsänderung zur gemeindlichen Wasserversorgung für 2027 |
+
+## [CW_GM_02] Sektor CW_GM_02
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **§ 13 Abs. 2 Satz 1 Wärmeplanungsgesetz (WPG)** | Die Ergebnisse der ersten Arbeitsschritte im Rahmen des Planungsprozesses der kommunalen Wärmeplanung sind unverzüglich im Internet zu veröffentlichen, sobald diese vorliegen. | Veröffentlichung der Ergebnisse der Eignungsprüfung sowie der Bestands- und Potenzialanalyse im Rahmen der kommunalen Wärmeplanung der Gemeinde Schömberg. |
 
 ## [CW_GM_03] Sektor CW_GM_03
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
