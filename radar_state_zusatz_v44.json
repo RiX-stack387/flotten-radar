@@ -4,7 +4,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z2": {
-        "source_hash": "c8b70975c9c510d5ad6cdb3dc6d6f9a9240642d8109e926aee745c69f3778ff6",
+        "source_hash": "f2c11481c93c5192d1f0cda88e1b23663aab46aa7b2dcb89785a70e03c1e1534",
         "legal_hash": "61f31a63fc2ce068969c8467b2eadaf1c275239e2bf821af18260087335517ce",
         "claims": [
             {
@@ -218,7 +218,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z9": {
-        "source_hash": "f9ac4b96999c890b07b8c4b7195f89ff732078dd891e564610d86a1bf6e8801c",
+        "source_hash": "7346dd5a9f9cf9e3cb41a7fcbb27eaaabd7905235a82ae3a46a0cee9025502f5",
         "legal_hash": "ed474f669de2c1c9427a3ce3e4759aed6bb544735639ce31e621372eb4951bbb",
         "claims": [
             {
@@ -253,7 +253,7 @@
         "last_updated": "2026-12-01T03:23:21.013601+00:00"
     },
     "praxis_slot_Z10": {
-        "source_hash": "d96c70dc53306f8d05e56e4e1d3ae0636763a1a3f09b254eb65b900b533dc90d",
+        "source_hash": "da77226e9d2518fb9621664d309888b43165ef8f58fc6c0fabba90f98b78d662",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -274,7 +274,7 @@
         "last_updated": "2026-10-18T02:57:32.883730+00:00"
     },
     "praxis_slot_Z11": {
-        "source_hash": "92418ed1706e16e53e1e08b40197da82f350973a8cea29f812232ae19f577a52",
+        "source_hash": "c41a200ffa86d3e1ce6c701f8b2c416ad63b536f8d98faabfaa0fde53011f47d",
         "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741",
         "claims": [
             {
@@ -288,7 +288,7 @@
         "last_updated": "2026-11-30T03:23:08.742264+00:00"
     },
     "praxis_slot_Z12": {
-        "source_hash": "a72a75b1cfcda86699e3a372f57c6c7c450a3ef0e874855d1d7440b443cd69a9",
+        "source_hash": "f6ebb927f4f02ee62b8183a5e90845c4e0133f6aab8798d4c80f807b77b0f861",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -386,7 +386,7 @@
         "last_updated": "2026-10-18T02:58:40.765893+00:00"
     },
     "praxis_slot_Z16": {
-        "source_hash": "6181e4ab3cf8ca00e89fc8af18710f43bf30037b39024df739be5373777a0cf7",
+        "source_hash": "b215ee7b6f3dc024ef48ad5a09babfa1642ae205d106083f61b4c9cd7c33dcca",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -435,8 +435,8 @@
         "last_updated": "2026-10-18T02:59:10.732501+00:00"
     },
     "praxis_slot_Z18": {
-        "source_hash": "a5fcacd291ecce5f60b9a0e9949e3551e4b51896f1029de3554bb085ceec0b9f",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "6cf7226d0852518699768a6a959355a8810f8f99965ce5ffc0500e0c3199077b",
+        "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741",
         "claims": [
             {
                 "norm": "Sozialgesetzbuch VIII",
@@ -491,7 +491,7 @@
         "last_updated": "2026-11-21T03:24:12.099663+00:00"
     },
     "praxis_slot_Z20": {
-        "source_hash": "d379b27a95aae8f616928d7e5974864ca26d9b3230ae986197009796ab865cb7",
+        "source_hash": "6e42e137e1dfe049f36d753ad62493f00a45e535e0cc9fb631b1e79488e91673",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -512,8 +512,8 @@
         "last_updated": "2026-10-18T03:00:13.632143+00:00"
     },
     "praxis_slot_Z21": {
-        "source_hash": "53cce0de49279713a4bd4125b42a7f676db941fcd334829d3b951cce5b26633a",
-        "legal_hash": "b8bffade938cd953c6c517ccae591eb4f6382c9cfb94cc41a604293b5087db24",
+        "source_hash": "740b57f33c4ceb53bf56ad5a87b5ddb517b59f21298b3700d9d67a609d909e7f",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
                 "norm": "Mietspiegel Stadt Pforzheim",
@@ -554,8 +554,8 @@
         "last_updated": "2026-10-18T03:00:38.948545+00:00"
     },
     "praxis_slot_Z23": {
-        "source_hash": "1e8a6971cd18510690e17e833f3a951db512f81a9e0d9c53ac9a0ccfd05a818e",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "df987a122b327051c63589a206e61aec93224ca8a65156b7f0d859c8d43a431f",
+        "legal_hash": "c0efd91a9d01b832b9f800b37b5dbd25023865b8f0863e8cd16c01d5085f8ad4",
         "claims": [
             {
                 "norm": "Datenschutzgrundverordnung (DSGVO)",
@@ -596,8 +596,8 @@
         "last_updated": "2026-10-18T03:01:03.880840+00:00"
     },
     "praxis_slot_Z25": {
-        "source_hash": "59350399d90ef52bc42df3dd96bd322f96e2757344626c9532e2b71979c00c6d",
-        "legal_hash": "bf9d1fee6b338abf4855262002559c237beb2e3c5c04628e3d6234535d117078",
+        "source_hash": "bf770ec9727cdc92ba57113f7afd23f61547ab3b234d14e138183e53fc954f01",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
                 "norm": "§ 12 Abs. 7 Abfallwirtschaftssatzung Stadt Pforzheim",
@@ -694,21 +694,21 @@
         "last_updated": "2026-11-21T03:25:32.552243+00:00"
     },
     "praxis_slot_Z27": {
-        "source_hash": "18a030257128bcfcb7f15fb9d0012fb9700be32c3864331fb00b8ab997fe902e",
-        "legal_hash": "34af77eba8423b3e32f50098c55df546aeaa33710c0f865218e05f0b96457358",
+        "source_hash": "960778dde16a2d90864a348133556f6a3b9e744cb8d52f67eae9629cbc242300",
+        "legal_hash": "db7e2891075f7a25c67ece963653d65cb2a47d0a448f6350cf11a3c97de05c41",
         "claims": [
             {
                 "norm": "§ 7a SGB XI",
-                "extracted_value": "Anspruch auf Pflegeberatung sowie unabhängige und kostenlose Beratung für Betroffene jeden Alters und deren Angehörige",
+                "extracted_value": "Der Pflegestützpunkt der Stadt Pforzheim bietet unabhängige und kostenlose Pflegeberatung nach § 7a SGB XI für Betroffene jeden Alters und deren Angehörige (telefonisch, im Pflegestützpunkt und zu Hause).",
                 "value_type": "TEXT",
-                "context": "Der Pflegestützpunkt der Stadt Pforzheim führt gesetzliche Pflegeberatungen durch und informiert über Pflegeleistungen sowie Antragsstellungen.",
-                "evidence_location": "Pflegeberatung nach § 7a SGB XI"
+                "context": "Sozialleistungs- und Beratungsangebot des Pflegestützpunkts der Stadt Pforzheim zur Pflegeberatung nach § 7a SGB XI (Stand 2026).",
+                "evidence_location": "Pflegeberatung nach § 7a SGB XI Hilfe bei der Antragsstellung Unterstützung bei der Organisation eines Hilfsnetzes Der Pflegestützpunkt der Stadt Pforzheim bietet unabhängige und kostenlose Beratung für Betroffene jeden Alters und deren Angehörige – telefonisch, im Pflegestützpunkt und bei Ihnen zu Hause."
             }
         ],
-        "last_updated": "2026-11-21T03:26:02.819892+00:00"
+        "last_updated": "2026-12-17T04:54:58.418310+00:00"
     },
     "praxis_slot_Z28": {
-        "source_hash": "1cc47b0c71ca922b396545617f80ca6f5e6eb62bb6745139dcf5edb97d7d5e42",
+        "source_hash": "66c6fb4342f14c102f9e2a819c9926494eb6a57c324a36911b55096c159cc948",
         "legal_hash": "b55f6ba8e4f4e92a9afe79e44dfa6ed29828a694d047a45f340c6adfdb1f22c1",
         "claims": [
             {
@@ -736,7 +736,7 @@
         "last_updated": "2026-11-22T03:23:52.585659+00:00"
     },
     "praxis_slot_Z87": {
-        "source_hash": "e3e2403cb23a75dd04b92d6366a3c8075440010efd52046dd17687b0beb811a3",
+        "source_hash": "39210ef8559c79dc114d0b08653acb2f7a8ea069db22c184604679187c133c40",
         "legal_hash": "35ca63d4f908faa49e1211e74e25b182631f71bf0de133b98b2753f4937e96b5",
         "claims": [
             {
@@ -904,12 +904,12 @@
         "last_updated": "2026-10-18T03:10:40.524566+00:00"
     },
     "praxis_slot_ENZ_ST_02": {
-        "source_hash": "b7b4aa64a060da693193b9ba02719bf7b02de06eea82b5a01e651b3ef1bf6f3e",
+        "source_hash": "b70881a4ada7c6d822cd3e83d5bf4a35c4d50af9be2282e006d13f0f3dd8d6e1",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_ST_03": {
-        "source_hash": "3fbb61c59024cf3c0412a6a1c026189914e2e7ac1ae8108f491092af6e7e7d72",
-        "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
+        "source_hash": "0c6f11ffca5c23c4916389317838ec162f5601f4bc763deaeb4b591f883b9172",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
                 "norm": "Stadt Maulbronn / Art. 6 Abs. 1 S. 1 lit. f DSGVO",
@@ -922,7 +922,7 @@
         "last_updated": "2026-10-18T03:10:58.293260+00:00"
     },
     "praxis_slot_ENZ_ST_04": {
-        "source_hash": "e8c9561e2923a6c375799c2ac17599d10a98debc39ee327a74f939d79fa7051e",
+        "source_hash": "faf4c2349b35f549e8b7e526ef5a126c4bf4e67d4f7fffbbcaed32f92132ff55",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -940,11 +940,11 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_01": {
-        "source_hash": "8d02af49edd49924bc6e52aac57439ee23c912d06d63a75e029372cd58deeaf9",
+        "source_hash": "5025961c3a0ce4ee1f4ae296cfd2306a5b09c9666b147a351ce6c2de3e28b06c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_02": {
-        "source_hash": "eca1d5c4a2a3389c315e360267ced8a1222c381160e72eeee0795fbbed31d7ac",
+        "source_hash": "5513064a5596263986ce7062577f45d04a2bf9990adfbe9a5f69e625eb5bd58d",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -958,11 +958,11 @@
         "last_updated": "2026-10-18T03:11:32.952177+00:00"
     },
     "praxis_slot_ENZ_GM_03": {
-        "source_hash": "683eda30163c725b58516dc99f1549b76ff2dcc1ea6481834388adbd1b3c6537",
+        "source_hash": "c08bbe995a664fed7c36cd27c6650561a58d0ce99c2c1ef80ae56b762bf46e82",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_04": {
-        "source_hash": "904a6109f7ad670cd88a521b5f860e22901ea2165648caad7519bc803307594b",
+        "source_hash": "a80a8d5ab33e410dda9460c08bdf2dec756bfaa8d2f328d7fe8c648d8b402582",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -976,7 +976,7 @@
         "last_updated": "2026-10-18T03:11:48.490372+00:00"
     },
     "praxis_slot_ENZ_GM_05": {
-        "source_hash": "432ae8e4d50a41636112e2debe1f37a84d3af1a0728f4f21facdea50bf8b6d81",
+        "source_hash": "d7edbc03f5633090427ec21750aae42966a55babf12c6b87c7746093489ebc7b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -990,11 +990,11 @@
         "last_updated": "2026-10-18T03:11:56.691756+00:00"
     },
     "praxis_slot_ENZ_GM_06": {
-        "source_hash": "303a379414c14db1846aed0f2cc46b1c1d20d55a56dd8212905b32efb264b34a",
+        "source_hash": "5190e8c26322bc6b7329b433064d5edd8e49e756570778a951cd0769b86352fd",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_07": {
-        "source_hash": "ef0e24096757ba33044e96cea8d5edb04ad10c13d0691ca9a44253dc4f384582",
+        "source_hash": "853afa929b84c0a4681782aba593141e03f88f548ca74b7e3a137e034b1a5ac7",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1026,7 +1026,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_09": {
-        "source_hash": "327ccdd74aa11d6962b58057d245cb5704ea441d58617f8e3482e38617d27ab2",
+        "source_hash": "00dcf372b8ae66eafe2a031383da000f1fa9b42b33a589db9bc9a0ac9d5e17cd",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_ENZ_GM_10": {
@@ -1051,7 +1051,7 @@
         "last_updated": "2026-11-28T03:31:12.815846+00:00"
     },
     "praxis_slot_ENZ_GM_11": {
-        "source_hash": "1dc2538160a3678e509d362e6712177ff1e45f64e29747f107546d0fdbbce7ff",
+        "source_hash": "dc0580b47bc802a21a150005d1aced6b418d10490435b0ed30620012f810ccd0",
         "legal_hash": "6826fa4e647c63a6f37942bd7ba68b6c9600aa84839f1b388c6fd7ca7d89bfac",
         "claims": [
             {
@@ -1065,7 +1065,7 @@
         "last_updated": "2026-11-17T00:09:19.747347+00:00"
     },
     "praxis_slot_ENZ_GM_12": {
-        "source_hash": "f229bfaa4a9abfe25059f12986d7ddc1f78ce807f00d02e9beb8b5aead1ab8e1",
+        "source_hash": "a0251c7dea00e84d4a6345c1fc943e84d3d48546f8ccc5941bd81908dc4b47ff",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1079,7 +1079,7 @@
         "last_updated": "2026-10-18T03:12:57.658715+00:00"
     },
     "praxis_slot_ENZ_GM_13": {
-        "source_hash": "a250659eb5b5113fc49804a3f8ba04c239cb212e89df57481567c8ffbb678bfb",
+        "source_hash": "d8ed725e02d11c3467046fce8e3b1fadf43f2dee77330af249385a07ddcb0a1e",
         "legal_hash": "60fa087ee610d0047b10878e9fadf954e2f32714535e94e295563fcd7498cd92",
         "claims": [
             {
@@ -1114,7 +1114,7 @@
         "last_updated": "2026-12-01T03:33:25.322242+00:00"
     },
     "praxis_slot_ENZ_GM_15": {
-        "source_hash": "fd555d0d49bcfcc85d251bc9ac383a00594374c64f95ba001d2cd57f657bc005",
+        "source_hash": "a56561dc2693f3402e936be96279810f359eda2dfd74d7abe9cdffec31503f5b",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1156,7 +1156,7 @@
         "last_updated": "2026-10-30T05:42:04.013512+00:00"
     },
     "praxis_slot_ENZ_GM_17": {
-        "source_hash": "ed941eb8d51f780ce65a1b5bd16b7e3bd1b8eb0fb75f17ecb88c4e03374b0134",
+        "source_hash": "6d52077239c4ba7a49197cb70c3d7539bfae4eb182f89a2c2b33cf2267829a7c",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1170,7 +1170,7 @@
         "last_updated": "2026-11-10T13:43:44.463961+00:00"
     },
     "praxis_slot_ENZ_GM_18": {
-        "source_hash": "3f49383c6678eee4c79d39497ca72ef64d876d2dd40d039ef05b9eecd5627d6e",
+        "source_hash": "0e54ea213848c5f9babfda70b397b10ea6231f899ebd44d9af9432c0391eda6f",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1184,7 +1184,7 @@
         "last_updated": "2026-10-18T03:13:48.433816+00:00"
     },
     "praxis_slot_ENZ_GM_19": {
-        "source_hash": "863a08bf82365e1c9d2957464e2782e03e343e0602db4b5b6a1156af12815348",
+        "source_hash": "f9b735614539cf4c8403fde2b5d81db8848a31631715fe7c1ff9864cae051724",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1198,8 +1198,8 @@
         "last_updated": "2026-10-18T03:13:57.539802+00:00"
     },
     "praxis_slot_ENZ_GM_20": {
-        "source_hash": "b01b2746fe5f646d18e02bf928a90c6eb39b76c038ec505a4211c2c3f5bdbcda",
-        "legal_hash": "bbe708b77ab5d0406fbbcb093e2f767a3dbc2a74913ff00230ce4c99fb74eafb",
+        "source_hash": "3f6e018f59d5dc63a7dc637516cdb0d54b266999f5f4714f33266df30c7a95ca",
+        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
                 "norm": "Art. 6 Abs. 1 s. 1 lit. e DSGVO i.V.m. §§ 2, 3 EGovG BW",
@@ -1240,7 +1240,7 @@
         "last_updated": "2026-12-11T03:32:53.561642+00:00"
     },
     "praxis_slot_ENZ_GM_22": {
-        "source_hash": "2caaf50c70bab6280beadc06d212aca32fd2833eb9033999be8e41fc88e2416b",
+        "source_hash": "9d94055916c9ff86c00d228cc0c4a880ae25547b915bccd4c086aeaf0a8ff176",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1254,7 +1254,7 @@
         "last_updated": "2026-10-18T03:14:25.465552+00:00"
     },
     "praxis_slot_ENZ_GM_23": {
-        "source_hash": "dc4d0b893fcd886bf726ac6ac067de2426ac414549e0c3bd86ea5d0cf8ba24be",
+        "source_hash": "7137736e15bf96bfeede24cae9637fa7fcd217c9dc2f21eb766bd8acbb3f8361",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1275,7 +1275,7 @@
         "last_updated": "2026-12-08T03:30:53.041825+00:00"
     },
     "praxis_slot_PF_ENZ_K1_STROM": {
-        "source_hash": "3dadd630c9207a41f8f40f269d5e60473865128b6aaddd659c99e007124ceb8f",
+        "source_hash": "d7e66db7b3c43a85570de023589cb1adb42983c5191a09d07508a7777e8df683",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K2_APO": {
@@ -1293,11 +1293,11 @@
         "last_updated": "2026-10-18T03:14:49.742865+00:00"
     },
     "praxis_slot_BW_KRITIS_K3_CYBER": {
-        "source_hash": "f5a9b13478238977abe3f650ed8249679308e13b89398b0bb541230615915c26",
+        "source_hash": "10adff680994fb6045598f3bcbb035bf74907f4ec102014fa73ee39b9d233571",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_BW_KRITIS_K4_LEBENSMITTEL": {
-        "source_hash": "0e03a461024fc7398b51ad6f730982b5d13631a0987b1fe491d36e8d381ec2e7",
+        "source_hash": "0314e4729c05e75560ff78897b116baf9b88a3fc98506e17e70324829c7c2675",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_K5_WOHNBAU": {
@@ -1305,7 +1305,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_PF_ENZ_K6_DWD": {
-        "source_hash": "2170c04c9e52493bd1c2df4e66bd26c9b3d83e627b09df9c26a0b64c613d4eff",
+        "source_hash": "058c457f2641027daee2c44e0e989392f6f63c7687105c0a814e19c260e63bc8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "praxis_slot_Z29": {
@@ -1495,7 +1495,7 @@
         "last_updated": "2026-11-14T06:52:56.487321+00:00"
     },
     "praxis_slot_Z42": {
-        "source_hash": "f426087aa2da7cf4b9103a3937139a0340ef48c3a90fb61975ac6789034fbf03",
+        "source_hash": "5202d93a98fe79332c6444c2466728088a7730103128fdc5427b10d2a9997fc0",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1569,8 +1569,8 @@
         "last_updated": "2026-11-14T06:53:41.700709+00:00"
     },
     "praxis_slot_Z47": {
-        "source_hash": "cb4e4fb61d9500da7f7515314ece47fddcf8a256ca6a91647f57e5991934ea89",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "80236a2b1dea3a58a22f54eaa3bc9041d487328ae7dfb77fe652fadfc67a4f6c",
+        "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741",
         "claims": [
             {
                 "norm": "Freigabevermerk Justizministerium Baden-Württemberg",
@@ -1709,7 +1709,7 @@
         "last_updated": "2026-11-14T06:55:46.744030+00:00"
     },
     "praxis_slot_Z57": {
-        "source_hash": "c822d613470ad7e73fcd14a7096276a6626f0894952adb6fa42a5de0482cd06d",
+        "source_hash": "589f92a7803a7b8d3bbd6127b9a5ba724539458ec9aa99736e6e6ee74ed29373",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1744,7 +1744,7 @@
         "last_updated": "2026-11-14T06:55:56.518359+00:00"
     },
     "praxis_slot_Z58": {
-        "source_hash": "ee5b441c7e8c05938053464991493497fec51f31c755875b04680616001d8755",
+        "source_hash": "b21993b93141708231b25199ff4592d865c28d7e9ba246b527857197b1a38ccc",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1821,7 +1821,7 @@
         "last_updated": "2026-11-14T06:56:41.445903+00:00"
     },
     "praxis_slot_Z63": {
-        "source_hash": "7715db150295ec098ad1ad34c052101475354c12c80b91adf66bf16ea6633f95",
+        "source_hash": "2db6010aeb18eb8c6be70a8633122cbabfa84b79d255bf2b7c8f150e0f98bf84",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1870,8 +1870,8 @@
         "last_updated": "2026-11-14T06:57:09.097424+00:00"
     },
     "praxis_slot_Z66": {
-        "source_hash": "775549421bf9f0e639b94315c6b58cb77905d21be27330d53508e6049e200367",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "d4872e19fa1da00ccec0e6458251c4917acd2ba068796b01fa7ad3f565d56994",
+        "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741",
         "claims": [
             {
                 "norm": "Verwaltungs-Berufsgenossenschaft (VBG)",
@@ -2085,7 +2085,7 @@
         "last_updated": "2026-11-14T07:00:18.922880+00:00"
     },
     "praxis_slot_Z83": {
-        "source_hash": "c822d613470ad7e73fcd14a7096276a6626f0894952adb6fa42a5de0482cd06d",
+        "source_hash": "589f92a7803a7b8d3bbd6127b9a5ba724539458ec9aa99736e6e6ee74ed29373",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -2390,7 +2390,7 @@
         "last_updated": "2026-11-15T08:48:59.514894+00:00"
     },
     "praxis_slot_PF_SOZ_20": {
-        "source_hash": "792c1368d719fbda9fdaf33d3c0f7f5c952d7d7b7610c59c3f43312257e5945b",
+        "source_hash": "42add7bc78d59de581b8606178d4a1132ec404ca0078ab6da5df088203a02ff3",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -2446,7 +2446,7 @@
         "last_updated": "2026-11-15T08:49:25.791593+00:00"
     },
     "praxis_slot_PF_SOZ_22": {
-        "source_hash": "4e43bea4494d3a9d4ebae88b41caa7af5a0707d1a06a1e0fb96bfe0350187134",
+        "source_hash": "ba290fd52d59300e974a5679116da94ba8f83653659853be4ae18080e96e67ef",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -2460,8 +2460,8 @@
         "last_updated": "2026-11-15T08:49:36.950369+00:00"
     },
     "praxis_slot_PF_SOZ_07": {
-        "source_hash": "7149666b3056a17d7e32326f5738315c0d5b972023b3493aa1936a39314e8531",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "ccd55eaea94360ad797981684887267ab068956bd438d6044721c5fcb5ffecc0",
+        "legal_hash": "d1e1d77ec17c3b55a3a1c4fd8458c91ece57671e1e49964e8549eb7d3f10e741",
         "claims": [
             {
                 "norm": "Sozialpsychiatrischer Dienst (SpDi)",

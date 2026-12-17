@@ -1,5 +1,4 @@
-RADAR-DELTA COMPACT (2026-12-15 04:43:30)
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Regelbedarf): 563 Euro
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Regelbedarf): 506 Euro
-- [31: Bürgergeld.org - Richtwerte & Rechner] SGB II (Schonvermögen / Karenzzeit): Wegfall der Karenzzeit von 40.000 Euro im ersten Jahr; stattdessen Schonvermögen als altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person mit Prüfung von Beginn an.
-- [CW_GM_02: Gemeinde Schömberg - Rathaus & Touristik] § 13 Abs. 2 Satz 1 Wärmeplanungsgesetz (WPG): Die Ergebnisse der ersten Arbeitsschritte im Rahmen des Planungsprozesses der kommunalen Wärmeplanung sind unverzüglich im Internet zu veröffentlichen, sobald diese vorliegen.
+RADAR-DELTA COMPACT (2026-12-17)
+- [19: BAG Entscheidungsdatenbank] § 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz (JVKostG): 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen
+- [19: BAG Entscheidungsdatenbank] § 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz (JVKostG): 0,50 Euro pro Seite für die ersten 50 Seiten, 0,15 Euro für jede weitere Seite
+- [Z27: Pflegestützpunkt Pforzheim] § 7a SGB XI: Der Pflegestützpunkt der Stadt Pforzheim bietet unabhängige und kostenlose Pflegeberatung nach § 7a SGB XI für Betroffene jeden Alters und deren Angehörige

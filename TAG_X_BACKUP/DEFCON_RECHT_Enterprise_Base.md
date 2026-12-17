@@ -1,6 +1,6 @@
 # DEFCON RECHT – Enterprise Edition (Systematische Rechts- & Praxisbasis 2026)
-> Stand: 2026-11-15 13:47:16 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
-> Sicherheits-Status: 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
+> Stand: 2026-12-16 05:15:50 | Multi-Level-Architektur: 8 Ebenen (Bund, Länder, Kommunen, Daseinsvorsorge & IT)
+> Qualitäts-Status: Gatekeeper V2.0 aktiv | 100 % Air-Gap geschützt (Keine privaten Chroniken / Mandantentrennung aktiv)
 
 # === Ebene 1 – Bund (Das normative Fundament: SGB I-XIV, WoGG, BKGG, Bundesgerichte) ===
 
@@ -143,13 +143,12 @@
 ## [19] Sektor 19
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz [JVKostG]** | 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen | Gebühren für die Überlassung elektronisch gespeicherter Entscheidungsdateien des Bundesarbeitsgerichts |
-| **Justizverwaltungskostengesetz [JVKostG]** | 0,50 Euro pro Seite für die ersten 50 Seiten, 0,15 Euro für jede weitere Seite | Schreibauslagen für die Versendung von Entscheidungsabdrucken des Bundesarbeitsgerichts |
-| **§ 13 BGB** | zwei Wochen | Widerrufsfrist für Verbraucher bei Anforderung von Entscheidungsabdrucken |
-| **BAG 6 AZR 61/26** | Wohnzulage nach AVR Caritas - besondere Wohnform | Entscheidung des Bundesarbeitsgerichts vom 20.08.2026 zu Wohnzulagen nach AVR Caritas |
-| **BAG 5 AZR 37/25** | Annahmeverzugsvergütung und Auskunftsansprüche | Entscheidung des Bundesarbeitsgerichts vom 26.08.2026 zu Annahmeverzugsvergütung und Auskunftsansprüchen |
-| **BAG 8 AZB 6/26** | Fünfmonatsfrist zur vollständigen Absetzung von Urteilen | Beschluss des Bundesarbeitsgerichts vom 18.09.2026 zur Einhaltung der Fünfmonatsfrist zur Urteilsabsetzung |
-| **BAG 2 AZN 339/26** | Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile | Entscheidung des Bundesarbeitsgerichts vom 30.09.2026 zu Vertretungszwang und halluzinierten Urteilen |
+| **§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG** | 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen | Gebühren für die Überlassung elektronisch gespeicherter Dateien von Entscheidungen des Bundesarbeitsgerichts |
+| **Justizverwaltungskostengesetz (JVKostG)** | 0,50 Euro pro Seite für die ersten 50 Seiten, für jede weitere Seite werden 0,15 Euro erhoben | Schreibauslagen für die Versendung von Entscheidungsabdrucken des Bundesarbeitsgerichts |
+| **BAG, Beschluss vom 05.08.2026 - 7 ABR 30/25** | Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX | Entscheidung des Bundesarbeitsgerichts zu den gesetzlichen Aufgaben der Schwerbehindertenvertretung nach § 178 Abs. 1 Satz 1 SGB IX |
+| **BAG, Beschluss vom 18.09.2026 - 8 AZB 6/26** | Fünfmonatsfrist zur vollständigen Absetzung von Urteilen | Entscheidung des Bundesarbeitsgerichts zur Frist für die Absetzung von Urteilen |
+| **BAG, Beschluss vom 30.09.2026 - 2 AZN 339/26** | Nichtzulassungsbeschwerde - Vertretungszwang - "halluzinierte" Urteile | Entscheidung des Bundesarbeitsgerichts zu Nichtzulassungsbeschwerde, Vertretungszwang und fiktiven bzw. halluzinierten Urteilen |
+| **§§ 355, 312g BGB (i.V.m. § 13 BGB)** | zwei Wochen | Widerrufsfrist für Verbraucher bei Anforderung von Entscheidungsabdrucken |
 
 ## [20] Sektor 20
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -160,7 +159,7 @@
 ## [21] Sektor 21
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **BUrlG** | Urlaub muss am Stück gewährt werden. Eine betriebliche Regelung, die nicht mehr als 2 Wochen zusammenhängenden Urlaub bewilligt, verstößt gegen das Bundesurlaubsgesetz. | Beschäftigte haben Anspruch auf zusammenhängenden Urlaub |
+| **§ 7 Abs. 2 BUrlG** | Urlaub ist grundsätzlich zusammenhängend zu gewähren, es sei denn, dringende betriebliche oder persönliche Gründe erfordern eine Teilung; ein Urlaubsteil muss mindestens 12 aufeinanderfolgende Werktage (2 Wochen bei 6-Tage-Woche) umfassen. | Beschäftigte haben Anspruch auf zusammenhängenden Urlaub |
 | **BEEG** | Das Gesetz über Elternzeit gewährt denjenigen Arbeitnehmern, die von ihrem Arbeitgeber Elternzeit verlangen, einen besonderen Kündigungsschutz. | Besonderer Kündigungsschutz in Elternzeit |
 | **Bundesarbeitsgericht** | Ein Unternehmen muss Massenentlassungen bei der Bundesagentur anzeigen, bevor es den Mitarbeiter*innen kündigt. Ansonsten sind die Kündigungen unwirksam, urteilt das Bundesarbeitsgericht. | Massenentlassung – Rechtsfolge von Fehlern im Anzeigeverfahren |
 
@@ -209,11 +208,11 @@
 ## [31] Sektor 31
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **13. Änderungsgesetz zum SGB II** | Ablösung des Bürgergeldes durch das Grundsicherungsgeld zum 1. Juli 2026 mit strengeren Mitwirkungspflichten sowie neuen Regelungen zum Vermögen und zu den Wohnkosten | Reform der Grundsicherung für Arbeitsuchende zum 1. Juli 2026 |
-| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Bedarfe für Unterkunft und Heizung im SGB II |
-| **SGB II Regelsatz** | 563 Euro | Monatlicher Bürgergeld-Regelsatz 2026 für alleinstehende Erwachsene |
-| **SGB II Vermögensanrechnung** | Abschaffung der früheren Karenzzeit mit Freibetrag von bis zu 40.000 Euro; Vermögensprüfung direkt von Anfang an | Neuregelung der Vermögen-Karenzzeit beim Grundsicherungsgeld ab Juli 2026 |
-| **SGB II Schonvermögen** | Altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person | Höhe des unschädlichen Schonvermögens ab dem 1. Juli 2026 |
+| **13. Änderungsgesetz zum SGB II** | 01.07.2026 | Stichtag für die Ablösung des Bürgergeldes durch das Grundsicherungsgeld nach SGB II mit strengeren Mitwirkungspflichten und neuen Regelungen zu Vermögen und Wohnkosten. |
+| **SGB II (Regelbedarf)** | 563 Euro | Monatlicher Regelbedarf (RBS 1) für alleinstehende Erwachsene im Jahr 2026. |
+| **SGB II (Regelbedarf)** | 506 Euro | Monatlicher Regelbedarf pro Person für Eheleute bzw. Lebenspartner. |
+| **§ 22 SGB II** | Wohnkosten (KdU) : Übernahme von Miete, Nebenkosten und Heizkosten | Leistungsumfang der Kosten der Unterkunft und Heizung zur Existenzminimumssicherung. |
+| **SGB II (Schonvermögen / Karenzzeit)** | Wegfall der Karenzzeit von 40.000 Euro im ersten Jahr; stattdessen Schonvermögen als altersabhängiger Freibetrag zwischen 5.000 und 20.000 Euro pro Person mit Prüfung von Beginn an. | Abschaffung der Karenzzeitregelung für Vermögen im Rahmen der Grundsicherungsgeld-Reform zum 01.07.2026. |
 
 # === Ebene 2 – Länder (Föderale Transformationsschicht: Landesrecht, Ausführungsgesetze, Landesregeln) ===
 
@@ -223,13 +222,6 @@
 | **II L 10 U 924/24** | Landessozialgericht Baden-Württemberg Urteil vom 23.07.2026 im Sachgebiet Unfallversicherung | Gerichtsentscheidung des Landessozialgerichts Baden-Württemberg im Bereich der Unfallversicherung |
 | **II L 11 KR 2622/25** | Landessozialgericht Baden-Württemberg Urteil vom 21.04.2026 im Sachgebiet Krankenversicherung | Gerichtsentscheidung des Landessozialgerichts Baden-Württemberg im Bereich der Krankenversicherung |
 
-## [18] Sektor 18
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Hinweis / Nutzungsbedingungen** | Es erfolgt keine Rechtsberatung. | Ausschluss einer individuellen Rechtsberatung durch das Land Baden-Württemberg und juris GmbH auf Landesrecht BW. |
-| **Supportzeiten juris** | montags bis freitags von 08:00 Uhr – 17:00 Uhr | Zeitliche Erreichbarkeit des juris Service-Teams für technischen und inhaltlichen Nutzersupport. |
-| **Bekanntmachungsverzeichnis Baden-Württemberg** | 2012 | Zeitlicher Beginn des Zugriffs auf die Jahresausgaben des baden-württembergischen Bekanntmachungsverzeichnisses. |
-
 ## [Z16] Sektor Z16
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
@@ -237,35 +229,15 @@
 | **SGB XII** | Sofern die sozialhilferechtlichen Voraussetzungen vorliegen, wird zusätzlich Blindenhilfe nach dem Sozialgesetzbuch, 12. Buch (SGB XII), gewährt. | Zusätzliche Gewährung von Blindenhilfe nach SGB XII bei sozialhilferechtlichem Bedarf |
 | **Eingliederungshilfe** | Behinderte Kinder erhalten Eingliederungshilfe im Rahmen der Frühförderung sowie in Sonderschulkindergärten und Sonderschulen. | Förderung und Eingliederungshilfe für behinderte Kinder im Stadtkreis Pforzheim |
 
-## [Z31] Sektor Z31
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Wirtschaftsministerium Baden-Württemberg** | Freigabevermerk 15.04.2025 | Aktualisierungsdatum der Informationen zur Lebenslage Berufsausbildung in Baden-Württemberg. |
-
-## [Z33] Sektor Z33
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **https://www.service-bw.de/zufi/lebenslagen/5001119** | Hier finden Sie einen Überblick über die vielfältige Studienlandschaft in Baden-Württemberg: Wir bieten Ihnen Informationen zu Voraussetzungen, Auswahlverfahren und Formen der Studienplatzvergabe, aber auch zu den Kosten, Förderungen und sozialen Aspekten. | Übersicht über die Studienlandschaft in Baden-Württemberg mit Informationen zu Voraussetzungen, Auswahlverfahren, Kosten, Förderungen und sozialen Aspekten. |
-
 ## [Z34] Sektor Z34
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Service-BW Lebenslage 5000199** | Der Begriff Weiterbildung umfasst: allgemeine Weiterbildung, berufliche Fortbildung, kirchliche und ländliche Erwachsenenbildung, politische Bildung, wissenschaftliche Weiterbildung, Eltern- und Familienbildung. | Definition des Begriffes Weiterbildung im Rahmen der Lebenslage auf Service-BW. |
 
-## [Z37] Sektor Z37
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Ministerium für Ernährung, Ländlichen Raum und Verbraucherschutz Baden-Württemberg** | Freigabevermerk 23.12.2025 Ministerium für Ernährung, Ländlichen Raum und Verbraucherschutz Baden-Württemberg | Freigabedatum der Informationen zur Tierhaltung, Tierschutz, Fischerei und Jagd in Baden-Württemberg. |
-
 ## [Z42] Sektor Z42
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Bürgerschaftliches Engagement Baden-Württemberg** | Bürgerschaftlich Engagierte können sich von der Organisation, bei der Sie tätig sind, den Engagementnachweis Baden-Württemberg ausstellen lassen. | Dokumentation von Fähigkeiten, Kenntnissen, Dauer und Intensität des Ehrenamtes |
-
-## [Z46] Sektor Z46
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage Heirat** | Vor, während und nach der Heirat sind viele Formalitäten zu erledigen. | Formalitäten im Zusammenhang mit Eheschließung in Baden-Württemberg |
 
 ## [Z54] Sektor Z54
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -276,26 +248,6 @@
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Baden-Württemberg Stiftungsrecht** | Stiftungen haben in Baden-Württemberg eine lange Tradition und decken durch ein weites Betätigungsfeld große Teile der gesellschaftlichen Lebensbereiche ab. | Allgemeine Informationen zu Stiftungen in Baden-Württemberg und deren Betätigungsfeldern. |
-
-## [Z60] Sektor Z60
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Landesportal Baden-Württemberg - Lebenslage Verbraucherschutz und Ernährung** | Ministerium für Ernährung, Ländlichen Raum und Verbraucherschutz Baden-Württemberg | Freigabevermerk und zuständiges Ministerium für die Lebenslage Verbraucherschutz und Ernährung |
-
-## [Z67] Sektor Z67
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Verkehrsministerium Baden-Württemberg** | Freigabevermerk 13.04.2026 Verkehrsministerium Baden-Württemberg | Freigabevermerk und zuständiges Ministerium für die Lebenslage Verkehr und Verkehrswege in Baden-Württemberg |
-
-## [Z69] Sektor Z69
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5000229** | In dieser Lebenslage finden Sie vielfältige Informationen unter anderem über den Schutz von Luft, Wasser und Böden sowie über den Schutz vor der schädlichen Wirkung ionisierender Strahlung, Wissenswertes zu Natur- und Artenschutz sowie zu den Möglichkeiten, wie Sie zum Umweltschutz beitragen können. | Informationen zum Bereich Umwelt auf Service-BW |
-
-## [Z82] Sektor Z82
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5001339** | Grundlegende Informationen zur Heim- und Nutztierhaltung sowie zu den Bereichen Tiergesundheit und Tierschutz, Fischerei und Jagd in Baden-Württemberg. | Tierhaltung, Tierschutz, Fischerei und Jagd |
 
 # === Ebene 3 – Kommunen & Landkreise (Reale Vollzugspraxis: KdU, Satzungen, Gebühren, WBS, Katastrophenschutz) ===
 
@@ -318,19 +270,15 @@
 ## [12A] Sektor 12A
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 22 SGB II** | Beantragen Sie erstmalig Bürgergeld gilt für das erste Jahr im Leistungsbezug eine Karrenzzeit von einem Jahr. Über diesen Zeitraum kommt es zu keiner Prüfung der Angemessenheit beim Wohnraum. | Karenzzeitregelung für Kosten der Unterkunft bei erstmaligem Bezug von Bürgergeld im Stadtkreis Pforzheim |
+| **§ 22 SGB II** | Beantragen Sie erstmalig Grundsicherungsgeld (SGB II, ehem. Bürgergeld) gilt für das erste Jahr im Leistungsbezug eine Karenzzeit von einem Jahr. Über diesen Zeitraum kommt es zu keiner Prüfung der Angemessenheit beim Wohnraum. [Korrektur-Hinweis: Seit 01.07.2026 Deckelung auf max. 1,5-fache angemessene KdU gem. § 22 Abs. 1 Satz 6 SGB II] | Karenzzeitregelung für Kosten der Unterkunft bei erstmaligem Bezug von Grundsicherungsgeld (SGB II) im Stadtkreis Pforzheim |
 | **§ 22 Abs. 1 SGB II** | Heizungs- und Warmwasserkosten werden gesondert berücksichtigt. Vor Anmietung einer neuen Wohnung ist immer die Angemessenheit durch das Jobcenter bestätigen zu lassen. | Gesonderte Berücksichtigung der Heiz- und Warmwasserkosten sowie Erfordernis der vorherigen Angemessenheitsprüfung |
 | **§ 22 Abs. 4 SGB II** | Während des Leistungsbezugs sind Sie verpflichtet, jeden geplanten Wohnungswechsel unverzüglich vor Abschluss eines Mietvertrages mitzuteilen , da das Jobcenter dem Umzug vorab zustimmen muss . | Mitteilungs- und Zustimmungspflicht vor Unterzeichnung eines Mietvertrags bei geplantem Wohnungswechsel |
 
 ## [12B] Sektor 12B
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **SGB II** | Das Grundsicherungsgeld besteht aus folgenden Komponenten: Regelbedarf Mehrbedarfe Leistungen für Unterkunft und Heizung Die Leistungshöhe richtet sich nach der individuellen Bedürftigkeit der Antragstellerin/des Antragsstellers. | Komponenten und Bemessungsgrundlage der Leistungen zur Sicherung des Lebensunterhalts (Grundsicherungsgeld) durch das Jobcenter Enzkreis |
-| **SGB II / SGB XII** | Das Bildungspaket unterstützt Kinder und Jugendliche, die bei der Bewilligung von Leistungen nach dem SGB II bzw. SGB XII, Wohngeld oder Kinderzuschlag als Haushaltsmitglieder berücksichtigt werden, und eröffnet ihnen so bessere Lebens- und Entwicklungschancen. | Voraussetzungen für die Gewährung von Leistungen aus dem Bildungs- und Teilhabepaket |
-| **SGB II** | Im Rahmen der Hilfegewährung nach SGB II überprüfen wir die Unterhaltsansprüche der Leistungsempfänger/-innen gegenüber Dritten und setzen diese gegebenenfalls durch. | Prüfung und Durchsetzung von gesetzlichen Unterhaltsansprüchen im Rahmen von SGB II |
-| **§ 6a SGB II** | 01.01.2012 | Beginn der Aufgabenwahrnehmung durch das Jobcenter Enzkreis in Eigenregie (Optionskommune) |
-| **ESF Plus Förderperiode 2021 - 2027** | 165.000 Euro | Jährliches Fördervolumen für regionale ESF-Projekte im Enzkreis für die Förderjahre 2026 und 2027 |
-| **Aufruf vom 03.04.2025 des regionalen ESF-Arbeitskreises Enzkreis** | 31.05.2025 | Ausschluss- bzw. Antragsfrist zur Einreichung von regionalen Projektanträgen bei der L-Bank |
+| **SGB II / Jobcenter Enzkreis** | Das Grundsicherungsgeld besteht aus folgenden Komponenten: Regelbedarf Mehrbedarfe Leistungen für Unterkunft und Heizung | Zusammensetzung der Leistungen zur Sicherung des Lebensunterhalts (Grundsicherungsgeld) im Jobcenter Enzkreis |
+| **ESF Plus Förderperiode 2021 - 2027** | 165.000 Euro | Jährliche Fördermittel des Enzkreises für regionale ESF Plus-Projekte für die Förderjahre 2026 und 2027 |
 
 ## [17] Sektor 17
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -351,10 +299,10 @@
 ## [Z9] Sektor Z9
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 28 Abs. 3 SGB II / Bildungs- und Teilhabepaket** | 195,00 Euro Schulbedarf (130,00 Euro am 1. August und 65,00 Euro am 1. Februar) | Persönlicher Schulbedarf für bedürftige Schülerinnen und Schüler |
-| **§ 28 Abs. 7 SGB II / Bildungs- und Teilhabepaket** | 15 EUR monatlich, maximal bis zu 180 EUR im Jahr | Leistungen für die Teilhabe am sozialen und kulturellen Leben in der Gemeinschaft |
-| **§ 28 SGB II / Bildungs- und Teilhabepaket** | Vollendung des 25. Lebensjahres | Altersgrenze für allgemeine Bildungsleistungen bei Schul- oder Kitabesuch |
-| **§ 28 Abs. 7 SGB II / Bildungs- und Teilhabepaket** | unter 18 Jahre | Altersgrenze für Leistungen zur Teilhabe am sozialen und kulturellen Leben |
+| **Bildungs- und Teilhabepaket - Schulbedarf** | 195,00 Euro pro Jahr (130,00 Euro am 1. August und 65,00 Euro am 1. Februar) | Bewilligung für den persönlichen Schulbedarf wie Stifte, Hefte oder Schulranzen. |
+| **Bildungs- und Teilhabepaket - Teilhabe am sozialen und kulturellen Leben** | 15 EUR monatlich (maximal bis zu 180 EUR im Jahr) | Leistungen für Vereinsbeiträge, Musikunterricht oder Freizeiten. |
+| **Bildungs- und Teilhabepaket - Altersgrenze Teilhabeleistungen** | Unter 18 Jahre (noch nicht volljährig) | Altersgrenze für den Empfang von Leistungen zur Teilhabe am sozialen und kulturellen Leben. |
+| **Bildungs- und Teilhabepaket - Altersgrenze übrige Bildungsleistungen** | Bis zur Vollendung des 25. Lebensjahres | Altersgrenze für sonstige Bildungsleistungen bei Besuch einer Kita oder Schule. |
 
 ## [Z10] Sektor Z10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -362,27 +310,25 @@
 | **Wohngeldgesetz (WoGG) - Zweck und Zielgruppe** | Wohn-Geld ist Geld vom Staat. Es hilft Familien und einzelnen Leuten mit wenig Geld. | Definition und Zweck von Wohngeld für Personen mit geringem Einkommen |
 | **Wohngeldbehörde Enzkreis - Kontaktdaten und Antragstellung** | Landratsamt Enzkreis Sozial- und Versorgungsamt Wohngeldbehörde Zähringerallee 3 75110 Pforzheim Telefon: 07 23 13 08 68 30 E-Mail: wohngeld@enzkreis.de | Adresse und Kontaktdaten der zuständigen Wohngeldbehörde des Landratsamtes Enzkreis |
 
+## [Z11] Sektor Z11
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Abfallberatung Enzkreis Kontakt** | Telefon 07231 354838 oder abfallberatung@abfallwirtschaft-enzkreis.de | Kontaktdaten der Abfallberatung im Enzkreis für Rückfragen und Fehlermeldungen |
+
 ## [Z19] Sektor Z19
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **SGB II / SGB XII / Goldstadt-Pass** | Bei Bezug von Arbeitslosengeld II (SGB II) und Sozialhilfe (SGB XII) erhalten Sie den Goldstadt-Pass automatisch mit Ihrem Leistungsbescheid. | Automatische Ausstellung des Goldstadt-Passes bei Bezug von SGB II oder SGB XII Leistungen in Pforzheim. |
-| **Goldstadt-Pass - Stadtbibliothek** | 50% | Ermäßigung der Jahresgebühr der Stadtbibliothek Pforzheim mit dem Goldstadt-Pass. |
-| **Goldstadt-Pass - Jugendmusikschule** | 20% | Ermäßigung der Unterrichtsgebühren der Jugendmusikschule Pforzheim. |
-| **Goldstadt-Pass - Volkshochschule Pforzheim – Enzkreis** | 30% | Ermäßigung der Kursgebühr der Volkshochschule Pforzheim – Enzkreis. |
-| **Goldstadt-Pass - Gültigkeit** | 1 jahr für die letztgenannten Unterstützungsarten. | Gültigkeitsdauer des Goldstadt-Passes für Empfänger von Wohngeld, Kinderzuschlag, AsylbLG oder Leistungen nach SGB VIII. |
-| **Stadt Pforzheim Freigabevermerk** | 15.12.2020 | Stand des Informationstextes zum Goldstadt-Pass der Stadt Pforzheim. |
+| **Goldstadt-Pass Richtlinie Pforzheim - SGB II / SGB XII** | Automatische Ausstellung des Goldstadt-Passes mit dem Leistungsbescheid bei Bezug von Grundsicherungsgeld (ehem. Bürgergeld/ALG II) (SGB II) und Sozialhilfe (SGB XII) | Verfahrensablauf zur Erlangung des Goldstadt-Passes für Empfänger von Grundsicherung/SGB II und SGB XII |
+| **Goldstadt-Pass Richtlinie Pforzheim - Gültigkeit** | Gültigkeit solange der Leistungsbezug von SGB II/SGB XII andauert bzw. 1 Jahr für sonstige Unterstützungsarten (Wohngeld, Kinderzuschlag, SGB VIII, AsylbLG) | Gültigkeitsdauer des kommunalen Goldstadt-Passes |
+| **Gebührensatzung Stadtbibliothek Pforzheim / Goldstadt-Pass** | Ermäßigung der Jahresgebühr um 50% | Vergünstigung für Inhaber des Goldstadt-Passes bei der Stadtbibliothek |
+| **Entgeltordnung Volkshochschule Pforzheim – Enzkreis / Goldstadt-Pass** | Ermäßigung der Kursgebühr um 30% (ausgenommen spezielle Kurse) | Vergünstigung für Inhaber des Goldstadt-Passes bei der Volkshochschule |
+| **Tarifbestimmung ml Gebrauchtwarenkaufhaus / Goldstadt-Pass** | Ermäßigung auf den Einkauf um 10 % | Rabatt für Goldstadt-Pass-Inhaber beim Einkauf im Gebrauchtwarenkaufhaus |
 
 ## [Z21] Sektor Z21
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Mietspiegel Stadt Pforzheim** | 01.04.2025 | Gültigkeitsdatum des aktuellen Mietspiegels der Stadt Pforzheim mit Datenstand Oktober 2024 |
 | **Mietspiegel Stadt Pforzheim - Kosten** | kostenfrei | Kosten für den Bezug und Herunterladen des Mietspiegels der Stadt Pforzheim |
-| **§ 27 a Umsatzsteuergesetz** | DE 144189883 | Umsatzsteuer-Identifikationsnummer der Stadt Pforzheim |
-
-## [Z23] Sektor Z23
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Datenschutzgrundverordnung (DSGVO)** | Eine automatische Löschung erfolgt nach 180 Tagen, insofern entsprechende Daten nicht weiter benötigt werden. | Automatische Löschung von erhobenen Daten bei der elektronischen Datenverarbeitung im Stadtkreis Pforzheim |
 
 ## [Z24] Sektor Z24
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -394,107 +340,59 @@
 ## [Z25] Sektor Z25
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Abfallwirtschaftssatzung Pforzheim § 12 Abs. 7** | 7,5 Liter | Vorgeschriebenes Restmüllvolumen pro Person und Woche |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 30,00 € | Behälterschlossgebühr pro Behälter |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 3,54 € | Gebühr für Restmüllsack oder Restmüllbehälter 35 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 4,79 € | Gebühr für Restmüllbehälter 60 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 7,67 € | Gebühr für Restmüllbehälter 120 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 13,95 € | Gebühr für Restmüllbehälter 240 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 1,50 € | Gebühr für Biobehälter 60 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 2,42 € | Gebühr für Biobehälter 120 l |
-| **Abfallwirtschaft Pforzheim Müllgebühren** | 4,29 € | Gebühr für Biobehälter 240 l |
+| **§ 12 Abs. 7 Abfallwirtschaftssatzung Stadt Pforzheim** | Gemäß § 12 Abs. 7 der Abfallwirtschaftssatzung ist ein Restmüllvolumen von 7,5 Liter pro Person und Woche vorzuhalten. | Kommunale Satzungsvorgabe zum verbindlich vorzuhaltenden Mindestbehältervolumen für Restmüll je Einwohner und Woche in Pforzheim. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Jahresgebühr)** | 75,00 € | Reguläre Jahresgebühr für Abfallanschlussnehmer im Stadtkreis Pforzheim. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Behälterschlossgebühr)** | 30,00 € | Einmalige oder gesonderte Gebühr für die Anbringung bzw. Bereitstellung eines Behälterschlosses pro Müllbehälter. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 60 l)** | 4,79 € | Gebühr je Leerung für einen Restmüllbehälter mit 60 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 120 l)** | 7,67 € | Gebühr je Leerung für einen Restmüllbehälter mit 120 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Restmüll 240 l)** | 13,95 € | Gebühr je Leerung für einen Restmüllbehälter mit 240 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 60 l)** | 1,50 € | Gebühr je Leerung für einen Bioabfallbehälter mit 60 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 120 l)** | 2,42 € | Gebühr je Leerung für einen Bioabfallbehälter mit 120 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Leerungsgebühr Bioabfall 240 l)** | 4,29 € | Gebühr je Leerung für einen Bioabfallbehälter mit 240 Liter Volumen. |
+| **Abfallwirtschaftssatzung Stadt Pforzheim (Müllgroßbehälter 1.100 l zweiwöchentlich)** | 1201,98 € | Gebühr für einen 1.100 Liter Restmüllgroßbehälter bei zweiwöchentlicher Leerung. |
 
 ## [Z26] Sektor Z26
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 24, § 90, § 82, § 85 SGB VIII** | Rechtsgrundlage für die Erhebung von Kostenbeiträgen sowie den Anspruch auf Förderung in Tageseinrichtungen und den Begriff des Einkommens sowie die Einkommensgrenze. | Rechtsgrundlagen für die Gebührenermäßigung oder -befreiung für Kindertageseinrichtungen in Pforzheim |
-| **Verwaltungsrecht** | Gegen den Ablehnungsbescheid können Sie bei der Stelle, die den Bescheid erlassen hat, innerhalb eines Monats Widerspruch einlegen. | Frist für den Rechtsbehelf (Widerspruch) gegen einen Ablehnungsbescheid |
+| **§ 90 SGB VIII** | Ermäßigung beziehungsweise Befreiung der Gebühren bei unzumutbarer finanzieller Belastung | Beantragung einer Gebührenermäßigung oder Gebührenbefreiung für den Besuch einer Kindertageseinrichtung beim zuständigen Jugendamt. |
+| **Rechtsbehelf § 70 VwGO** | innerhalb eines Monats | Frist für die Einlegung eines Widerspruchs gegen den Ablehnungsbescheid zur Kita-Gebührenermäßigung. |
 
 ## [Z28] Sektor Z28
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Unterhaltsvorschussgesetz (UVG) / SGB II** | EUR 600,00 brutto | Voraussetzung für den Anspruch auf Unterhaltsvorschuss für Kinder ab 12 Jahren bei Bezug von SGB II-Leistungen durch den alleinerziehenden Elternteil |
-| **Freigabevermerk** | 15.01.2026 | Datum des Freigabevermerks der Leistungsinformationen |
+| **SGB II / Unterhaltsvorschussgesetz** | EUR 600,00 | Mindestbruttoeinkommen des alleinerziehenden Elternteils bei SGB II-Bezug für den Anspruch auf Unterhaltsvorschuss bei Kindern ab zwölf Jahren |
+| **Unterhaltsvorschussgesetz (UVG) § 2** | § 2 Umfang der Unterhaltsleistung | Rechtsgrundlage für den Umfang der Unterhaltsleistung |
+| **Unterhaltsvorschussgesetz (UVG) § 6** | § 6 Auskunfts- und Anzeigepflicht | Rechtsgrundlage für die Auskunfts- und Anzeigepflicht |
 
 ## [ENZ_ST_01] Sektor ENZ_ST_01
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Allgemeinverfügung vom Landratsamt Enzkreis** | Ab der Gefahrenstufe 4 (hoch) des Waldbrand-Gefahrenindex des Deutschen Wetterdienstes ist die Nutzung der Grill- und Feuerstellen in den Wäldern des Enzkreises per Allgemeinverfügung verboten. | Sperrung der Grillstellen in den Wäldern des Enzkreises wegen akuter Waldbrandgefahr. |
 
-## [ENZ_ST_03] Sektor ENZ_ST_03
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Stadt Maulbronn / Art. 6 Abs. 1 S. 1 lit. f DSGVO** | Dies umfasst auch, dass alangu einzelne Daten zum Aufruf der Video-Inhalte (aufgerufener Inhalt, Datum und Uhrzeit sowie Ihren Browser-Typ und Betriebssystem) für höchstens 60 Tage speichert, um die ordnungsgemäße Bereitstellung der Video-Inhalte zu verifizieren | Speicherdauer von Videoplayer-Daten der alangu GmbH |
-
-## [ENZ_ST_04] Sektor ENZ_ST_04
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Landkreis Enzkreis Wasserentnahmeverbot** | Die Beschränkung von Wasserentnahmen für die Bäche, Flüsse und Seen im gesamten Enzkreis gilt läuft zum 15. Oktober aus. | Ende des Wasserentnahmeverbots im Enzkreis am 15. Oktober |
-
-## [ENZ_GM_02] Sektor ENZ_GM_02
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Stellenanzeige Wasserversorgung und Bauhof** | 18.10.2026 | Bewerbungsfrist für die Stellenausschreibung im Bereich Wasserversorgung und Bauhof |
-
 ## [ENZ_GM_04] Sektor ENZ_GM_04
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Gemeinde Friolzheim - Qualifizierter Mietspiegel 2026** | Qualifizierter Mietspiegel 2026 - Befragung startet Mitte März | Hinweis auf den Beginn der Befragung zum qualifizierten Mietspiegel 2026 im Enzkreis bzw. Friolzheim. |
 
-## [ENZ_GM_05] Sektor ENZ_GM_05
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **K 4510** | Vollsperrung der K 4510 zwischen Illingen und Schützingen vom 26. Oktober 2026 bis 29. Oktober 2026 | Verkehrsbehinderung aufgrund von Baumfällarbeiten |
-
 ## [ENZ_GM_07] Sektor ENZ_GM_07
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Gemeinde Kämpfelbach Brennholzbestellung 2026/2027** | Ab sofort kann bis zum 1. November 2026 wieder Brennholz für das Frühjahr 2027 bestellt werden. | Frist für die Brennholzbestellung im Enzkreis für die Gemeinde Kämpfelbach |
-
-## [ENZ_GM_10] Sektor ENZ_GM_10
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **§ 7 KiTaG** | Erzieher (m/w/d) bzw. pädagogische Fachkraft (m/w/d) nach § 7 KiTaG in Voll- oder Teilzeit ab sofort für die kommunalen Kindertageseinrichtungen Heynlinkita und Kita Regenbogen gesucht | Stellenausschreibung der Gemeinde Königsbach-Stein für pädagogisches Fachpersonal in kommunalen Kindertageseinrichtungen |
-| **Bekanntmachung Schließung Bürgerbüro Stein** | Bürgerbüro in Stein am 12.11.2026 geschlossen | Vorübergehende Schließung des Bürgerbüros Stein mit Ausweichmöglichkeit auf das Bürgerbüro Königsbach |
+| **Dienstbetrieb / Schließzeiten Rathäuser Kämpfelbach** | 24.12. bis einschließlich 31.12.2026 | Schließung beider Rathäuser einschließlich aller Fachämter und Bürgerbüros über Weihnachten und den Jahreswechsel. |
 
 ## [ENZ_GM_11] Sektor ENZ_GM_11
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Offener Mittagstisch Mönsheim** | 10,00 Euro | Kostenbeitrag für die Teilnahme am zweiwöchentlichen offenen Mittagstisch des Sozialen Netzwerks Mönsheim in der Alten Kelter einschließlich Nachtisch und Getränk. |
-| **§ 7 KiTaG** | pädagogische Fachkräfte nach § 7 KiTaG | Gesetzliche Qualifikationsanforderung für pädagogisches Personal bei der Stellenausschreibung der Kindertagesstätte Wichtelhaus der Gemeinde Mönsheim. |
-
-## [ENZ_GM_12] Sektor ENZ_GM_12
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Gemeinde Neuhausen (Enzkreis)** | Wasser auf den Friedhöfen wird ab 2. November abgestellt | Ankündigung der Gemeindeverwaltung zur Abschaltung des Friedhofswassers zum Wintersaisonbeginn. |
+| **Soziales Netzwerk Mönsheim - Offener Mittagstisch** | 10,00 Euro | Kosten für ein Essen im Rahmen des alle zwei Wochen stattfindenden offenen Mittagstischs in der Alten Kelter inkl. Nachtisch und Getränk. |
 
 ## [ENZ_GM_13] Sektor ENZ_GM_13
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Gemeinde Neulingen Stellenangebot Kämmerer** | Vergütung im Beschäftigungsverhältnis in EG 12 bzw. Besoldung A10 – A13 (je nach Qualifikation) | Stellenausschreibung für die Position Kämmerer (m/w/d) in Neulingen ab 01.07.2027 |
-
-## [ENZ_GM_14] Sektor ENZ_GM_14
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Art. 6 Abs. 1 s. 1 lit. a DSGVO** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten durch Google Analytics ist die Einwilligung nach Art. 6 Abs. 1 s. 1 lit. a DSGVO. | Datenschutzrechtliche Rechtsgrundlage für die Nutzung des Webanalysedienstes Google Analytics auf der Website der Gemeinde Niefern-Öschelbronn. |
-| **Veranstaltungskalender Gemeinde Niefern-Öschelbronn** | 13.11.2026 | Termin für die Gedenkfeier zum Volkstrauertag auf dem Neuen Friedhof. |
+| **Feuerwehr-Entschädigungssatzung - FwES** | Satzung über die Entschädigung der ehrenamtlich tätigen Angehörigen der Freiwilligen Feuerwehr der Gemeinde Neulingen | Bekanntmachung der Satzung über die Entschädigung der ehrenamtlich tätigen Feuerwehrangehörigen in Neulingen. |
 
 ## [ENZ_GM_15] Sektor ENZ_GM_15
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Rathaus Dürrn Kontaktdaten** | Rathaus Dürrn Hauptstraße 53 75248 Ölbronn-Dürrn Tel.: 07237 422-0 Fax: 07237 422-33 | Offizielle Kontaktdaten der Gemeinde Ölbronn-Dürrn (Enzkreis) |
-
-## [ENZ_GM_16] Sektor ENZ_GM_16
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **§ 7 KiTaG** | Teil- oder Vollzeit (39 Std. Woche) | Stellenausschreibung der Gemeinde Ötisheim für Erzieher oder pädagogische Fachkräfte im Bereich der Kinderbetreuung. |
-| **Art. 6 Abs. 1 f) DSGVO** | Löschung bzw. Anonymisierung nach spätestens 7 Tagen | Frist zur Löschung und Speicherdauer von IP-Adressen bei Nutzung des Netze BW GmbH NETZMonitors auf der Gemeindewebsite. |
-| **Art. 6 Abs. 1 S. 1 lit. f DSGVO** | Sicherstellung der Stabilität, Funktionalität und Sicherheit unserer Website | Rechtsgrundlage und berechtigtes Interesse für die Erhebung technisch notwendiger Server-Log-Daten bei der Webseitennutzung. |
-
-## [ENZ_GM_17] Sektor ENZ_GM_17
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Sanierung Turn- und Schwimmhalle Remchingen** | rund elf Millionen Euro | Investitionsvolumen für die Sanierung des Hallenbades mit Turnhalle in Remchingen |
 
 ## [ENZ_GM_18] Sektor ENZ_GM_18
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -506,37 +404,15 @@
 | :--- | :--- | :--- |
 | **Bundesmeldegesetz (BMG)** | Jährliche Bekanntmachung über Widerspruchsrechte nach dem Bundesmeldegesetz (BMG) | Information zu Widerspruchsrechten nach dem Bundesmeldegesetz in Straubenhardt im Enzkreis |
 
-## [ENZ_GM_20] Sektor ENZ_GM_20
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Art. 6 Abs. 1 s. 1 lit. e DSGVO i.V.m. §§ 2, 3 EGovG BW** | Die Cookies mit dem Präfix hwdatenschutz_cookie_ werden verwendet, um Ihre Auswahl aller auswählbaren Cookies zu speichern. Alle hwdatenschutz_cookie_ haben eine Bestandsdauer von einem Monat und laufen nach diesem Zeitraum ab. | Datenschutzrechtliche Grundlagen und Speicherdauer von essenziellen Cookies auf der Website der Gemeinde Tiefenbronn. |
-
 ## [ENZ_GM_21] Sektor ENZ_GM_21
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 f) DSGVO** | Im Falle der Speicherung einer IP-Adresse erfolgt eine Löschung bzw. Anonymisierung nach spätestens 7 Tagen. | Speicherung und Löschung von IP-Adressen bei der Einbindung des NETZMonitors der Netze BW GmbH |
-| **Art. 6 Abs. 1 s. 1 lit. a DSGVO** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten beim Dienst YouTube | Einwilligung zur Verarbeitung personenbezogener Daten für die Einbettung von YouTube-Videos |
-| **Art. 6 Abs. 1 s. 1 lit. e DSGVO** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten bei Online-Formularen der Gemeinde Wiernsheim | Verarbeitung von Nutzerdaten bei der Anwendung von Online-Formularen auf der Webseite |
+| **Art. 6 Abs. 1 f) DSGVO** | Rechtsgrundlage zur Erhebung und Verarbeitung von Daten zur Gewährleistung der Stabilität und Sicherheit der Webseite | Datenschutzrechtliche Rechtsgrundlage für die Bereitstellung von Energiedaten und Störungsinformationen der Netze BW GmbH |
 
 ## [ENZ_GM_22] Sektor ENZ_GM_22
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Städtebauliche Erneuerung Ortsmitte II** | 2028 | Frist für die Inanspruchnahme von Zuschüssen, steuerlichen Abschreibungen und kostenloser Beratung für Gebäudesanierungen im Sanierungsgebiet Ortsmitte II. |
-
-## [ENZ_GM_23] Sektor ENZ_GM_23
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Energieberatung keep Enzkreis** | Energieberatung der Klimaschutz- und Energieagentur Enzkreis Pforzheim (keep) am Mittwoch, 21. Oktober 2026 von 15:00 Uhr - 18:00 Uhr im Rathaus Wurmberg, Raum 3 | Beratungstermin für Bürgerenergieberatung im Rathaus Wurmberg |
-
-## [Z41] Sektor Z41
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5000525** | Auf den folgenden Seiten finden Sie die wichtigsten Aspekte zum Thema Wohnen für Mieterinnen und Mieter, Vermieterinnen und Vermieter sowie Eigenheimbesitzerinnen und -besitzer. | Allgemeine Informationen zur Lebenslage Wohnen in Baden-Württemberg |
-
-## [Z85] Sektor Z85
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5000525** | Informationen zum Wohnen fuer Mieter, Vermieter und Eigenheimbesitzer | Allgemeine Informationen der Landesverwaltung Baden-Wuerttemberg zum Thema Wohnen, Bauen, Miete und damit verbundene Dienstleistungen. |
 
 ## [CW_Z1] Sektor CW_Z1
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -565,63 +441,32 @@
 | :--- | :--- | :--- |
 | **Landratsamt Calw Online-Dienste** | Das Landratsamt Calw stellt Ihnen elektronische Verfahrensabwicklungen zur Verfügung, um Leistungserstellungsprozesse und Organisationsabläufe zu optimieren. | Bereitstellung von Online-Diensten durch das Landratsamt Calw für den Landkreis Calw. |
 
+## [CW_ST_04] Sektor CW_ST_04
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **3. Änderung der Satzung über die förmliche Festlegung des Sanierungsgebietes „Zentrum Unterstadt“ in Wildberg** | Zentrum Unterstadt - 3. Änderung der Satzung über die förmliche Festlegung des Sanierungsgebietes „Zentrum Unterstadt“ in Wildberg Öffentliche Bekanntmachung | Öffentliche Bekanntmachung vom 18.11.2026 zur 3. Änderung der Sanierungssatzung Zentrum Unterstadt. |
+| **Satzung über die Stellplatzverpflichtungen von Wohnungen (Stellplatzsatzung)** | Satzung über die Stellplatzverpflichtungen von Wohnungen (Stellplatzsatzung) | Öffentliche Bekanntmachung der Stellplatzsatzung bezüglich der Stellplatzverpflichtungen von Wohnungen am 18.11.2026. |
+
 ## [CW_ST_09] Sektor CW_ST_09
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Landratsamt Calw** | 31. Oktober | Verlängerung der Beschränkung der Wasserentnahme aus oberirdischen Gewässern im Kreis Calw |
-| **Stadtkasse Bad Herrenalb** | 01.01.2027 | Auflösung des Kontos bei der Postbank Karlsruhe durch die Stadtkasse Bad Herrenalb |
+| **Paragraf 43, Absatz 2 der Gemeindeordnung für Baden-Württemberg** | Bürgermeister Klaus Hoffmann legt Widerspruch gegen den Beschluss des Gemeinderats zur Benutzungsgebührensatzung für die Schulkindbetreuung ein. | Der Herrenalber Gemeinderat lehnte am 25. November die Beschlussempfehlung der Verwaltung für die Benutzungsgebührensatzung für die Inanspruchnahme der Schulkindbetreuung in Bad Herrenalb ab. |
 
 ## [CW_ST_10] Sektor CW_ST_10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 s. 1 lit. e DSGVO** | Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten im Rahmen der Online-Formulare ist Art. 6 Abs. 1 s. 1 lit. e DSGVO. | Datenschutzrechtliche Rechtsgrundlage für die Datenverarbeitung bei Nutzung von Online-Formularen auf der Webseite der Stadt Bad Teinach-Zavelstein. |
-| **Art. 6 Abs. 1 f) DSGVO** | Die Rechtsgrundlage für die Verarbeitung von Energiedaten und Störungsinformationen über Netze BW GmbH ist Art. 6 Abs. 1 f) DSGVO; die Löschung bzw. Anonymisierung einer IP-Adresse erfolgt spätestens nach 7 Tagen. | Rechtsgrundlage und Löschungsfrist für IP-Adressdaten beim NETZMonitor der Netze BW GmbH. |
-| **Verkehrsrechtliche Anordnung / Straßenbaumaßnahme Zavelstein - Station Teinach** | 14.11.2026 | Verlängerung der Vollsperrung der Straße zwischen Zavelstein und Station Teinach. |
-| **VOB/A** | Alle Öffentlichen Ausschreibungen der Stadt Bad Teinach-Zavelstein erfolgen gemäß VOB/A. | Vergaberechtliche Vorschrift für kommunale Bauausschreibungen. |
-| **Art. 6 Abs. 1 s. 1 lit. a DSGVO** | Rechtsgrundlage für die Verarbeitung von personenbezogenen Daten bei der Nutzung des Kartendienstes Google Maps ist Art. 6 Abs. 1 s. 1 lit. a DSGVO. | Rechtsgrundlage und Einwilligungserfordernis für externe Kartendienste auf der Website. |
+| **VOB/A** | Alle Öffentlichen Ausschreibungen gemäß VOB/A der Stadt Bad Teinach-Zavelstein finden Sie hier. | Durchführung von öffentlichen Ausschreibungen der Kommune nach den Vorgaben der Vergabe- und Vertragsordnung für Bauleistungen. |
 
 ## [CW_GM_01] Sektor CW_GM_01
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Deckreisverkauf Althengstett 2026** | 12,00 € | Verkaufspreis fuer ein Bund Tanne beim Deckreisverkauf der Gemeinde Althengstett am 20.11.2026. |
-| **Aktion 'Wünsche erfüllen, die sonst Träume bleiben' 2026** | 30 Euro | Maximalwert eines Weihnachtswunschzettels fuer unterstuetzungsbeduerftige Familien. |
-| **Abgabefrist Wunschzettel 2026** | 27.11.2026 | Fristende fuer Eltern zur Einreichung des Wunschzettels bei der Gemeinde Althengstett. |
-| **Dienstbetrieb Ortsverwaltung Ottenbronn** | 12.11.2026 | Voruebergehende Schliessung der Ortsverwaltung Ottenbronn aufgrund einer Fortbildung. |
-
-## [CW_GM_03] Sektor CW_GM_03
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Kurverwaltung Dobel Verkaufstarif** | 9,00 € | Verkaufspreis des PLAYMOBIL-Schwarzwaldpaars Marie und Hannes in bar bei der Kurverwaltung Dobel ab dem 9.11. |
-| **Allgemeinverfügung Landratsamt Calw zur Wasserentnahme** | 31. Oktober 2026 | Verlängerung der Beschränkung der Entnahme von Wasser aus Flüssen und Bächen im Landkreis Calw |
-| **Verkehrsrechtliche Anordnung Eyachtalstraße** | 12.10.2026 bis 31.10.2026 | Vollsperrung der Eyachtalstraße zwischen Fischzucht Zordel und Gasthaus Eyachmühle aufgrund von Baumfäll- und Gehölzarbeiten |
-| **Datenschutz-Speicherfrist Gemeinde Dobel** | ein Monat | Bestandsdauer und Gültigkeitsfrist der essentiellen Einwilligungs-Cookies auf dem Webportal der Gemeinde Dobel |
-
-## [CW_GM_05] Sektor CW_GM_05
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Bekanntmachung zur Durchführung der Wahl (Bürgermeisterwahl 2026)** | Freitag, 23. Oktober 2026 von 12.00 Uhr bis 15.00 Uhr | Ausschlussfrist für die reguläre Beantragung von Briefwahlunterlagen für die Bürgermeister-Stichwahl im Rathaus Gechingen, Bürgerbüro. |
-| **Bekanntmachung zur Durchführung der Wahl (Bürgermeisterwahl 2026)** | Samstag, den 24. Oktober 2026 von 11.00 Uhr bis 12.00 Uhr | Frist zur Neuausstellung eines Wahlscheines bei Nichtzugang oder Verlust nach Glaubhaftmachung. |
-| **Bekanntmachung zur Durchführung der Wahl (Bürgermeisterwahl 2026)** | Wahlsonntag, den 25. Oktober 2026 von 08.00 Uhr bis 15.00 Uhr | Frist zur Beantragung von Briefwahlunterlagen bei nachgewiesener plötzlicher Erkrankung oder unverschuldetem Versäumnis im Wahllokal Wahlbezirk I (Gemeindehalle Gechingen). |
-| **Öffentliche Bekanntmachung über das Recht auf Einsicht in das Wählerverzeichnis und die Erteilung von Wahlscheinen** | 11. Oktober 2026 und Stichwahl am 25. Oktober 2026 | Termine für die Durchführung der Wahl des Bürgermeisters / der Bürgermeisterin sowie einer eventuellen Stichwahl in Gechingen. |
-
-## [CW_GM_08] Sektor CW_GM_08
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Rechtsverordnung Wasserentnahmeverbot des Landratsamts Calw** | 31. Oktober 2026 | Verlängerung der Beschränkung der Wasserentnahme aus Flüssen und Bächen des Landkreises Calw (Einschränkung des Gemeingebrauchs). |
-| **Stellenausschreibung Integrationskraft m/w/d** | 25 % | Wöchentlicher Stellenumfang für die ausgeschriebene Stelle als Integrationskraft in den Kindergärten der Gemeinde Neuweiler. |
-| **Verkehrsrechtliche Anordnung zur Vollsperrung im Aichhalder Weg** | 09.09.2026 bis voraussichtlich 18.12.2026 | Vollsperrung des Aichhalder Wegs in Neuweiler auf rund 450 Metern wegen Erschließungsarbeiten für das Baugebiet Steigäcker. |
-| **Verkehrsrechtliche Anordnung zur Vollsperrung der Gemeindeverbindungsstraße Dachshof - Glasmühle** | 26.08.2026 bis voraussichtlich 18.10.2026 | Vollsperrung der Gemeindeverbindungsstraße zwischen Dachshof und Glasmühle aufgrund von Fahrbahnsanierungsarbeiten. |
+| **8. Änderung der Abwasserbeseitigungssatzung 2027** | 8. Änderung der Abwasserbeseitigungssatzung 2027 | Bekanntmachung der Satzungsänderung zur gemeindlichen Abwasserbeseitigung für 2027 |
+| **7. Änderung der Wasserversorgungssatzung 2027** | 7. Änderung der Wasserversorgungssatzung 2027 | Bekanntmachung der Satzungsänderung zur gemeindlichen Wasserversorgung für 2027 |
 
 ## [CW_GM_14] Sektor CW_GM_14
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Gemeinde Unterreichenbach Bekanntmachung vom 20.11.2025** | Der Zutritt zum Rathaus ist auch ohne vorherige Terminvereinbarung möglich. | Regelung zur Terminvereinbarung für den Rathausbesuch in Unterreichenbach |
-
-## [CW_GM_15] Sektor CW_GM_15
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Landesförderung Breitbandausbau (Zuwendungsbescheid vom 13.05.2024)** | 1.552.800 Euro | Zuwendungsbescheid für den weiteren Ausbau des Glasfasernetzes der Gemeinde Simmersfeld. |
-| **Marktrecht Simmersfeld** | 200-jähriges Bestehen des Marktrechts in Simmersfeld | Jubiläum des Marktrechts im Rahmen des Herbstmarktes am 3. Oktober. |
 
 ## [FDS_Z1] Sektor FDS_Z1
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -632,7 +477,7 @@
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **SGB II § 28, SGB XII §§ 34, 34a, BKGG § 6b, AsylbLG § 3** | 15 Euro pauschal monatlich für Aktivitäten in den Bereichen Sport und Kultur (z.B. Fußballverein), Unterricht in künstlerischen Fächern (z.B. Musikunterricht) und vergleichbare angelegte Aktivitäten der kulturellen Bildung und die Teilnahme an Freizeiten | Leistungen für Bildung und Teilhabe (Teilnahme an Sport-, Freizeit- und Kulturangeboten) |
-| **SGB II § 28** | Jobcenter Landkreis Freudenstadt für Empfänger von Grunsicherungsleistungen nach dem SGB II | Zuständigkeit des Jobcenters für Grundsicherungsleistungen / Grundsicherungsgeld |
+| **SGB II § 28** | Jobcenter Landkreis Freudenstadt für Empfänger von Grundsicherungsleistungen nach dem SGB II | Zuständigkeit des Jobcenters für Grundsicherungsleistungen / Grundsicherungsgeld |
 
 ## [FDS_Z10] Sektor FDS_Z10
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -659,45 +504,41 @@
 | :--- | :--- | :--- |
 | **Stadt Horb am Neckar Online-Bürgerservice** | Erledigen Sie viele Ihrer Behördengänge von zu Hause aus über unseren Online-Bürgerservice. | Verfügbarkeit des Online-Bürgerservice der Stadt Horb am Neckar |
 
+## [FDS_ST_04] Sektor FDS_ST_04
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **§ 3 Abs. 2 BauGB** | Öffentliche Bekanntmachung des Bebauungsplans „Am Eichwald“, Dornstetten Beteiligung der Öffentlichkeit gem. § 3 Absatz 2 BauGB | Beteiligung der Öffentlichkeit im Rahmen des Bebauungsplanverfahrens „Am Eichwald“ in Dornstetten. |
+| **6. Änderung des Flächennutzungsplans 2030** | Öffentliche Auslegung - "6. Änderung des Flächennutzungsplans 2030 des Gemeindeverwaltungsverbands Dornstetten - Frühzeitige Beteiligung" | Frühzeitige Beteiligung und öffentliche Auslegung zur 6. Änderung des Flächennutzungsplans 2030 des Gemeindeverwaltungsverbands Dornstetten. |
+
 ## [FDS_GM_01] Sektor FDS_GM_01
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Bürgerservice Portal Baiersbronn** | Grundsicherung im Alter und bei Erwerbsminderung beantragen | Bereitstellung des Online-Prozesses zur Beantragung von Grundsicherung im Alter und bei Erwerbsminderung im Bürgerservice der Gemeinde Baiersbronn. |
+
+## [FDS_GM_02] Sektor FDS_GM_02
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Polizeiverordnung / Regelungen der öffentlichen Ordnung** | Neue Regelungen zum Schutz der öffentlichen Sicherheit und Ordnung | Bekanntmachung der Gemeinde Loßburg über geänderte bzw. neue Vorschriften zur Wahrung der öffentlichen Sicherheit und Ordnung. |
+| **Bundeszentralregistergesetz (BZRG) / Digitaler Bürgerservice** | Führungszeugnisse jetzt auch digital erhältlich: Neue digitale Ausgabeform spart Zeit und erleichtert die Vorlage | Einführung der neuen digitalen Ausgabeform für Führungszeugnisse im Rahmen des Bürgerservice der Gemeindeverwaltung Loßburg. |
 
 ## [FDS_GM_03] Sektor FDS_GM_03
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Bundesmeldegesetz** | Zuerst sollten Sie sich unter Vorlage des Personalausweises bzw. Reisepasses innerhalb von zwei Wochen beim Einwohnermeldeamt der Gemeinde polizeilich anmelden. | Frist für die polizeiliche Anmeldung beim Einwohnermeldeamt nach dem Zuzug in die Gemeinde Pfalzgrafenweiler. |
 
-## [FDS_GM_05] Sektor FDS_GM_05
+## [CW_K5_WOHNBAU] Sektor CW_K5_WOHNBAU
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Art. 6 Abs. 1 s. 1 lit. e DSGVO i.V.m. §§ 2, 3 EGovG BW** | Rechtsgrundlage für die Verarbeitung personenbezogener Daten im Rahmen der Online-Formulare und Sicherheitsprüfungen der Website der Gemeinde Empfingen. | Datenschutzrechtliche Rechtsgrundlage für die Verarbeitung von Daten bei der Benutzung von Online-Formularen und automatisiertem Schutz vor Zugriffen. |
-| **Art. 6 Abs. 1 f) DSGVO** | Rechtsgrundlage für die Erhebung und Verarbeitung von Daten durch die Netze BW GmbH zur Gewährleistung der Stabilität und Sicherheit der Website. | Rechtsgrundlage für die Datenverarbeitung zur Einbindung des NETZMonitors der Netze BW GmbH. |
-| **Datenschutz-Löschfrist IP-Adresse Netze BW** | 7 Tage | Frist für die Löschung oder Anonymisierung von IP-Adressen bei Nutzung des Einbindungsdienstes der Netze BW GmbH. |
-| **Cookie-Ablauffrist Gemeinde Empfingen** | 1 Monat | Bestandsdauer der hwdatenschutz_cookie_ Datenerfassungs-Cookies. |
-
-## [FDS_GM_12] Sektor FDS_GM_12
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Gemeinde Wörnersberg News-Ticker** | 17.10.2026 | Datum der öffentlichen Infoveranstaltung zur Wärmeplanung durch die Fa. EGS |
+| **Mietangebot 75365 Stammheim** | Kaltmiete: 1135 EUR, Warmmiete: 1385 EUR | Mietpreis für eine 4-Zimmer-Wohnung in Calw-Stammheim mit 94,55 m² Wohnfläche ab 01.03.2027 |
+| **Mietangebot 72213 Altensteig** | Kaltmiete: 475 EUR, Warmmiete: 620 EUR | Mietpreis für eine 2-Zimmer-Wohnung in Altensteig mit 53,35 m² Wohnfläche ab 01.12.2026 |
+| **Mietangebot 72202 Nagold (mit WBS)** | Kaltmiete: 560 EUR, Warmmiete: 830 EUR | Mietpreis für eine 3-Zimmer-Wohnung in Nagold (WBS erforderlich) mit 83,17 m² Wohnfläche ab 01.11.2026 |
+| **Satzung Kreisbau Calw eG - Kündigung** | Frist von drei Monaten zum Jahresende | Kündigungsfrist für die Mitgliedschaft in der Kreisbaugenossenschaft Calw eG |
+| **Mietbedingungen Kreisbau Calw eG - Mietkaution** | Nein, bei der Kreisbau Calw gibt es keine Mietkaution. | Befreiung von Mietkaution bei Anmietung einer Genossenschaftswohnung |
 
 ## [FDS_GM_08] Sektor FDS_GM_08
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Bekanntmachung Flurbereinigung Seewald-Hochdorf** | Das Landratsamt Freudenstadt beabsichtigt, in der Gemeinde Seewald ein Flurbereinigungsverfahren durchzuführen. | Beabsichtigte Durchführung eines Flurbereinigungsverfahrens durch das Landratsamt Freudenstadt in Seewald. |
 | **Bekanntmachung Kinderkrippe Seewald** | In der Kinderkrippe der Kindertagesstätte stehen freie Plätze zur Verfügung. | Verfügbarkeit von Betreuungsplätzen in der Kinderkrippe der Kindertagesstätte Seewald. |
-
-## [CW_GM_10] Sektor CW_GM_10
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Grundsteuer 2026** | 15.11.2026 | Fälligkeit der 4. Rate der Grundsteuer für das Erhebungsjahr 2026 in der Gemeinde Rohrdorf. |
-
-## [FDS_GM_10] Sektor FDS_GM_10
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Bezugspreis Mitteilungsblatt (jährlich)** | 52,70 € im Jahr | Jährlicher Bezugspreis für das amtliche Mitteilungsblatt der Gemeinde Schopfloch. |
-| **Bezugspreis Mitteilungsblatt (halbjährlich)** | 26,35 € | Halbjährlicher Bezugspreis für das amtliche Mitteilungsblatt der Gemeinde Schopfloch. |
 
 # === Ebene 4 – Zivile Daseinsvorsorge (Infrastruktur, Notlagen, Kultur, Senioren & Freie Träger) ===
 
@@ -759,7 +600,7 @@
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **SGB II / Grundsicherung für Arbeitssuchende** | Neben der Grundsicherung können auch einmalige finanzielle Leistungen beantragt werden, wie z.B. Erstausstattung einer Wohnung, Erstausstattung von Kleidung, Erstausstattung bei Schwangerschaft und Geburt, Therapeutische Geräte und Ausrüstung. | Gewährung von einmaligen Bedarfen und Sonderleistungen neben der regulären Grundsicherung für Arbeitssuchende |
-| **Grundsicherung für Arbeitssuchende | Hartz 4** | Jobcenter Pforzheim ist Ansprechpartner für die Grundsicherung für Arbeitssuchende. | Zuständigkeit für Grundsicherungsleistungen für Arbeitssuchende im Stadtkreis Pforzheim |
+| **Grundsicherung für Arbeitsuchende (SGB II – Grundsicherungsgeld)** | Jobcenter Pforzheim ist Ansprechpartner für die Grundsicherung für Arbeitssuchende. | Zuständigkeit für Grundsicherungsleistungen für Arbeitssuchende im Stadtkreis Pforzheim |
 
 ## [Z12] Sektor Z12
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -784,7 +625,6 @@
 | :--- | :--- | :--- |
 | **Kinderzuschlag (KiZ)** | bis zu 297 € pro Kind und Monat | Höhe des Kinderzuschlags ab dem 1. Januar 2025 pro Kind und Monat |
 | **Kinderzuschlag (KiZ) - Mindesteinkommen** | mindestens 600 € brutto (bei Alleinerziehenden) oder mindestens 900 € brutto (bei Paarfamilien) | Mindesterwerbseinkommen im Durchschnitt der letzten 6 Monate zur Voraussetzung des Kinderzuschlags |
-| **Unterhaltsvorschussgesetz - Stand 01.01.2022** | 177 € monatlich für Kinder bis 6 Jahre, 236 € monatlich für Kinder von 7 bis 12 Jahre, 314 € monatlich für Kinder bis 18 Jahre | Höhe der monatlichen Unterhaltsvorschussleistungen nach Altersstufen |
 | **Elterngeld** | 67 Prozent des Nettoerwerbseinkommens, maximal 1.800 EUR monatlich, Mindestbetrag 300 EUR monatlich | Höhe und Grenzen der monatlichen Elterngeldzahlung |
 
 ## [Z17] Sektor Z17
@@ -812,7 +652,12 @@
 ## [Z27] Sektor Z27
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **§ 7a SGB XI** | Pflegeberatung nach § 7a SGB XI | Leistungsangebot des Pflegestützpunkts der Stadt Pforzheim |
+| **§ 7a SGB XI** | Anspruch auf Pflegeberatung sowie unabhängige und kostenlose Beratung für Betroffene jeden Alters und deren Angehörige | Der Pflegestützpunkt der Stadt Pforzheim führt gesetzliche Pflegeberatungen durch und informiert über Pflegeleistungen sowie Antragsstellungen. |
+
+## [PF_ENZ_K2_APO] Sektor PF_ENZ_K2_APO
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Landesapothekenkammer Baden-Württemberg** | Die Umkreissuche zeigt im Unterschied zur Schnellsuche die geplanten Notdienste für einen Zeitraum von bis zu einem Monat. | Beschreibung der Funktionen des Apothekennotdienstes der Landesapothekenkammer Baden-Württemberg |
 
 ## [Z50] Sektor Z50
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -852,355 +697,15 @@
 | **Nothilfe-SMS Telefonica (O2/Eplus)** | 329 0711 216-77112 | SMS-Notrufnummer für Telefonica bei Sprach- oder Hörbehinderung. |
 | **Ärztlicher Bereitschaftsdienst 116117** | Sie erreichen ihn unter der bundesweit einheitlichen Rufnummer 116117. Die Nummer funktioniert ohne Vorwahl. Sie gilt deutschlandweit und ist kostenlos, egal ob Sie von zu Hause oder mit dem Mobiltelefon anrufen. | Erreichbarkeit und Konditionen des ärztlichen Bereitschaftsdienstes. |
 
-## [CW_Z12] Sektor CW_Z12
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Landratsamt Calw Kontakt und Sprechzeiten** | Montag 8:00 – 13:00 Uhr und 14:00 – 16:00 Uhr Dienstag 8:00 – 12:00 Uhr Mittwoch 8:00 – 12:00 Uhr Donnerstag 8:00 – 12:00 Uhr und 13:30 – 18:00 Uhr Freitag 8:00 – 12:00 Uhr | Allgemeine Sprechzeiten des Landratsamtes Calw |
-
-## [CW_Z27] Sektor CW_Z27
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Landkreis Calw Pflegestützpunkt** | Der Pflegestützpunkt berät Pflegebedürftige und deren Angehörige kostenfrei und neutral. | Kostenfreie und neutrale Beratung für Pflegebedürftige und deren Angehörige im Landkreis Calw. |
-
-## [FDS_Z12] Sektor FDS_Z12
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Landratsamt Freudenstadt Dezernat II Sozialamt** | Herrenfelder Straße 14, 72250 Freudenstadt | Hausanschrift der Schuldner- und Insolvenzberatungsstelle im Landratsamt Freudenstadt |
-
-## [FDS_Z27] Sektor FDS_Z27
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **SGB II** | Grundsicherung für Erwerbsfähige (Bürgergeld) | Zuständigkeit bzw. Aufgabenbereich des Behördenwegweisers Sozialamt im Landkreis Freudenstadt für Leistungen der Grundsicherung für Arbeitsuchende. |
-| **§ 6b BKGG** | Sachgebiet Wohngeldbehörde, Blindenhilfe, BuT nach § 6b BKGG und Geschäftsstelle ESF | Organisationseinheit des Sozialamts Freudenstadt zuständig für Leistungen für Bildung und Teilhabe nach dem Bundeskindergeldgesetz. |
-| **SGB XII** | Sachgebiet Hilfen nach SGB XII inkl. Forderungsaltfälle | Organisationseinheit des Sozialamts Freudenstadt für Sozialhilfeleistungen nach dem Zwölften Buch Sozialgesetzbuch. |
-| **Öffnungszeiten Sozialamt Freudenstadt** | Dienstag 08:00 Uhr - 12:00 Uhr Donnerstag 08:00 Uhr - 12:00 Uhr und 14:00 Uhr - 17:30 Uhr Freitag 08:00 Uhr - 12:30 Uhr | Allgemeine Dienst- und Öffnungszeiten des Sozialamts Freudenstadt. |
-
-# === Ebene 5 – Prozessebene (Geschäftsarchitektur: Verwaltungsverfahren, Fristen, Bescheide) ===
-
-## [13] Sektor 13
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **B 4 AS 20/25 R** | Urteil des Bundessozialgerichts vom 08.09.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: B 4 AS 20/25 R) | Entscheidung des Bundessozialgerichts zur Grundsicherung für Arbeitsuchende |
-| **B 7 AS 2/25 R** | Urteil des Bundessozialgerichts vom 03.06.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: B 7 AS 2/25 R) | Entscheidung des Bundessozialgerichts zur Grundsicherung für Arbeitsuchende |
-| **L 19 AS 1127/25** | Urteil des Landessozialgerichts Nordrhein-Westfalen vom 26.02.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: L 19 AS 1127/25) | Entscheidung des Landessozialgerichts Nordrhein-Westfalen zur Grundsicherung für Arbeitsuchende |
-| **L 6 AS 457/24** | Urteil des Hessischen Landessozialgerichts vom 16.09.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: L 6 AS 457/24) | Entscheidung des Hessischen Landessozialgerichts zur Grundsicherung für Arbeitsuchende |
-| **L 7 AS 436/24** | Urteil des Hessischen Landessozialgerichts vom 21.11.2025 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: L 7 AS 436/24) | Entscheidung des Hessischen Landessozialgerichts zur Grundsicherung für Arbeitsuchende |
-
-## [Z29] Sektor Z29
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Lebenslage Arbeitnehmer** | Die Lebenslage Arbeitnehmer richtet sich an alle, die in einem Arbeitsverhältnis stehen und sich über ihre Rechte und Pflichten informieren wollen. | Definition und Zielgruppe der Lebenslage Arbeitnehmer im Verwaltungsportal Service-BW. |
-
-## [Z30] Sektor Z30
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Bürgergeld** | Bürgergeld beantragen | Leistungsantrag im Bereich Arbeitssuche und Arbeitslosigkeit in Baden-Württemberg |
-
-## [Z40] Sektor Z40
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **§ 21 Bundesmeldegesetz (BMG)** | Wenn Sie umziehen und mehrere Wohnungen angemeldet haben, müssen Sie erklären, welche Wohnung Ihre Hauptwohnung und welche Ihre Nebenwohnungen sind. | Melderechtliche Pflichten bei mehreren Wohnungen und Erklärung zur Haupt- und Nebenwohnung |
-| **§ 22 Bundesmeldegesetz (BMG)** | Hauptwohnung ist nicht frei wählbar, sondern die vorwiegend genutzte Wohnung, in der Sie sich im Verhältnis zu einer oder mehreren anderen Wohnungen tatsächlich am häufigsten aufhalten. | Bestimmung der Hauptwohnung bei mehreren Wohnsitzen |
-
-## [Z45] Sektor Z45
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Bürgerliches Gesetzbuch (BGB) § 1741** | Zulässigkeit der Annahme | Rechtsgrundlagen für die Adoption im BGB |
-| **Bürgerliches Gesetzbuch (BGB) § 1754** | Wirkung der Annahme | Rechtsgrundlagen für die Wirkung der Annahme im BGB |
-| **Adoptionsgesetz § 1** | Grundsätze der Adoption | Grundsätze der Adoption nach dem Adoptionsgesetz |
-
-## [Z47] Sektor Z47
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Freigabevermerk Justizministerium Baden-Württemberg** | 17.03.2026 | Aktualisierungsdatum der Informationen zur Lebenslage Scheidung und Trennung in Baden-Württemberg |
-
-## [Z51] Sektor Z51
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Lebenslage Geburt Landesportal BW** | Informieren Sie sich über den Mutterschutz während der Schwangerschaft, lesen Sie alles rund ums Erziehungsgeld während der Elternzeit und verschaffen Sie sich einen Überblick über sonstige finanzielle Hilfen. | Informationen rund um die Lebenslage Geburt, Mutterschutz und finanzielle Hilfen in Baden-Württemberg. |
-
-## [Z56] Sektor Z56
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5000945** | Der Gläubiger ist berechtigt, von einem anderen - dem Schuldner - eine Leistung zu fordern. | Rechte und Pflichten von Gläubiger und Schuldner |
-
-## [Z62] Sektor Z62
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **BGB / Erbrecht** | Individuelle erbrechtliche Konstellationen sind in der Regel sehr komplex. Lassen Sie sich am besten von einem Rechtsanwalt oder einer Rechtsanwältin, einem Notar oder einer Notarin beraten. | Empfehlung zur Rechtsberatung bei komplexen erbrechtlichen Konstellationen |
-
-## [Z84] Sektor Z84
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Justizministerium Baden-Württemberg Freigabevermerk** | Der Freigabevermerk für die Lebenslage Gläubiger und Schuldner stammt vom 03.02.2026. | Aktualität und Herausgeber der Informationen zu Gläubiger und Schuldner in Baden-Württemberg. |
-
-## [Z86] Sektor Z86
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage Arbeitnehmer** | Die Lebenslage Arbeitnehmer richtet sich an alle, die in einem Arbeitsverhältnis stehen und sich über ihre Rechte und Pflichten informieren wollen. | Definition und Zielgruppe der Lebenslage Arbeitnehmer auf Service-BW |
-
-# === Ebene 6 – Daten- & Registerarchitektur (Informationsarchitektur: ZVR, Melderegister, Meldedaten) ===
-
-## [28] Sektor 28
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Zentrales Vorsorgeregister / Einsichtsrechte** | Seit dem 1. Januar 2023 können neben Betreuungsgerichten auch Ärzte Einsicht in das Zentrale Vorsorgeregister nehmen. | Erweiterung der Abfragebefugnis auf behandelnde Ärzte zum 1. Januar 2023 |
-| **Zentrales Vorsorgeregister / Registerinhalt** | Im Zentralen Vorsorgeregister können Vorsorgevollmachten, Betreuungsverfügungen, Patientenverfügungen und Widersprüche gegen das Ehegattennotvertretungsrecht registriert werden. | Umfang der registrierbaren Vorsorgeverfügungen und Widersprüche |
-| **Bundesnotarkammer / Gesetzlicher Auftrag** | Der Gesetzgeber hat die Bundesnotarkammer 2004 beauftragt, das Zentrale Vorsorgeregister zu führen. | Beauftragung der Bundesnotarkammer mit der Führung des Zentralen Vorsorgeregisters im Jahr 2004 |
-
-## [Z36] Sektor Z36
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Ausweispflicht § 1 PAuswG** | Jeder Deutsche, der mindestens 16 Jahre alt ist und der Meldepflicht unterliegt oder sich überwiegend in Deutschland aufhält, ist verpflichtet, einen gültigen Personalausweis zu besitzen. | Pflichten zum Besitz von Ausweisdokumenten für deutsche Staatsangehörige |
-| **Kinderreisepass Abschaffung** | Eine Beantragung des Kinderreisepasses ist seit 1. Januar 2024 nicht mehr möglich. | Änderungen bei Reisedokumenten für Kinder |
-
-## [Z65] Sektor Z65
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **§ Grundsicherung / Passrecht** | Eine Beantragung des Kinderreisepasses ist seit 1. Januar 2024 nicht mehr möglich. | Änderung bei Reisedokumenten für Kinder ab dem Jahr 2024. |
-
-## [Z79] Sektor Z79
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Freigabevermerk Landesportal Baden-Württemberg** | 14.07.2026 | Gültigkeitsdatum oder Freigabedatum der Informationen zur Lebenslage Deutsche Staatsangehörigkeit auf Service-BW |
-
-## [Z80] Sektor Z80
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Bundesvertriebenengesetz (BVFG)** | Rechtsgrundlage für Spätaussiedler | Rechtsgrundlagen und Voraussetzungen für Spätaussiedler, die nach Deutschland kommen möchten. |
-
-## [Z81] Sektor Z81
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Aufenthaltsgesetz und Freizügigkeitsgesetz/EU** | Die wesentlichen Rechtsgrundlagen des Aufenthaltsrechts der Bundesrepublik Deutschland sind das Aufenthaltsgesetz und das Freizügigkeitsgesetz/EU. | Rechtsgrundlagen für Einreise, Aufenthalt, Erwerbstätigkeit und Integration von Drittstaatsangehörigen sowie Unionsbürgern in Baden-Württemberg. |
-
-# === Ebene 7 – IT-Anwendungs- & Fachinfrastruktur (Technologie: Standards, Vergabe, Gewerbe) ===
-
-## [32] Sektor 32
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Apache 2.0 License** | You are free to copy, modify, and distribute these skills under the terms of the Apache 2.0 license. | Lizenzbestimmungen für das Google Skills Repository |
-
-## [33] Sektor 33
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Google AI Ultra Abo** | 100 $ | Neues Google AI Ultra-Abo für 100 $ monatlich inklusive 20 TB Cloud-Speicher und YouTube Premium. |
-| **Google AI Pro Abo** | 21,99 € | Monatlicher Preis für das Google AI Pro Abo nach Ablauf des kostenlosen Testzeitraums für Studierende. |
-| **Studierenden-Aktion** | 3. November 2025 | Registrierungsfrist für das kostenlose einjährige Upgrade auf Google AI Pro für Studierende. |
-
-## [Z2] Sektor Z2
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **StromGVV** | 14 Tage Kündigungsfrist | Kündigungsfrist für den Vertrag der Grundversorgung bei den Stadtwerken Pforzheim |
-| **§ 38 EnWG** | Ersatzversorgung als gesetzlich geregelte Notversorgung für maximal drei Monate mit fristloser Kündigungsmöglichkeit bei Anbieterwechsel | Gesetzliche Grundlagen und Ausgestaltung der Ersatzversorgung im Netzgebiet Pforzheim |
-| **§ 38 EnWG / Ersatzversorgung** | Bis zu drei Monate Höchstdauer | Maximale Laufzeit der Ersatzversorgung vor automatischem Übergang in die Grundversorgung |
-| **StromGVV / Konkludenter Vertragsschluss** | Vertragsschluss durch erstmalige Stromentnahme als stillschweigende Willenserklärung | Zustandekommen des Grundversorgungsvertrages durch konkludentes Handeln |
-| **Tarif Goldstadtstrom Classic** | 01.01.2026 | Gültigkeitsbeginn des Tarifs Goldstadtstrom Classic |
-| **Tarif Ersatzversorgung Strom** | 15.10.2026 | Gültigkeitsbeginn des Preisblattes für die Ersatzversorgung Strom |
-
-## [Z4] Sektor Z4
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **VPE Tarif D-Ticket JugendBW (Schülerlistenverfahren)** | 49,09 € | Monatlicher Tarif für Vollzeitschüler im Schülerlistenverfahren bei 11-maliger Abbuchung ab dem 01.01.2026 |
-| **VPE Tarif D-Ticket JugendBW (Regeltarif 12-malige Abbuchung)** | 45,00 € | Monatlicher Tarif für Schüler, Auszubildende und Freiwilligendienstleistende bei 12-maliger Abbuchung ab dem 01.01.2026 |
-| **VPE Tarif D-Ticket JugendBW (FH-Pforzheim)** | 40,50 € | Reduzierter monatlicher Kaufpreis für Studierende der FH Pforzheim bei 12-maliger Abbuchung ab dem 01.01.2026 |
-| **VPE Tarifbestimmungen D-Ticket JugendBW (Bestellfrist Handyticket)** | bis zum 20. des Monats | Bestellfrist für den Erhalt des Handytickets noch für den laufenden Monat |
-| **VPE Tarifbestimmungen D-Ticket JugendBW (Bestellfrist Chipkarte)** | bis zum 10. des Vormonats | Bestellfrist für die Ausgabe einer Chipkarte für den Folgemonat |
-| **VPE Tarifbestimmungen D-Ticket JugendBW (Kündigung und Nachberechnung)** | Beim D-Ticket JugendBW handelt es sich um ein Jahresabo. Erfolgt die Kündigung vor Ablauf des ersten 12-Monatszeitraums, wird für den abgelaufenen Zeitraum die Differenz zum Monatsbetrag einer 1-Zonen-Schülermonatskarte nacherhoben. Nach der Mindestbezugsdauer verlängert sich das Jahres-Abo um weitere 12 Monate, kann aber flexibel mit einer Frist von einem Monat zum Ende eines Kalendermonats gekündigt werden, ohne dass eine Nachberechnung erfolgt. | Bedingungen zur Vertragslaufzeit, Mindestbezugsdauer und Nachberechnung bei vorzeitiger Kündigung |
-
-## [Z35] Sektor Z35
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **FeV** | Ab dem 19. Januar 2013 ausgestellte Kartenführerscheine sind auf 15 Jahre befristet. | Gültigkeitsdauer und Befristung von neu ausgestellten Kartenführerscheinen in Baden-Württemberg |
-
-## [Z38] Sektor Z38
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5000427** | Was es beim Neubau, bei der Errichtung, Änderung, Nutzungsänderung oder beim Abbruch einer baulichen Anlage zu beachten gibt, lesen Sie hier. | Informationen für Bauherren zu gesetzlichen Vorgaben und staatlichen Unterstützungen bei Bauvorhaben in Baden-Württemberg. |
-
-## [Z39] Sektor Z39
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage Grundstück** | Informationen und passende Leistungen in allen Angelegenheiten rund um das Grundstück wie Abwasser entsorgen, Altlasten- und Bodenschutzkataster, Auskunft aus dem Bodenschutz- und Altlastenkataster beantragen, Auskunft aus der Kaufpreissammlung beantragen sowie Baugenehmigung - Nutzungsänderung einer baulichen Anlage beantragen. | Übersicht und passende Leistungen für die Lebenslage Grundstück in Baden-Württemberg. |
-
-## [Z43] Sektor Z43
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5000069** | Hinweise und Tipps über die verschiedenen Möglichkeiten von Freiwilligendiensten sowie Informationen zur Bewerbung für Bundesfreiwilligendienst, Freiwilliges Ökologisches Jahr (FÖJ) und Freiwilliges Soziales Jahr (FSJ). | Informationen zu Freiwilligendiensten wie FÖJ, FSJ und Bundesfreiwilligendienst in Baden-Württemberg. |
-
-## [Z64] Sektor Z64
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5001410** | Unabhängig davon, ob Sie zum Beispiel ein Motorrad oder Auto, einen Lkw oder Bus auf öffentlichen Straßen bewegen, benötigen Sie für die meisten Fahrzeugtypen eine Fahrerlaubnis. | Informationen zur Fahrzeuganmeldung und den damit verbundenen Voraussetzungen wie der Fahrerlaubnis. |
-
-## [Z66] Sektor Z66
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Verwaltungs-Berufsgenossenschaft (VBG)** | Alle gemeinnützigen Organisationen, darunter viele Vereine, haben die Möglichkeit, ihre gewählten Ehrenamtsträger wie zum Beispiel Vereinsvorstände, Kassen- oder Sportwarte gegen die Folgen von Unfällen zu versichern. | Unfallversicherung für ehrenamtliche Vereinsvorstände und Funktionsträger |
-| **Engagementnachweis Baden-Württemberg** | Tipp: Vereine können ehrenamtlichen Mitarbeitern den "Engagementnachweis Baden-Württemberg" ausstellen. Er dokumentiert die im Rahmen der ehrenamtlichen Tätigkeit erworbenen Fähigkeiten und Kenntnisse. | Dokumentation von ehrenamtlich erworbenen Fähigkeiten |
-
-## [Z68] Sektor Z68
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5000006** | Sicherheit und Gefahrenabwehr Im Not- oder Katastrophenfall ist guter Rat teuer. Diese Lebenslage bietet Ihnen konkrete Hilfsmaßnahmen und Strategien im Not- oder Katastrophenfall. | Informationen zur Lebenslage Sicherheit und Gefahrenabwehr bei Service-BW |
-
-## [Z71] Sektor Z71
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **https://www.service-bw.de/zufi/lebenslagen/5000437** | Hier erhalten Sie umfangreiche Informationen über Ihre Rechte und Pflichten als Arbeitgeber. | Informationen für Arbeitgeber über Rechte und Pflichten auf service-bw.de |
-
-## [Z72] Sektor Z72
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **EU-Dienstleistungsrichtlinie** | Deutsche, Angehörige anderer EU-/EWR-Staaten oder Staatsangehörige der Schweiz, die in Baden-Württemberg eine Dienstleistung anbieten wollen, die von der EU-Dienstleistungsrichtlinie erfasst ist, finden unter " Selbständigkeit online " Informationen über die Voraussetzungen und zur elektronischen Antragsabwicklung. | Informationen zur Dienstleistungsfreiheit und elektronischen Antragsabwicklung für EU-/EWR-Staaten und die Schweiz in Baden-Württemberg. |
-
-## [Z73] Sektor Z73
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Gewerbeordnung / Dienstleistung** | Gewerbe anmelden oder eine Erlaubnis einholen bei der Gründung eines Unternehmens | Informationen zur Existenzgründung und gewerblichen Erlaubnispflichten in Baden-Württemberg |
-
-## [Z74] Sektor Z74
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5001195** | Mit der Umsetzung und Marktdurchsetzung einer Geschäftsidee untrennbar verbunden sind auch Bereiche wie Patente, Marken und andere Schutzrechte. | Informationen zu Patente, Marken und Ideentransfer für Unternehmensgründer und Privatpersonen in Baden-Württemberg. |
-
-## [Z75] Sektor Z75
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage 5001018** | In dieser Lebenslage erhalten Sie einen Überblick über die wichtigsten Themen, die für den laufenden Betrieb eines Unternehmens von Bedeutung sind. | Überblick über Themen für den laufenden Betrieb eines Unternehmens |
-
-## [Z78] Sektor Z78
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Vergabe öffentlicher Aufträge Landes Baden-Württemberg** | In diesem Portal können Sie im Bereich Öffentliche Ausschreibungen kostenlos die Ausschreibungsveröffentlichungen der betreffenden Vergabestellen des Landes Baden-Württemberg einsehen. | Kostenlose Einsichtnahme in Ausschreibungsveröffentlichungen im Portal von Service-BW |
-
-## [FDS_Z2] Sektor FDS_Z2
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **EnWG / MsbG** | Entgelte für den Messstellenbetrieb von modernen Messeinrichtungen (mME) und intelligenten Messsystemen (iMSys) gemäß Messstellenbetriebsgesetz ab 01.04.2025 (MsbG) | Geltungsbeginn der Entgelte für den Messstellenbetrieb nach MsbG bei den Stadtwerken Freudenstadt |
-| **NABEG 2.0 / EnWG** | Alle Erzeuger und Speicher mit einer installierten Leistung ab 100 kW sowie Anlagen, die jederzeit durch einen Netzbetreiber fernsteuerbar sind, werden zum 01.10.2021 in den Redispatch einbezogen (Redispatch 2.0 oder RD 2.0). | Einbeziehung von Erzeugungsanlagen und Speichern in den Redispatch 2.0 ab dem 01.10.2021 |
-
-## [FDS_Z4] Sektor FDS_Z4
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **VGF Tarifinfoheft** | gültig ab 14.12.2025 | Gültigkeitsbeginn des Tarifinfohefts der Verkehrsgesellschaft Freudenstadt |
-
-# === Ebene 8 – Identity & Access Management (Frontend: BundID, Rentenzugang, Service-BW Portale) ===
-
-## [Z6] Sektor Z6
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Auszahlungsregelung Familienkasse (Kindergeld / Kinderzuschlag)** | Kindergeld und Kinderzuschlag werden zeitgleich auf das Konto überwiesen; eine Barauszahlung ist ausgeschlossen. | Zahlungsweg und Gleichzeitigkeit von Kindergeld und Kinderzuschlag. |
-| **Staffelung nach Kindergeld-Endziffern** | Die Auszahlung erfolgt gestaffelt nach der Endziffer der Kindergeldnummer: Endziffer 0 zu Monatsbeginn, Endziffer 9 am Monatsende. | Technische Staffelung der monatlichen Auszahlungen anhand der letzten Ziffer der Kindergeldnummer. |
-| **Rechtsanspruch auf Auszahlungstag** | Es besteht kein Rechtsanspruch darauf, dass die Leistungen an einem bestimmten Tag des Monats überwiesen werden; an Wochenenden und Feiertagen kann sich der Geldeingang verschieben. | Ausschluss eines festen kalendertäglichen Überweisungsanspruchs. |
-| **Erstauszahlungsgrundsatz Kindergeld / Kinderzuschlag** | Bei der Erstauszahlung wird der volle Monatsbetrag gewährt, selbst wenn der Anspruch erst am letzten Tag des Kalendermonats entsteht. | Monatsprinzip bei Anspruchsentstehung im laufenden Monat. |
-| **Telefontarif Servicerufnummern Familienkasse** | 0800 4 555533 und 0800 4 555530 sind gebührenfrei erreichbar. | Kostenfreie telefonische Auskunft der Familienkasse zu Auszahlung und allgemeinen Fragen. |
-
-## [Z87] Sektor Z87
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **SGB VI § 35** | Die Mindestversicherungszeit, die auch Wartezeit genannt wird, beträgt für die Regelaltersrente fünf Jahre. | Voraussetzungen für den Anspruch auf Regelaltersrente bezüglich der Wartezeit. |
-| **SGB VI** | Sie sollten den Rentenantrag nach Möglichkeit drei Monate vor dem gewünschten Rentenbeginn stellen. | Frist für die Antragstellung der Regelaltersrente. |
-
-## [Z88] Sektor Z88
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **SGB VI § 37, § 236a** | bis zu 10,8 Prozent | Abschlag bei vorzeitiger Inanspruchnahme der Altersrente für schwerbehinderte Menschen |
-| **SGB VI § 37, § 236a** | 35 Jahre | Mindestversicherungszeit (Wartezeit) für die Altersrente für schwerbehinderte Menschen |
-| **SGB VI § 37, § 236a** | bis zum Ende des dritten Kalendermonats nach Ablauf des Monats, in dem Sie die Anspruchsvoraussetzungen erfüllen. | Frist für die Beantragung der Rente |
-
-## [Z89] Sektor Z89
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **§ 43 SGB VI** | 20.763,75 EUR | Hinzuverdienstgrenze für die Rente wegen voller Erwerbsminderung im Jahr 2025 |
-| **§ 43 SGB VI** | 0,3 Prozent | Rentenminderung (Abschlag) für jeden Monat vorzeitiger Inanspruchnahme |
-| **§ 43 SGB VI** | 10,8 Prozent | Höchstgrenze der Rentenminderung bei vorzeitiger Inanspruchnahme |
-
-## [Z90] Sektor Z90
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **§ 149 SGB VI** | Verbindliche Feststellung aller Daten, die länger als sechs Kalenderjahre zurückliegen, durch den Feststellungsbescheid nach einem Kontenklärungsverfahren. | Rechtswirkung des Feststellungsbescheids im Rahmen des Kontenklärungsverfahrens bei der Rentenversicherung. |
-| **§ 7 VKVV** | Erste Zusendung des Versicherungsverlaufs ab dem 27. Geburtstag bei mindestens fünf Beitragsjahren, erneute automatische Übersendung mit Vollendung des 43. Lebensjahres sowie anschließend im Turnus von sechs Jahren. | Voraussetzungen und Fristen für die automatische Versendung von Versicherungsverläufen an Versicherte. |
-| **Verfahrensvorschrift Kontenklärung / Online-Rückantwort** | Einmalige Gültigkeit des Zugangscodes zur Online-Rückmeldung und Verfall nach spätestens 6 Monaten. | Frist und Gültigkeitsdauer des Zugangscodes bei Aufforderung zur Überprüfung des Rentenversicherungskontos. |
-| **Kommunale Gebührenregelung / Rentenzwecke** | 0,00 Euro | Kostenfreiheit für behördliche Bestätigungen zu Rentenzwecken bei der Stadt- oder Gemeindeverwaltung. |
-| **Rechtsbehelfsbelehrung SGB VI** | Widerspruch | Statthafter Rechtsbehelf gegen Verwaltungsakte im Kontenklärungs- und Rentenauskunftsverfahren. |
-
-## [Z90_DRV_2026] Sektor Z90_DRV_2026
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **DRV-Pressemitteilung 07.10.2026 / § 109 SGB VI** | Ab dem 55. Lebensjahr alle 3 Jahre (sowie jederzeit auf Antrag) | Automatischer Versand der grundlegend überarbeiteten neuen Rentenauskunft mit tabellarischer Übersicht zum regulären und vorgezogenen Rentenbeginn sowie zur Erfüllung der Mindestversicherungszeiten. |
-| **Netto-Renten-Transparenz (KVdR / PVdR)** | Ausweisung der Kranken- und Pflegeversicherungsbeiträge | Direkte Berechnung der auf die Rente anfallenden Beiträge zur Kranken- und Pflegeversicherung zur realistischen Einschätzung des monatlichen Netto-Auszahlungsbetrags. |
-| **Kontenklärungs-Wächter (§ 149 SGB VI)** | Markierung ungeklärter Lücken im Versicherungsverlauf | Konkreter Hinweis auf ungeklärte Zeiträume im Versicherungskonto mit Aufruf zur Kontenklärung für eine korrekte und schnelle Rentenberechnung. |
-| **Kostenfreiheit & Verbraucherschutz** | 0,00 Euro (kostenlos über DRV-Online-Services / 0800 1000 4800) | Kostenlose Anforderung unabhängig vom Lebensalter über das DRV-Kundenportal, elektronische Zustellung und Digitale Rentenübersicht; keine kostenpflichtigen Dienstleister erforderlich. |
-
-## [Z91] Sektor Z91
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Rentenstelle Stadt Pforzheim** | Eine Vorsprache in der Rentenstelle ist nur nach Terminvereinbarung per Telefon oder per E-Mail möglich. | Öffnungszeiten und Terminvereinbarung für die Rentenstelle der Stadt Pforzheim |
-
-## [Z92] Sektor Z92
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Deutsche Rentenversicherung Baden-Württemberg - Außenstelle Pforzheim** | Freiburger Straße 7, 75179 Pforzheim | Hausanschrift der Außenstelle Pforzheim der Deutschen Rentenversicherung Baden-Württemberg |
-| **Deutsche Rentenversicherung Baden-Württemberg - Außenstelle Pforzheim** | 07218250 | Telefonnummer der Außenstelle Pforzheim der Deutschen Rentenversicherung Baden-Württemberg |
-
-## [Z48] Sektor Z48
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage Familie und Kinder** | Bürgergeld beantragen | Informationen zu staatlichen Leistungen für Familien in Baden-Württemberg inklusive der Möglichkeit zur Antragstellung von Bürgergeld. |
-
-## [Z49] Sektor Z49
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **https://www.service-bw.de/zufi/lebenslagen/5001280** | Kindertageseinrichtungen - Gebührenermäßigung oder Gebührenbefreiung beantragen | Informationen zur Kinderbetreuung und passenden Leistungen wie Gebührenermäßigung oder Gebührenbefreiung. |
-
-## [Z55] Sektor Z55
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage Gesundheit** | Informationen zu Früherkennungs- und Vorsorgeuntersuchungen, zur Krankenversicherung sowie zu Strukturen und Abläufen im Gesundheitswesen finden Sie in den folgenden Kapiteln. | Übersicht über Gesundheitsleistungen und -informationen in Baden-Württemberg |
-
-## [Z61] Sektor Z61
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Service-BW Lebenslage Altersvorsorge und Ruhestand** | Für eine persönliche Beratung über die Leistungen der gesetzlichen Rentenversicherung wenden Sie sich an eine Beratungsstelle Ihrer Rentenversicherung. | Beratungsangebote zur gesetzlichen Rentenversicherung und Altersvorsorge in Baden-Württemberg |
-
-## [Z63] Sektor Z63
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Land_BW Service-BW 5001456** | Die Interessen solcher Erwachsener nimmt eine rechtliche Betreuerin oder ein rechtlicher Betreuer wahr, wenn deren Angelegenheiten nicht anderweitig - etwa durch eine bevollmächtigte Person - besorgt werden können. | Voraussetzungen für die Bestellung einer rechtlichen Betreuung in Baden-Württemberg |
-| **Land_BW Service-BW 5001456** | Das Gericht bestellt einen Vormund zum Beispiel für Minderjährige ohne lebenden Elternteil oder wenn beiden Elternteilen die elterliche Sorge durch gerichtliche Entscheidung entzogen wurde. | Voraussetzungen für die gerichtliche Bestellung eines Vormunds |
-
-# === Auffang-Sektor (Dynamische Erweiterungen / Neue Slots) ===
-
-## [PF_ENZ_K2_APO] Sektor PF_ENZ_K2_APO
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Landesapothekenkammer Baden-Württemberg** | Die Umkreissuche zeigt im Unterschied zur Schnellsuche die geplanten Notdienste für einen Zeitraum von bis zu einem Monat. | Beschreibung der Funktionen des Apothekennotdienstes der Landesapothekenkammer Baden-Württemberg |
-
 ## [PF_SOZ_01] Sektor PF_SOZ_01
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **SGB XII, §§ 67 ff.** | Unterkunft und Leistungen zur Überwindung von besonderen Lebensverhältnissen mit sozialen Schwierigkeiten für Personen, die dazu aus eigener Kraft nicht fähig sind. | Stationäre Unterbringung und Hilfsangebote des Wichernhauses Pforzheim für obdachlose Menschen mit erhöhtem Hilfebedarf. |
 
-## [PF_SOZ_02] Sektor PF_SOZ_02
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Veranstaltungstermin Ausstellung Urbanfotografie** | 11.09. bis 27.09.2026 | Zeitraum der Kunstausstellung 'EINBLICKE. AUSBLICKE. GETEILTE ORTE.' in Pforzheim. |
-| **Beratungsdienstleistung Existenzsicherung / Behördenhilfe** | Beratung und Unterstützung bezüglich Wohnung, Existenzsicherung/Einkommen und Antragstellung bei Behörden. | Leistungsangebot der Beratungsstellen des Wichernhauses Pforzheim für von Wohnungslosigkeit Bedrohte. |
-| **Stationäre Hilfe für Obdachlose** | Stationäre Aufnahme von obdachlosen Menschen mit erhöhtem Hilfebedarf. | Hilfsangebot für wohnungslose Personen mit erhöhtem Betreuungsbedarf. |
-
-## [PF_SOZ_11] Sektor PF_SOZ_11
-| Norm / AZ | Wert / Parameter | Kontext / Detail |
-| :--- | :--- | :--- |
-| **Frist zur Wunsch-Anmeldung (Kleidung)** | 31.08.2023 bis spätestens 16:00 Uhr | Anmeldefrist für spezifische Kleidungsbedarfswünsche per WhatsApp (015256570033) vor dem Hilfseinsatz. |
-| **Einsatzdatum Pforzheim** | 1. September, 2023 @ 15:30 - 17:30 | Termin und Uhrzeit für die Verteilung von warmem Essen, Kleidung, Kaffee und Kuchen in Pforzheim. |
-
 ## [PF_SOZ_12] Sektor PF_SOZ_12
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
 | **Industriestraße 16, Mühlacker** | Industriestraße 16 in Mühlacker | Standort des Tafelladens der Mühlacker Tafel e.V. zur Versorgung von Bedürftigen. |
-| **Spende Sparkasse Pforzheim-Calw** | 4.000 Euro | Spendenunterstützung der Sparkasse Pforzheim-Calw an die Mühlacker Tafel sowie weitere Tafeln in der Region. |
-| **Spende Firma Hasenauer & Hesser** | 5.000 Euro | Spende der Firma Hasenauer & Hesser an den Tafelladen Mühlacker zur regionalen Unterstützung. |
 
 ## [PF_SOZ_14] Sektor PF_SOZ_14
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
@@ -1308,19 +813,293 @@
 | **Offene Sprechstunde Integrationsteam Remchingen** | Dienstag 9.45 - 12.30 Uhr und Donnerstag 15.30 - 18.00 Uhr | Offene Sprechstunden des Integrationsteams im Rathaus Remchingen ohne vorherige Anmeldung. |
 | **Betreute Geflüchtete Gemeinde Remchingen** | rund 325 Geflüchtete | Anzahl der betreuten Geflüchteten in der Gemeinde Remchingen durch das Integrationsteam. |
 
-## [CW_K5_WOHNBAU] Sektor CW_K5_WOHNBAU
+## [CW_Z12] Sektor CW_Z12
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Kreisbau Genossenschaft Calw eG Mietangebot Altensteig** | 475 EUR | Kaltmiete fuer eine 2-Zimmer-Wohnung mit Balkon in 72213 Altensteig (ca. 53.35 m2) |
-| **Kreisbau Genossenschaft Calw eG Mietangebot Nagold** | 560 EUR | Kaltmiete fuer eine 3-Zimmer-Wohnung in 72202 Nagold (nur mit WBS, ca. 83.17 m2) |
-| **Kreisbau Genossenschaft Calw eG Mietangebot Nagold Erstbezug** | 775 EUR | Kaltmiete fuer Erstbezug nach umfassender Modernisierung in 72202 Nagold (ca. 65.84 m2) |
-| **Kreisbau Genossenschaft Calw eG Satzung und Kuendigung** | 3 Monate | Kuendigungsfrist fuer die Mitgliedschaft in der Genossenschaft zum Jahresende |
+| **Landratsamt Calw Kontakt und Sprechzeiten** | Montag 8:00 – 13:00 Uhr und 14:00 – 16:00 Uhr Dienstag 8:00 – 12:00 Uhr Mittwoch 8:00 – 12:00 Uhr Donnerstag 8:00 – 12:00 Uhr und 13:30 – 18:00 Uhr Freitag 8:00 – 12:00 Uhr | Allgemeine Sprechzeiten des Landratsamtes Calw |
+
+## [CW_Z27] Sektor CW_Z27
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Landkreis Calw Pflegestützpunkt** | Der Pflegestützpunkt berät Pflegebedürftige und deren Angehörige kostenfrei und neutral. | Kostenfreie und neutrale Beratung für Pflegebedürftige und deren Angehörige im Landkreis Calw. |
+
+## [FDS_Z12] Sektor FDS_Z12
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Landratsamt Freudenstadt Dezernat II Sozialamt** | Herrenfelder Straße 14, 72250 Freudenstadt | Hausanschrift der Schuldner- und Insolvenzberatungsstelle im Landratsamt Freudenstadt |
+
+## [FDS_Z27] Sektor FDS_Z27
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **SGB II** | Grundsicherung für Erwerbsfähige (Grundsicherungsgeld (ehem. Bürgergeld)) | Zuständigkeit bzw. Aufgabenbereich des Behördenwegweisers Sozialamt im Landkreis Freudenstadt für Leistungen der Grundsicherung für Arbeitsuchende. |
+| **§ 6b BKGG** | Sachgebiet Wohngeldbehörde, Blindenhilfe, BuT nach § 6b BKGG und Geschäftsstelle ESF | Organisationseinheit des Sozialamts Freudenstadt zuständig für Leistungen für Bildung und Teilhabe nach dem Bundeskindergeldgesetz. |
+| **SGB XII** | Sachgebiet Hilfen nach SGB XII inkl. Forderungsaltfälle | Organisationseinheit des Sozialamts Freudenstadt für Sozialhilfeleistungen nach dem Zwölften Buch Sozialgesetzbuch. |
+| **Öffnungszeiten Sozialamt Freudenstadt** | Dienstag 08:00 Uhr - 12:00 Uhr Donnerstag 08:00 Uhr - 12:00 Uhr und 14:00 Uhr - 17:30 Uhr Freitag 08:00 Uhr - 12:30 Uhr | Allgemeine Dienst- und Öffnungszeiten des Sozialamts Freudenstadt. |
+
+# === Ebene 5 – Prozessebene (Geschäftsarchitektur: Verwaltungsverfahren, Fristen, Bescheide) ===
+
+## [13] Sektor 13
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **B 4 AS 20/25 R** | Urteil des Bundessozialgerichts vom 08.09.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: B 4 AS 20/25 R) | Entscheidung des Bundessozialgerichts zur Grundsicherung für Arbeitsuchende |
+| **B 7 AS 2/25 R** | Urteil des Bundessozialgerichts vom 03.06.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: B 7 AS 2/25 R) | Entscheidung des Bundessozialgerichts zur Grundsicherung für Arbeitsuchende |
+| **L 19 AS 1127/25** | Urteil des Landessozialgerichts Nordrhein-Westfalen vom 26.02.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: L 19 AS 1127/25) | Entscheidung des Landessozialgerichts Nordrhein-Westfalen zur Grundsicherung für Arbeitsuchende |
+| **L 6 AS 457/24** | Urteil des Hessischen Landessozialgerichts vom 16.09.2026 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: L 6 AS 457/24) | Entscheidung des Hessischen Landessozialgerichts zur Grundsicherung für Arbeitsuchende |
+| **L 7 AS 436/24** | Urteil des Hessischen Landessozialgerichts vom 21.11.2025 im Sachgebiet Grundsicherung für Arbeitsuchende (Aktenzeichen: L 7 AS 436/24) | Entscheidung des Hessischen Landessozialgerichts zur Grundsicherung für Arbeitsuchende |
+
+## [Z29] Sektor Z29
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Lebenslage Arbeitnehmer** | Die Lebenslage Arbeitnehmer richtet sich an alle, die in einem Arbeitsverhältnis stehen und sich über ihre Rechte und Pflichten informieren wollen. | Definition und Zielgruppe der Lebenslage Arbeitnehmer im Verwaltungsportal Service-BW. |
+
+## [Z30] Sektor Z30
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **SGB II – Grundsicherungsgeld (ehem. Bürgergeld)** | Grundsicherungsgeld (ehem. Bürgergeld) beantragen | Leistungsantrag im Bereich Arbeitssuche und Arbeitslosigkeit in Baden-Württemberg |
+
+## [Z40] Sektor Z40
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **§ 21 Bundesmeldegesetz (BMG)** | Wenn Sie umziehen und mehrere Wohnungen angemeldet haben, müssen Sie erklären, welche Wohnung Ihre Hauptwohnung und welche Ihre Nebenwohnungen sind. | Melderechtliche Pflichten bei mehreren Wohnungen und Erklärung zur Haupt- und Nebenwohnung |
+| **§ 22 Bundesmeldegesetz (BMG)** | Hauptwohnung ist nicht frei wählbar, sondern die vorwiegend genutzte Wohnung, in der Sie sich im Verhältnis zu einer oder mehreren anderen Wohnungen tatsächlich am häufigsten aufhalten. | Bestimmung der Hauptwohnung bei mehreren Wohnsitzen |
+
+## [Z45] Sektor Z45
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Bürgerliches Gesetzbuch (BGB) § 1741** | Zulässigkeit der Annahme | Rechtsgrundlagen für die Adoption im BGB |
+| **Bürgerliches Gesetzbuch (BGB) § 1754** | Wirkung der Annahme | Rechtsgrundlagen für die Wirkung der Annahme im BGB |
+| **Adoptionsgesetz § 1** | Grundsätze der Adoption | Grundsätze der Adoption nach dem Adoptionsgesetz |
+
+## [Z51] Sektor Z51
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Lebenslage Geburt Landesportal BW** | Informieren Sie sich über den Mutterschutz während der Schwangerschaft, lesen Sie alles rund ums Elterngeld (BEEG, ehem. Erziehungsgeld) während der Elternzeit und verschaffen Sie sich einen Überblick über sonstige finanzielle Hilfen. | Informationen rund um die Lebenslage Geburt, Mutterschutz und finanzielle Hilfen in Baden-Württemberg. |
+
+## [Z56] Sektor Z56
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage 5000945** | Der Gläubiger ist berechtigt, von einem anderen - dem Schuldner - eine Leistung zu fordern. | Rechte und Pflichten von Gläubiger und Schuldner |
+
+## [Z62] Sektor Z62
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **BGB / Erbrecht** | Individuelle erbrechtliche Konstellationen sind in der Regel sehr komplex. Lassen Sie sich am besten von einem Rechtsanwalt oder einer Rechtsanwältin, einem Notar oder einer Notarin beraten. | Empfehlung zur Rechtsberatung bei komplexen erbrechtlichen Konstellationen |
+
+# === Ebene 6 – Daten- & Registerarchitektur (Informationsarchitektur: ZVR, Melderegister, Meldedaten) ===
+
+## [28] Sektor 28
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Zentrales Vorsorgeregister / Einsichtsrechte** | Seit dem 1. Januar 2023 können neben Betreuungsgerichten auch Ärzte Einsicht in das Zentrale Vorsorgeregister nehmen. | Erweiterung der Abfragebefugnis auf behandelnde Ärzte zum 1. Januar 2023 |
+| **Zentrales Vorsorgeregister / Registerinhalt** | Im Zentralen Vorsorgeregister können Vorsorgevollmachten, Betreuungsverfügungen, Patientenverfügungen und Widersprüche gegen das Ehegattennotvertretungsrecht registriert werden. | Umfang der registrierbaren Vorsorgeverfügungen und Widersprüche |
+| **Bundesnotarkammer / Gesetzlicher Auftrag** | Der Gesetzgeber hat die Bundesnotarkammer 2004 beauftragt, das Zentrale Vorsorgeregister zu führen. | Beauftragung der Bundesnotarkammer mit der Führung des Zentralen Vorsorgeregisters im Jahr 2004 |
+
+## [Z36] Sektor Z36
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Ausweispflicht § 1 PAuswG** | Jeder Deutsche, der mindestens 16 Jahre alt ist und der Meldepflicht unterliegt oder sich überwiegend in Deutschland aufhält, ist verpflichtet, einen gültigen Personalausweis zu besitzen. | Pflichten zum Besitz von Ausweisdokumenten für deutsche Staatsangehörige |
+| **Kinderreisepass Abschaffung** | Eine Beantragung des Kinderreisepasses ist seit 1. Januar 2024 nicht mehr möglich. | Änderungen bei Reisedokumenten für Kinder |
+
+## [Z65] Sektor Z65
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Passgesetz (PassG)** | Eine Beantragung des Kinderreisepasses ist seit 1. Januar 2024 nicht mehr möglich. | Änderung bei Reisedokumenten für Kinder ab dem Jahr 2024. |
+
+## [Z80] Sektor Z80
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Bundesvertriebenengesetz (BVFG)** | Rechtsgrundlage für Spätaussiedler | Rechtsgrundlagen und Voraussetzungen für Spätaussiedler, die nach Deutschland kommen möchten. |
+
+## [Z81] Sektor Z81
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Aufenthaltsgesetz und Freizügigkeitsgesetz/EU** | Die wesentlichen Rechtsgrundlagen des Aufenthaltsrechts der Bundesrepublik Deutschland sind das Aufenthaltsgesetz und das Freizügigkeitsgesetz/EU. | Rechtsgrundlagen für Einreise, Aufenthalt, Erwerbstätigkeit und Integration von Drittstaatsangehörigen sowie Unionsbürgern in Baden-Württemberg. |
+
+# === Ebene 7 – IT-Anwendungs- & Fachinfrastruktur (Technologie: Standards, Vergabe, Gewerbe, Versorgung) ===
+
+## [32] Sektor 32
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Apache 2.0 License** | You are free to copy, modify, and distribute these skills under the terms of the Apache 2.0 license. | Lizenzbestimmungen für das Google Skills Repository |
+
+## [33] Sektor 33
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Google AI Ultra Abo** | 100 $ | Neues Google AI Ultra-Abo für 100 $ monatlich inklusive 20 TB Cloud-Speicher und YouTube Premium. |
+| **Google AI Pro Abo** | 21,99 € | Monatlicher Preis für das Google AI Pro Abo nach Ablauf des kostenlosen Testzeitraums für Studierende. |
+
+## [Z2] Sektor Z2
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **StromGVV** | 14 Tage Kündigungsfrist | Kündigungsfrist für den Vertrag der Grundversorgung bei den Stadtwerken Pforzheim |
+| **§ 38 EnWG** | Ersatzversorgung als gesetzlich geregelte Notversorgung für maximal drei Monate mit fristloser Kündigungsmöglichkeit bei Anbieterwechsel | Gesetzliche Grundlagen und Ausgestaltung der Ersatzversorgung im Netzgebiet Pforzheim |
+| **§ 38 EnWG / Ersatzversorgung** | Bis zu drei Monate Höchstdauer | Maximale Laufzeit der Ersatzversorgung vor automatischem Übergang in die Grundversorgung |
+| **StromGVV / Konkludenter Vertragsschluss** | Vertragsschluss durch erstmalige Stromentnahme als stillschweigende Willenserklärung | Zustandekommen des Grundversorgungsvertrages durch konkludentes Handeln |
+| **Tarif Goldstadtstrom Classic** | 01.01.2026 | Gültigkeitsbeginn des Tarifs Goldstadtstrom Classic |
+| **Tarif Ersatzversorgung Strom** | 15.10.2026 | Gültigkeitsbeginn des Preisblattes für die Ersatzversorgung Strom |
+
+## [Z4] Sektor Z4
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **VPE Tarif D-Ticket JugendBW (Schülerlistenverfahren)** | 49,09 € | Monatlicher Tarif für Vollzeitschüler im Schülerlistenverfahren bei 11-maliger Abbuchung ab dem 01.01.2026 |
+| **VPE Tarif D-Ticket JugendBW (Regeltarif 12-malige Abbuchung)** | 45,00 € | Monatlicher Tarif für Schüler, Auszubildende und Freiwilligendienstleistende bei 12-maliger Abbuchung ab dem 01.01.2026 |
+| **VPE Tarif D-Ticket JugendBW (FH-Pforzheim)** | 40,50 € | Reduzierter monatlicher Kaufpreis für Studierende der FH Pforzheim bei 12-maliger Abbuchung ab dem 01.01.2026 |
+| **VPE Tarifbestimmungen D-Ticket JugendBW (Bestellfrist Handyticket)** | bis zum 20. des Monats | Bestellfrist für den Erhalt des Handytickets noch für den laufenden Monat |
+| **VPE Tarifbestimmungen D-Ticket JugendBW (Bestellfrist Chipkarte)** | bis zum 10. des Vormonats | Bestellfrist für die Ausgabe einer Chipkarte für den Folgemonat |
+| **VPE Tarifbestimmungen D-Ticket JugendBW (Kündigung und Nachberechnung)** | Beim D-Ticket JugendBW handelt es sich um ein Jahresabo. Erfolgt die Kündigung vor Ablauf des ersten 12-Monatszeitraums, wird für den abgelaufenen Zeitraum die Differenz zum Monatsbetrag einer 1-Zonen-Schülermonatskarte nacherhoben. Nach der Mindestbezugsdauer verlängert sich das Jahres-Abo um weitere 12 Monate, kann aber flexibel mit einer Frist von einem Monat zum Ende eines Kalendermonats gekündigt werden, ohne dass eine Nachberechnung erfolgt. | Bedingungen zur Vertragslaufzeit, Mindestbezugsdauer und Nachberechnung bei vorzeitiger Kündigung |
+
+## [Z35] Sektor Z35
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **FeV** | Ab dem 19. Januar 2013 ausgestellte Kartenführerscheine sind auf 15 Jahre befristet. | Gültigkeitsdauer und Befristung von neu ausgestellten Kartenführerscheinen in Baden-Württemberg |
+
+## [Z39] Sektor Z39
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage Grundstück** | Informationen und passende Leistungen in allen Angelegenheiten rund um das Grundstück wie Abwasser entsorgen, Altlasten- und Bodenschutzkataster, Auskunft aus dem Bodenschutz- und Altlastenkataster beantragen, Auskunft aus der Kaufpreissammlung beantragen sowie Baugenehmigung - Nutzungsänderung einer baulichen Anlage beantragen. | Übersicht und passende Leistungen für die Lebenslage Grundstück in Baden-Württemberg. |
+
+## [Z43] Sektor Z43
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage 5000069** | Hinweise und Tipps über die verschiedenen Möglichkeiten von Freiwilligendiensten sowie Informationen zur Bewerbung für Bundesfreiwilligendienst, Freiwilliges Ökologisches Jahr (FÖJ) und Freiwilliges Soziales Jahr (FSJ). | Informationen zu Freiwilligendiensten wie FÖJ, FSJ und Bundesfreiwilligendienst in Baden-Württemberg. |
+
+## [Z64] Sektor Z64
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage 5001410** | Unabhängig davon, ob Sie zum Beispiel ein Motorrad oder Auto, einen Lkw oder Bus auf öffentlichen Straßen bewegen, benötigen Sie für die meisten Fahrzeugtypen eine Fahrerlaubnis. | Informationen zur Fahrzeuganmeldung und den damit verbundenen Voraussetzungen wie der Fahrerlaubnis. |
+
+## [Z66] Sektor Z66
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Verwaltungs-Berufsgenossenschaft (VBG)** | Alle gemeinnützigen Organisationen, darunter viele Vereine, haben die Möglichkeit, ihre gewählten Ehrenamtsträger wie zum Beispiel Vereinsvorstände, Kassen- oder Sportwarte gegen die Folgen von Unfällen zu versichern. | Unfallversicherung für ehrenamtliche Vereinsvorstände und Funktionsträger |
+| **Engagementnachweis Baden-Württemberg** | Tipp: Vereine können ehrenamtlichen Mitarbeitern den "Engagementnachweis Baden-Württemberg" ausstellen. Er dokumentiert die im Rahmen der ehrenamtlichen Tätigkeit erworbenen Fähigkeiten und Kenntnisse. | Dokumentation von ehrenamtlich erworbenen Fähigkeiten |
+
+## [Z68] Sektor Z68
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage 5000006** | Sicherheit und Gefahrenabwehr Im Not- oder Katastrophenfall ist guter Rat teuer. Diese Lebenslage bietet Ihnen konkrete Hilfsmaßnahmen und Strategien im Not- oder Katastrophenfall. | Informationen zur Lebenslage Sicherheit und Gefahrenabwehr bei Service-BW |
+
+## [Z72] Sektor Z72
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **EU-Dienstleistungsrichtlinie** | Deutsche, Angehörige anderer EU-/EWR-Staaten oder Staatsangehörige der Schweiz, die in Baden-Württemberg eine Dienstleistung anbieten wollen, die von der EU-Dienstleistungsrichtlinie erfasst ist, finden unter " Selbständigkeit online " Informationen über die Voraussetzungen und zur elektronischen Antragsabwicklung. | Informationen zur Dienstleistungsfreiheit und elektronischen Antragsabwicklung für EU-/EWR-Staaten und die Schweiz in Baden-Württemberg. |
+
+## [Z73] Sektor Z73
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Gewerbeordnung / Dienstleistung** | Gewerbe anmelden oder eine Erlaubnis einholen bei der Gründung eines Unternehmens | Informationen zur Existenzgründung und gewerblichen Erlaubnispflichten in Baden-Württemberg |
+
+## [Z74] Sektor Z74
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage 5001195** | Mit der Umsetzung und Marktdurchsetzung einer Geschäftsidee untrennbar verbunden sind auch Bereiche wie Patente, Marken und andere Schutzrechte. | Informationen zu Patente, Marken und Ideentransfer für Unternehmensgründer und Privatpersonen in Baden-Württemberg. |
+
+## [Z75] Sektor Z75
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage 5001018** | In dieser Lebenslage erhalten Sie einen Überblick über die wichtigsten Themen, die für den laufenden Betrieb eines Unternehmens von Bedeutung sind. | Überblick über Themen für den laufenden Betrieb eines Unternehmens |
+
+## [FDS_Z2] Sektor FDS_Z2
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **EnWG / MsbG** | Entgelte für den Messstellenbetrieb von modernen Messeinrichtungen (mME) und intelligenten Messsystemen (iMSys) gemäß Messstellenbetriebsgesetz ab 01.04.2025 (MsbG) | Geltungsbeginn der Entgelte für den Messstellenbetrieb nach MsbG bei den Stadtwerken Freudenstadt |
+| **NABEG 2.0 / EnWG** | Alle Erzeuger und Speicher mit einer installierten Leistung ab 100 kW sowie Anlagen, die jederzeit durch einen Netzbetreiber fernsteuerbar sind, werden zum 01.10.2021 in den Redispatch einbezogen (Redispatch 2.0 oder RD 2.0). | Einbeziehung von Erzeugungsanlagen und Speichern in den Redispatch 2.0 ab dem 01.10.2021 |
+
+## [FDS_Z4] Sektor FDS_Z4
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **VGF Tarifinfoheft** | gültig ab 14.12.2025 | Gültigkeitsbeginn des Tarifinfohefts der Verkehrsgesellschaft Freudenstadt |
 
 ## [CW_FDS_KRITIS_WASSER] Sektor CW_FDS_KRITIS_WASSER
 | Norm / AZ | Wert / Parameter | Kontext / Detail |
 | :--- | :--- | :--- |
-| **Preisblatt Wasser 2026 (Energie Calw GmbH)** | 3,81 EUR | Endpreis brutto inklusive 7 % Mehrwertsteuer pro Kubikmeter Trinkwasser in Calw ab dem 01. Januar 2026. |
-| **Abwassergebühr der Stadt Calw (Gebührenstand Januar 2026)** | 3,24 EUR | Abwassergebühr der Stadt Calw je Kubikmeter Abwasser ab dem 01. Januar 2026. |
-| **Niederschlagswassergebühr der Stadt Calw (Gebührenstand Januar 2026)** | 0,60 EUR | Gebühr für Niederschlagswasser der Stadt Calw pro Quadratmeter versiegelter Fläche ab Januar 2026. |
-| **Regelungen zur Standrohrausleihe der Energie Calw GmbH** | 500 € | Höhe der Sicherheitsleistung (Kaution) für die kurzfristige Leihe eines Standrohres. |
-| **Trinkwasserverordnung (TrinkwV)** | 50 mg Nitrat pro Liter | Festgesetzter gesetzlicher Grenzwert für Nitrat im Trinkwasser. |
+| **Regelungen zur Standrohrausleihe der Energie Calw GmbH** | 500 € | Für die Ausleihe eines Standrohrs bei der Energie Calw GmbH ist vorab eine Kaution in Höhe von 500 Euro zu hinterlegen. |
+| **Preisblatt Wasser 2026 (Energie Calw GmbH)** | 3,81 EUR | Endpreis pro Kubikmeter Trinkwasser ab dem 01.01.2026 (netto 3,56 EUR zzgl. 7% MwSt.). |
+| **Abwassergebührensatzung der Stadt Calw (Gebührenstand Januar 2026)** | 3,24 EUR | Die Abwassergebühr der Stadt Calw beträgt 3,24 Euro pro Kubikmeter. |
+| **Abwassergebührensatzung der Stadt Calw (Gebührenstand Januar 2026)** | 0,60 EUR | Die Gebühr für Niederschlagswasser in Calw beträgt 0,60 Euro pro Quadratmeter Fläche. |
+| **Preisblatt Wasser 2027 (Energie Calw GmbH)** | 3,92 EUR | Endpreis pro Kubikmeter Trinkwasser ab dem 01.01.2027 (netto 3,66 EUR zzgl. 7% MwSt.). |
+
+# === Ebene 8 – Identity & Access Management (Frontend: BundID, Rentenzugang, Service-BW Portale) ===
+
+## [Z6] Sektor Z6
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Auszahlungsregelung Familienkasse (Kindergeld / Kinderzuschlag)** | Kindergeld und Kinderzuschlag werden zeitgleich auf das Konto überwiesen; eine Barauszahlung ist ausgeschlossen. | Zahlungsweg und Gleichzeitigkeit von Kindergeld und Kinderzuschlag. |
+| **Staffelung nach Kindergeld-Endziffern** | Die Auszahlung erfolgt gestaffelt nach der Endziffer der Kindergeldnummer: Endziffer 0 zu Monatsbeginn, Endziffer 9 am Monatsende. | Technische Staffelung der monatlichen Auszahlungen anhand der letzten Ziffer der Kindergeldnummer. |
+| **Rechtsanspruch auf Auszahlungstag** | Es besteht kein Rechtsanspruch darauf, dass die Leistungen an einem bestimmten Tag des Monats überwiesen werden; an Wochenenden und Feiertagen kann sich der Geldeingang verschieben. | Ausschluss eines festen kalendertäglichen Überweisungsanspruchs. |
+| **Erstauszahlungsgrundsatz Kindergeld / Kinderzuschlag** | Bei der Erstauszahlung wird der volle Monatsbetrag gewährt, selbst wenn der Anspruch erst am letzten Tag des Kalendermonats entsteht. | Monatsprinzip bei Anspruchsentstehung im laufenden Monat. |
+| **Telefontarif Servicerufnummern Familienkasse** | 0800 4 555533 und 0800 4 555530 sind gebührenfrei erreichbar. | Kostenfreie telefonische Auskunft der Familienkasse zu Auszahlung und allgemeinen Fragen. |
+
+## [Z87] Sektor Z87
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **SGB VI § 35** | Die Mindestversicherungszeit, die auch Wartezeit genannt wird, beträgt für die Regelaltersrente fünf Jahre. | Voraussetzungen für den Anspruch auf Regelaltersrente bezüglich der Wartezeit. |
+| **SGB VI** | Sie sollten den Rentenantrag nach Möglichkeit drei Monate vor dem gewünschten Rentenbeginn stellen. | Frist für die Antragstellung der Regelaltersrente. |
+
+## [Z88] Sektor Z88
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **SGB VI § 37, § 236a** | bis zu 10,8 Prozent | Abschlag bei vorzeitiger Inanspruchnahme der Altersrente für schwerbehinderte Menschen |
+| **SGB VI § 37, § 236a** | 35 Jahre | Mindestversicherungszeit (Wartezeit) für die Altersrente für schwerbehinderte Menschen |
+| **SGB VI § 37, § 236a** | bis zum Ende des dritten Kalendermonats nach Ablauf des Monats, in dem Sie die Anspruchsvoraussetzungen erfüllen. | Frist für die Beantragung der Rente |
+
+## [Z89] Sektor Z89
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **§ 43 SGB VI** | 20.763,75 EUR | Hinzuverdienstgrenze für die Rente wegen voller Erwerbsminderung ab 01.01.2026 (korrigiert; 2025 galt ein niedrigerer Wert) |
+| **§ 43 SGB VI** | 0,3 Prozent | Rentenminderung (Abschlag) für jeden Monat vorzeitiger Inanspruchnahme |
+| **§ 43 SGB VI** | 10,8 Prozent | Höchstgrenze der Rentenminderung bei vorzeitiger Inanspruchnahme |
+
+## [Z90] Sektor Z90
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **§ 149 SGB VI** | Verbindliche Feststellung aller Daten, die länger als sechs Kalenderjahre zurückliegen, durch den Feststellungsbescheid nach einem Kontenklärungsverfahren. | Rechtswirkung des Feststellungsbescheids im Rahmen des Kontenklärungsverfahrens bei der Rentenversicherung. |
+| **§ 7 VKVV** | Erste Zusendung des Versicherungsverlaufs ab dem 27. Geburtstag bei mindestens fünf Beitragsjahren, erneute automatische Übersendung mit Vollendung des 43. Lebensjahres sowie anschließend im Turnus von sechs Jahren. | Voraussetzungen und Fristen für die automatische Versendung von Versicherungsverläufen an Versicherte. |
+| **Verfahrensvorschrift Kontenklärung / Online-Rückantwort** | Einmalige Gültigkeit des Zugangscodes zur Online-Rückmeldung und Verfall nach spätestens 6 Monaten. | Frist und Gültigkeitsdauer des Zugangscodes bei Aufforderung zur Überprüfung des Rentenversicherungskontos. |
+| **Kommunale Gebührenregelung / Rentenzwecke** | 0,00 Euro | Kostenfreiheit für behördliche Bestätigungen zu Rentenzwecken bei der Stadt- oder Gemeindeverwaltung. |
+| **Rechtsbehelfsbelehrung SGB VI** | Widerspruch | Statthafter Rechtsbehelf gegen Verwaltungsakte im Kontenklärungs- und Rentenauskunftsverfahren. |
+
+## [Z90_DRV_2026] Sektor Z90_DRV_2026
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **DRV-Pressemitteilung 07.10.2026 / § 109 SGB VI** | Ab dem 55. Lebensjahr alle 3 Jahre (sowie jederzeit auf Antrag) | Automatischer Versand der grundlegend überarbeiteten neuen Rentenauskunft mit tabellarischer Übersicht zum regulären und vorgezogenen Rentenbeginn sowie zur Erfüllung der Mindestversicherungszeiten. |
+| **Netto-Renten-Transparenz (KVdR / PVdR)** | Ausweisung der Kranken- und Pflegeversicherungsbeiträge | Direkte Berechnung der auf die Rente anfallenden Beiträge zur Kranken- und Pflegeversicherung zur realistischen Einschätzung des monatlichen Netto-Auszahlungsbetrags. |
+| **Kontenklärungs-Wächter (§ 149 SGB VI)** | Markierung ungeklärter Lücken im Versicherungsverlauf | Konkreter Hinweis auf ungeklärte Zeiträume im Versicherungskonto mit Aufruf zur Kontenklärung für eine korrekte und schnelle Rentenberechnung. |
+| **Kostenfreiheit & Verbraucherschutz** | 0,00 Euro (kostenlos über DRV-Online-Services / 0800 1000 4800) | Kostenlose Anforderung unabhängig vom Lebensalter über das DRV-Kundenportal, elektronische Zustellung und Digitale Rentenübersicht; keine kostenpflichtigen Dienstleister erforderlich. |
+
+## [Z91] Sektor Z91
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Rentenstelle Stadt Pforzheim** | Eine Vorsprache in der Rentenstelle ist nur nach Terminvereinbarung per Telefon oder per E-Mail möglich. | Öffnungszeiten und Terminvereinbarung für die Rentenstelle der Stadt Pforzheim |
+
+## [Z92] Sektor Z92
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Deutsche Rentenversicherung Baden-Württemberg - Außenstelle Pforzheim** | Freiburger Straße 7, 75179 Pforzheim | Hausanschrift der Außenstelle Pforzheim der Deutschen Rentenversicherung Baden-Württemberg |
+| **Deutsche Rentenversicherung Baden-Württemberg - Außenstelle Pforzheim** | 07218250 | Telefonnummer der Außenstelle Pforzheim der Deutschen Rentenversicherung Baden-Württemberg |
+
+## [Z48] Sektor Z48
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage Familie und Kinder** | Grundsicherungsgeld (ehem. Bürgergeld) beantragen | Informationen zu staatlichen Leistungen für Familien in Baden-Württemberg inklusive der Möglichkeit zur Antragstellung von Grundsicherungsgeld (ehem. Bürgergeld). |
+
+## [Z49] Sektor Z49
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage (Z49)** | Kindertageseinrichtungen - Gebührenermäßigung oder Gebührenbefreiung beantragen | Informationen zur Kinderbetreuung und passenden Leistungen wie Gebührenermäßigung oder Gebührenbefreiung. |
+
+## [Z55] Sektor Z55
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage Gesundheit** | Informationen zu Früherkennungs- und Vorsorgeuntersuchungen, zur Krankenversicherung sowie zu Strukturen und Abläufen im Gesundheitswesen finden Sie in den folgenden Kapiteln. | Übersicht über Gesundheitsleistungen und -informationen in Baden-Württemberg |
+
+## [Z61] Sektor Z61
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Service-BW Lebenslage Altersvorsorge und Ruhestand** | Für eine persönliche Beratung über die Leistungen der gesetzlichen Rentenversicherung wenden Sie sich an eine Beratungsstelle Ihrer Rentenversicherung. | Beratungsangebote zur gesetzlichen Rentenversicherung und Altersvorsorge in Baden-Württemberg |
+
+## [Z63] Sektor Z63
+| Norm / AZ | Wert / Parameter | Kontext / Detail |
+| :--- | :--- | :--- |
+| **Land_BW Service-BW 5001456** | Die Interessen solcher Erwachsener nimmt eine rechtliche Betreuerin oder ein rechtlicher Betreuer wahr, wenn deren Angelegenheiten nicht anderweitig - etwa durch eine bevollmächtigte Person - besorgt werden können. | Voraussetzungen für die Bestellung einer rechtlichen Betreuung in Baden-Württemberg |
+| **Land_BW Service-BW 5001456** | Das Gericht bestellt einen Vormund zum Beispiel für Minderjährige ohne lebenden Elternteil oder wenn beiden Elternteilen die elterliche Sorge durch gerichtliche Entscheidung entzogen wurde. | Voraussetzungen für die gerichtliche Bestellung eines Vormunds |

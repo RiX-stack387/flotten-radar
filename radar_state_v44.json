@@ -560,7 +560,7 @@
         "last_updated": "2026-10-18T02:49:35.429757+00:00"
     },
     "slot_12B": {
-        "source_hash": "7347138f32902bc9e6abad6bcba9bf1d81c4a3b490c3421406513288fb885688",
+        "source_hash": "51522a97d0cb205aceee28ffa2ec971ae95015bcd0942f09441391c4e8bd7d78",
         "legal_hash": "c0966d02aef28c72141b2b9432ee2579ce78b76dc3f5d01535586bc50a2c3f07",
         "claims": [
             {
@@ -588,7 +588,7 @@
         "last_updated": "2026-12-01T03:18:39.273519+00:00"
     },
     "slot_13": {
-        "source_hash": "1dc19a389bd9222276c7cb87bbfc59de0a9acfb13808be15553a244a5184ecc3",
+        "source_hash": "8db4b4ff90b9e0f5a096c54570e8a27baba46bf0db4f4adf1f0161da88938104",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -630,7 +630,7 @@
         "last_updated": "2026-10-18T02:50:02.298451+00:00"
     },
     "slot_14": {
-        "source_hash": "b816424ddd70f426ab7f086d7e6f13ee20a5826f94b7fe48bcb1a6adfd30813d",
+        "source_hash": "ecef84852234db3d12bb94f481765446ab38a852dbba38077a0c1ea39131bb55",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -735,7 +735,7 @@
         "last_updated": "2026-10-18T02:50:38.015412+00:00"
     },
     "slot_17": {
-        "source_hash": "df1e92bbcbdf3d299874059370186ba8c2d71df05161d32c6727091bab998e9c",
+        "source_hash": "080462969473dc3bc1ca1b76069cc5c34a09432c082fb3a2bfbcec350ad20291",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -784,56 +784,28 @@
         "last_updated": "2026-10-18T02:50:49.992888+00:00"
     },
     "slot_19": {
-        "source_hash": "7e8b4fce1938ca1fb917047ded2cf9ef84f9b436fe42686262dd051802e881ba",
-        "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_hash": "94f9c3d6b30eed067180905cb11a90a2945d9e017baeb1da8fa7b548e57a0e4d",
+        "legal_hash": "36a0cc47a3d4aca295f87ffe5ce083fe61d0c12032861aa708b0f3a71e41aaca",
         "claims": [
             {
-                "norm": "§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 JVKostG",
+                "norm": "§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz (JVKostG)",
                 "extracted_value": "1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen",
                 "value_type": "EURO",
-                "context": "Gebühren für die Überlassung elektronisch gespeicherter Dateien von Entscheidungen des Bundesarbeitsgerichts",
+                "context": "Kosten für die Überlassung elektronisch gespeicherter Dateien bei der Anforderung von Entscheidungsabdrucken des Bundesarbeitsgerichts (Stand 2026).",
                 "evidence_location": "Für die Überlassung elektronisch gespeicherter Dateien werden 1,50 Euro je Entscheidung, höchstens 5,00 Euro für in einem Arbeitsgang überlassene Entscheidungen erhoben (§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz [JVKostG])."
             },
             {
-                "norm": "Justizverwaltungskostengesetz (JVKostG)",
-                "extracted_value": "0,50 Euro pro Seite für die ersten 50 Seiten, für jede weitere Seite werden 0,15 Euro erhoben",
+                "norm": "§ 4 Abs. 1, Kostenverzeichnis Nr. 2000 Justizverwaltungskostengesetz (JVKostG)",
+                "extracted_value": "0,50 Euro pro Seite für die ersten 50 Seiten, 0,15 Euro für jede weitere Seite",
                 "value_type": "EURO",
-                "context": "Schreibauslagen für die Versendung von Entscheidungsabdrucken des Bundesarbeitsgerichts",
+                "context": "Schreibauslagen für die Versendung von Entscheidungsabdrucken des Bundesarbeitsgerichts (Stand 2026).",
                 "evidence_location": "Für die Versendung der Entscheidungsabdrucke werden Schreibauslagen in Höhe von 0,50 Euro pro Seite für die ersten 50 Seiten erhoben, für jede weitere Seite werden 0,15 Euro erhoben."
-            },
-            {
-                "norm": "BAG, Beschluss vom 05.08.2026 - 7 ABR 30/25",
-                "extracted_value": "Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX",
-                "value_type": "URTEIL_TEXT",
-                "context": "Entscheidung des Bundesarbeitsgerichts zu den gesetzlichen Aufgaben der Schwerbehindertenvertretung nach § 178 Abs. 1 Satz 1 SGB IX",
-                "evidence_location": "7 ABR 30/25 05.08.2026 Schwerbehindertenvertretung - gesetzliche Aufgaben nach § 178 Abs. 1 Satz 1 SGB IX 10.12.2026"
-            },
-            {
-                "norm": "BAG, Beschluss vom 18.09.2026 - 8 AZB 6/26",
-                "extracted_value": "Fünfmonatsfrist zur vollständigen Absetzung von Urteilen",
-                "value_type": "URTEIL_TEXT",
-                "context": "Entscheidung des Bundesarbeitsgerichts zur Frist für die Absetzung von Urteilen",
-                "evidence_location": "8 AZB 6/26 18.09.2026 Fünfmonatsfrist zur vollständigen Absetzung von Urteilen 29.09.2026"
-            },
-            {
-                "norm": "BAG, Beschluss vom 30.09.2026 - 2 AZN 339/26",
-                "extracted_value": "Nichtzulassungsbeschwerde - Vertretungszwang - \"halluzinierte\" Urteile",
-                "value_type": "URTEIL_TEXT",
-                "context": "Entscheidung des Bundesarbeitsgerichts zu Nichtzulassungsbeschwerde, Vertretungszwang und fiktiven bzw. halluzinierten Urteilen",
-                "evidence_location": "2 AZN 339/26 30.09.2026 Nichtzulassungsbeschwerde - Vertretungszwang - \"halluzinierte\" Urteile 13.10.2026"
-            },
-            {
-                "norm": "§ 13 BGB",
-                "extracted_value": "zwei Wochen",
-                "value_type": "TEXT",
-                "context": "Widerrufsfrist für Verbraucher bei Anforderung von Entscheidungsabdrucken",
-                "evidence_location": "Sie können Ihre Vertragserklärung innerhalb von zwei Wochen ohne Angabe von Gründen in Textform (z.B. Brief, Fax, E-Mail) oder durch Rücksendung der Sache widerrufen."
             }
         ],
-        "last_updated": "2026-12-14T03:19:20.922871+00:00"
+        "last_updated": "2026-12-17T04:46:26.042126+00:00"
     },
     "slot_20": {
-        "source_hash": "6e2644496faa018e68cd6fedaab1d63486e2cefba3ddb65a7ca234f84ec40726",
+        "source_hash": "1ab52f13f3b82b7cc35d1df415acfc643a8c3cd9adacf1c260ae23332dc84931",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -854,7 +826,7 @@
         "last_updated": "2026-10-18T02:52:07.832230+00:00"
     },
     "slot_21": {
-        "source_hash": "89e5d385ff01f3acbc6b87d9f2018144b6cbcef2e5345e9e24f749ed4a227864",
+        "source_hash": "12f446f99b7d55e5169e5dc0d25e7e7f53abb085d66dccb5c4e2f199c8faa014",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -882,7 +854,7 @@
         "last_updated": "2026-10-18T02:52:31.903505+00:00"
     },
     "slot_22": {
-        "source_hash": "bb05669efc840cc572a2b6286ca02ab9d8d5abbe6585951fc2fff3c54d00ddfd",
+        "source_hash": "884716435481104be3ba654e06ea13f33bd6458f7d1538af4bae01dce755b0fc",
         "legal_hash": "b9040be4c663f8b3b3e05649218a100b534bdd1d832415e5dcf57f5fb3c4fde2",
         "claims": [
             {
@@ -949,7 +921,7 @@
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "slot_25": {
-        "source_hash": "bf5d3b89d14f330949873380129b6766e6e4d32beecaf283086b3f419ae9445d",
+        "source_hash": "4db47e0166f34f724d0e8065826368c25264796ee8a348f392d8178173e57251",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1033,7 +1005,7 @@
         "last_updated": "2026-10-18T02:54:44.679041+00:00"
     },
     "slot_29": {
-        "source_hash": "3cd1ebb253a5f28c89882767bc00ac606d579669c537a9cf3ca5eecf8ef0f8da",
+        "source_hash": "ee9ffd807379e6fa8532effaf79245be35b5049540c1e492cacdb56c249868df",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1068,7 +1040,7 @@
         "last_updated": "2026-10-18T02:54:57.051132+00:00"
     },
     "slot_30": {
-        "source_hash": "36a2d3232e94fed9571086ac2d2a0d69ab10618382f36b252a2ee0afb2e50864",
+        "source_hash": "d3e86045a7502d162edaa935db60e66b9b17e6888891004a4defdc1bacb7a0c4",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1166,7 +1138,7 @@
         "last_updated": "2026-10-24T03:26:12.011115+00:00"
     },
     "slot_32": {
-        "source_hash": "68051cc3ba0f2e111e6c91be5d1a81c994cc41b21356e2e8bab8dac1d59f3fed",
+        "source_hash": "71a8b10a42bec0948b34e0295d6fafda464ed0d5ebd7066f373fcb769e1fe3a8",
         "legal_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "claims": [
             {
@@ -1180,7 +1152,7 @@
         "last_updated": "2026-11-14T06:47:29.722422+00:00"
     },
     "slot_33": {
-        "source_hash": "b31b898e676ee5b7d2618a03c4cacd7558287dd714739ca5a9afec2634f2ffe8",
+        "source_hash": "1bfae253efb214d5ae408ffcc015f8bbba0da0b350f508b103ff4598b8f7b794",
         "legal_hash": "d977eb20f6c18b20032433059b3b1750a04803f8a21b4049377541194ab5e264",
         "claims": [
             {
